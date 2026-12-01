@@ -4551,5 +4551,4945 @@
  "audio/tts/6f8eb51c9082.mp3": {
   "text": "روزمون",
   "voice": "f"
+ },
+ "audio/tts/84c855b14214.mp3": {
+  "text": "خریدن",
+  "voice": "d"
+ },
+ "audio/tts/0b03f2c3cd9b.mp3": {
+  "text": "خریدن",
+  "voice": "f"
+ },
+ "audio/tts/8965f4926d01.mp3": {
+  "text": "می‌خرم",
+  "voice": "d"
+ },
+ "audio/tts/9568f534dcb9.mp3": {
+  "text": "می‌خری",
+  "voice": "f"
+ },
+ "audio/tts/f4db1701661f.mp3": {
+  "text": "می‌خره",
+  "voice": "d"
+ },
+ "audio/tts/f5113893d640.mp3": {
+  "text": "می‌خریم",
+  "voice": "f"
+ },
+ "audio/tts/d68f479b2099.mp3": {
+  "text": "می‌خرین",
+  "voice": "d"
+ },
+ "audio/tts/49dbbe63e107.mp3": {
+  "text": "می‌خرن",
+  "voice": "f"
+ },
+ "audio/tts/129227ad4a1c.mp3": {
+  "text": "خریدم",
+  "voice": "d"
+ },
+ "audio/tts/a346b3ad8653.mp3": {
+  "text": "خریدی",
+  "voice": "f"
+ },
+ "audio/tts/1d3ef10fe90e.mp3": {
+  "text": "خرید",
+  "voice": "d"
+ },
+ "audio/tts/2e5ddc7f2dcc.mp3": {
+  "text": "خریدیم",
+  "voice": "f"
+ },
+ "audio/tts/f9d75120b710.mp3": {
+  "text": "خریدین",
+  "voice": "d"
+ },
+ "audio/tts/d66304cc393b.mp3": {
+  "text": "نمی‌خرم",
+  "voice": "d"
+ },
+ "audio/tts/7a49a633114f.mp3": {
+  "text": "نمی‌خری",
+  "voice": "f"
+ },
+ "audio/tts/1f3636e010da.mp3": {
+  "text": "نمی‌خره",
+  "voice": "d"
+ },
+ "audio/tts/8b4f2e8f3a6a.mp3": {
+  "text": "نمی‌خریم",
+  "voice": "f"
+ },
+ "audio/tts/85e1c99d7a26.mp3": {
+  "text": "نمی‌خرین",
+  "voice": "d"
+ },
+ "audio/tts/0b09d027d181.mp3": {
+  "text": "نمی‌خرن",
+  "voice": "f"
+ },
+ "audio/tts/80c79861e0a9.mp3": {
+  "text": "نخریدم",
+  "voice": "d"
+ },
+ "audio/tts/86484ec088b6.mp3": {
+  "text": "نخریدی",
+  "voice": "f"
+ },
+ "audio/tts/66cae53b742a.mp3": {
+  "text": "نخرید",
+  "voice": "d"
+ },
+ "audio/tts/33f7b0ce5581.mp3": {
+  "text": "نخریدیم",
+  "voice": "f"
+ },
+ "audio/tts/42eb05e808e8.mp3": {
+  "text": "نخریدین",
+  "voice": "d"
+ },
+ "audio/tts/153a4daa6069.mp3": {
+  "text": "نخریدن",
+  "voice": "f"
+ },
+ "audio/tts/4a6f5cfc3672.mp3": {
+  "text": "بخر",
+  "voice": "d"
+ },
+ "audio/tts/22bb1ac825e0.mp3": {
+  "text": "بخرین",
+  "voice": "f"
+ },
+ "audio/tts/1883428e19f0.mp3": {
+  "text": "نخر",
+  "voice": "d"
+ },
+ "audio/tts/25d03a83a41e.mp3": {
+  "text": "نخرین",
+  "voice": "f"
+ },
+ "audio/tts/e4ffd9095e2b.mp3": {
+  "text": "برگشتن",
+  "voice": "d"
+ },
+ "audio/tts/15846b869bce.mp3": {
+  "text": "برگشتن",
+  "voice": "f"
+ },
+ "audio/tts/a2f12626c2a8.mp3": {
+  "text": "برمی‌گردم",
+  "voice": "d"
+ },
+ "audio/tts/3843f633d678.mp3": {
+  "text": "برمی‌گردی",
+  "voice": "f"
+ },
+ "audio/tts/76b04b0d722c.mp3": {
+  "text": "برمی‌گرده",
+  "voice": "d"
+ },
+ "audio/tts/d46a91b407ad.mp3": {
+  "text": "برمی‌گردیم",
+  "voice": "f"
+ },
+ "audio/tts/a6b5331ae0b3.mp3": {
+  "text": "برمی‌گردین",
+  "voice": "d"
+ },
+ "audio/tts/5b155ab3869f.mp3": {
+  "text": "برمی‌گردن",
+  "voice": "f"
+ },
+ "audio/tts/2886c66c7c99.mp3": {
+  "text": "برگشتم",
+  "voice": "d"
+ },
+ "audio/tts/78b9c98d55f5.mp3": {
+  "text": "برگشتی",
+  "voice": "f"
+ },
+ "audio/tts/2e1bc47d149e.mp3": {
+  "text": "برگشت",
+  "voice": "d"
+ },
+ "audio/tts/12b6754c603a.mp3": {
+  "text": "برگشتیم",
+  "voice": "f"
+ },
+ "audio/tts/4cb74395d357.mp3": {
+  "text": "برگشتین",
+  "voice": "d"
+ },
+ "audio/tts/5446e64ab38c.mp3": {
+  "text": "برنمی‌گردم",
+  "voice": "d"
+ },
+ "audio/tts/d58426190c7d.mp3": {
+  "text": "برنمی‌گردی",
+  "voice": "f"
+ },
+ "audio/tts/a4ef49c8a433.mp3": {
+  "text": "برنمی‌گرده",
+  "voice": "d"
+ },
+ "audio/tts/e964b82dd1ea.mp3": {
+  "text": "برنمی‌گردیم",
+  "voice": "f"
+ },
+ "audio/tts/f78578b85e90.mp3": {
+  "text": "برنمی‌گردین",
+  "voice": "d"
+ },
+ "audio/tts/cdf9dbca4aa4.mp3": {
+  "text": "برنمی‌گردن",
+  "voice": "f"
+ },
+ "audio/tts/809cfdd2c562.mp3": {
+  "text": "برنگشتم",
+  "voice": "d"
+ },
+ "audio/tts/527d7049f2cc.mp3": {
+  "text": "برنگشتی",
+  "voice": "f"
+ },
+ "audio/tts/051454020696.mp3": {
+  "text": "برنگشت",
+  "voice": "d"
+ },
+ "audio/tts/56df36223dcb.mp3": {
+  "text": "برنگشتیم",
+  "voice": "f"
+ },
+ "audio/tts/65436f709b8e.mp3": {
+  "text": "برنگشتین",
+  "voice": "d"
+ },
+ "audio/tts/4001d2fe63ee.mp3": {
+  "text": "برنگشتن",
+  "voice": "f"
+ },
+ "audio/tts/5be43bff079a.mp3": {
+  "text": "برگرد",
+  "voice": "d"
+ },
+ "audio/tts/d52e326aea53.mp3": {
+  "text": "برگردین",
+  "voice": "f"
+ },
+ "audio/tts/62e718c9541b.mp3": {
+  "text": "برنگرد",
+  "voice": "d"
+ },
+ "audio/tts/f5aa8811fb5a.mp3": {
+  "text": "برنگردین",
+  "voice": "f"
+ },
+ "audio/tts/725da34347ac.mp3": {
+  "text": "پختن",
+  "voice": "d"
+ },
+ "audio/tts/d860ec39249b.mp3": {
+  "text": "پختن",
+  "voice": "f"
+ },
+ "audio/tts/4f52aa234d04.mp3": {
+  "text": "می‌پزم",
+  "voice": "d"
+ },
+ "audio/tts/b94c89300a6d.mp3": {
+  "text": "می‌پزی",
+  "voice": "f"
+ },
+ "audio/tts/3b4704a93021.mp3": {
+  "text": "می‌پزه",
+  "voice": "d"
+ },
+ "audio/tts/8f969acdafd6.mp3": {
+  "text": "می‌پزیم",
+  "voice": "f"
+ },
+ "audio/tts/8a4359006ac4.mp3": {
+  "text": "می‌پزین",
+  "voice": "d"
+ },
+ "audio/tts/20adabfd4cfe.mp3": {
+  "text": "می‌پزن",
+  "voice": "f"
+ },
+ "audio/tts/ac324bcf07f3.mp3": {
+  "text": "پختم",
+  "voice": "d"
+ },
+ "audio/tts/d8646a4a6326.mp3": {
+  "text": "پختی",
+  "voice": "f"
+ },
+ "audio/tts/77da3733aadb.mp3": {
+  "text": "پخت",
+  "voice": "d"
+ },
+ "audio/tts/0baf13fd1f49.mp3": {
+  "text": "پختیم",
+  "voice": "f"
+ },
+ "audio/tts/60e1fe2507b6.mp3": {
+  "text": "پختین",
+  "voice": "d"
+ },
+ "audio/tts/8a82b54cb1bb.mp3": {
+  "text": "نمی‌پزم",
+  "voice": "d"
+ },
+ "audio/tts/c8e31df43d56.mp3": {
+  "text": "نمی‌پزی",
+  "voice": "f"
+ },
+ "audio/tts/5e12835bdf59.mp3": {
+  "text": "نمی‌پزه",
+  "voice": "d"
+ },
+ "audio/tts/aef1f143c22d.mp3": {
+  "text": "نمی‌پزیم",
+  "voice": "f"
+ },
+ "audio/tts/a2349e15318d.mp3": {
+  "text": "نمی‌پزین",
+  "voice": "d"
+ },
+ "audio/tts/00e119612ba7.mp3": {
+  "text": "نمی‌پزن",
+  "voice": "f"
+ },
+ "audio/tts/7e312eec7408.mp3": {
+  "text": "نپختم",
+  "voice": "d"
+ },
+ "audio/tts/f5ed54a8f8a7.mp3": {
+  "text": "نپختی",
+  "voice": "f"
+ },
+ "audio/tts/1655a639640e.mp3": {
+  "text": "نپخت",
+  "voice": "d"
+ },
+ "audio/tts/e4bbfb448e36.mp3": {
+  "text": "نپختیم",
+  "voice": "f"
+ },
+ "audio/tts/2ec0cfb9fa89.mp3": {
+  "text": "نپختین",
+  "voice": "d"
+ },
+ "audio/tts/63f962c61317.mp3": {
+  "text": "نپختن",
+  "voice": "f"
+ },
+ "audio/tts/396fb5cb831d.mp3": {
+  "text": "بپز",
+  "voice": "d"
+ },
+ "audio/tts/171be9bfa006.mp3": {
+  "text": "بپزین",
+  "voice": "f"
+ },
+ "audio/tts/83e9b76d58d0.mp3": {
+  "text": "نپز",
+  "voice": "d"
+ },
+ "audio/tts/70d6939bf5f3.mp3": {
+  "text": "نپزین",
+  "voice": "f"
+ },
+ "audio/tts/71e95c86cec5.mp3": {
+  "text": "آوردن",
+  "voice": "d"
+ },
+ "audio/tts/533daa98edc2.mp3": {
+  "text": "آوردن",
+  "voice": "f"
+ },
+ "audio/tts/60818962e47d.mp3": {
+  "text": "میارم",
+  "voice": "d"
+ },
+ "audio/tts/fa692a8e1526.mp3": {
+  "text": "میاری",
+  "voice": "f"
+ },
+ "audio/tts/998fc051373d.mp3": {
+  "text": "میاره",
+  "voice": "d"
+ },
+ "audio/tts/9dfea78788ce.mp3": {
+  "text": "میاریم",
+  "voice": "f"
+ },
+ "audio/tts/51f274514f8d.mp3": {
+  "text": "میارین",
+  "voice": "d"
+ },
+ "audio/tts/3794664dbacb.mp3": {
+  "text": "میارن",
+  "voice": "f"
+ },
+ "audio/tts/a3c2626f386b.mp3": {
+  "text": "آوردم",
+  "voice": "d"
+ },
+ "audio/tts/8a200c8fe3c2.mp3": {
+  "text": "آوردی",
+  "voice": "f"
+ },
+ "audio/tts/6b21b8ff825a.mp3": {
+  "text": "آورد",
+  "voice": "d"
+ },
+ "audio/tts/3dd693813503.mp3": {
+  "text": "آوردیم",
+  "voice": "f"
+ },
+ "audio/tts/804c5a3f9153.mp3": {
+  "text": "آوردین",
+  "voice": "d"
+ },
+ "audio/tts/20d53b84d21b.mp3": {
+  "text": "نمیارم",
+  "voice": "d"
+ },
+ "audio/tts/ba256d31b210.mp3": {
+  "text": "نمیاری",
+  "voice": "f"
+ },
+ "audio/tts/65f13a3fd5ca.mp3": {
+  "text": "نمیاره",
+  "voice": "d"
+ },
+ "audio/tts/2e962792d638.mp3": {
+  "text": "نمیاریم",
+  "voice": "f"
+ },
+ "audio/tts/279d25e2fdc4.mp3": {
+  "text": "نمیارین",
+  "voice": "d"
+ },
+ "audio/tts/a29df4418aaf.mp3": {
+  "text": "نمیارن",
+  "voice": "f"
+ },
+ "audio/tts/9c6e4166f5b3.mp3": {
+  "text": "نیاوردم",
+  "voice": "d"
+ },
+ "audio/tts/3a533680037d.mp3": {
+  "text": "نیاوردی",
+  "voice": "f"
+ },
+ "audio/tts/b4347a306252.mp3": {
+  "text": "نیاورد",
+  "voice": "d"
+ },
+ "audio/tts/1af1a4bff7f5.mp3": {
+  "text": "نیاوردیم",
+  "voice": "f"
+ },
+ "audio/tts/ef6b8b530819.mp3": {
+  "text": "نیاوردین",
+  "voice": "d"
+ },
+ "audio/tts/e01555368949.mp3": {
+  "text": "نیاوردن",
+  "voice": "f"
+ },
+ "audio/tts/cb504b8b38d3.mp3": {
+  "text": "بیار",
+  "voice": "d"
+ },
+ "audio/tts/98f4fbbe33c7.mp3": {
+  "text": "بیارین",
+  "voice": "f"
+ },
+ "audio/tts/541bf948e1b8.mp3": {
+  "text": "نیار",
+  "voice": "d"
+ },
+ "audio/tts/516453dfb6ec.mp3": {
+  "text": "نیارین",
+  "voice": "f"
+ },
+ "audio/tts/bd6022fa31a3.mp3": {
+  "text": "خوابیدن",
+  "voice": "d"
+ },
+ "audio/tts/e628556055f1.mp3": {
+  "text": "خوابیدن",
+  "voice": "f"
+ },
+ "audio/tts/2642878244c0.mp3": {
+  "text": "می‌خوابم",
+  "voice": "d"
+ },
+ "audio/tts/401d8b5ff5ae.mp3": {
+  "text": "می‌خوابی",
+  "voice": "f"
+ },
+ "audio/tts/b370cac5acf5.mp3": {
+  "text": "می‌خوابه",
+  "voice": "d"
+ },
+ "audio/tts/7bb9bb7811e0.mp3": {
+  "text": "می‌خوابیم",
+  "voice": "f"
+ },
+ "audio/tts/4c3aa460b439.mp3": {
+  "text": "می‌خوابین",
+  "voice": "d"
+ },
+ "audio/tts/b54791801097.mp3": {
+  "text": "می‌خوابن",
+  "voice": "f"
+ },
+ "audio/tts/fca948362e7c.mp3": {
+  "text": "خوابیدم",
+  "voice": "d"
+ },
+ "audio/tts/aff0d6a89552.mp3": {
+  "text": "خوابیدی",
+  "voice": "f"
+ },
+ "audio/tts/9f10cb2a94e1.mp3": {
+  "text": "خوابید",
+  "voice": "d"
+ },
+ "audio/tts/5268bfbbbad1.mp3": {
+  "text": "خوابیدیم",
+  "voice": "f"
+ },
+ "audio/tts/83f5c98f2fab.mp3": {
+  "text": "خوابیدین",
+  "voice": "d"
+ },
+ "audio/tts/eb09767a84ca.mp3": {
+  "text": "نمی‌خوابم",
+  "voice": "d"
+ },
+ "audio/tts/d2b2093fcdb9.mp3": {
+  "text": "نمی‌خوابی",
+  "voice": "f"
+ },
+ "audio/tts/4a1cd4b6df1c.mp3": {
+  "text": "نمی‌خوابه",
+  "voice": "d"
+ },
+ "audio/tts/b903526f8b91.mp3": {
+  "text": "نمی‌خوابیم",
+  "voice": "f"
+ },
+ "audio/tts/0d8ce1ad35d5.mp3": {
+  "text": "نمی‌خوابین",
+  "voice": "d"
+ },
+ "audio/tts/e24376885fa5.mp3": {
+  "text": "نمی‌خوابن",
+  "voice": "f"
+ },
+ "audio/tts/36bd47a9a239.mp3": {
+  "text": "نخوابیدم",
+  "voice": "d"
+ },
+ "audio/tts/1f8be1712f79.mp3": {
+  "text": "نخوابیدی",
+  "voice": "f"
+ },
+ "audio/tts/ccf388643dbc.mp3": {
+  "text": "نخوابید",
+  "voice": "d"
+ },
+ "audio/tts/c17f61572c36.mp3": {
+  "text": "نخوابیدیم",
+  "voice": "f"
+ },
+ "audio/tts/292b5121dd59.mp3": {
+  "text": "نخوابیدین",
+  "voice": "d"
+ },
+ "audio/tts/50b8047381dc.mp3": {
+  "text": "نخوابیدن",
+  "voice": "f"
+ },
+ "audio/tts/16692391f9ee.mp3": {
+  "text": "بخواب",
+  "voice": "d"
+ },
+ "audio/tts/1eaf48c907d2.mp3": {
+  "text": "بخوابین",
+  "voice": "f"
+ },
+ "audio/tts/50fcc85f7ce3.mp3": {
+  "text": "نخواب",
+  "voice": "d"
+ },
+ "audio/tts/8506ece0ba46.mp3": {
+  "text": "نخوابین",
+  "voice": "f"
+ },
+ "audio/tts/1452a03f1e89.mp3": {
+  "text": "گرفتن",
+  "voice": "d"
+ },
+ "audio/tts/a3c1cf178c69.mp3": {
+  "text": "گرفتن",
+  "voice": "f"
+ },
+ "audio/tts/164256aad3ab.mp3": {
+  "text": "می‌گیرم",
+  "voice": "d"
+ },
+ "audio/tts/f756cce3b324.mp3": {
+  "text": "می‌گیری",
+  "voice": "f"
+ },
+ "audio/tts/9f6a56e954ad.mp3": {
+  "text": "می‌گیره",
+  "voice": "d"
+ },
+ "audio/tts/4ff9c447e3e5.mp3": {
+  "text": "می‌گیریم",
+  "voice": "f"
+ },
+ "audio/tts/a9764ef796b8.mp3": {
+  "text": "می‌گیرین",
+  "voice": "d"
+ },
+ "audio/tts/003647fa41a3.mp3": {
+  "text": "می‌گیرن",
+  "voice": "f"
+ },
+ "audio/tts/584bfad9fde8.mp3": {
+  "text": "گرفتم",
+  "voice": "d"
+ },
+ "audio/tts/e4c7c332dc72.mp3": {
+  "text": "گرفتی",
+  "voice": "f"
+ },
+ "audio/tts/1ec2bcc05599.mp3": {
+  "text": "گرفت",
+  "voice": "d"
+ },
+ "audio/tts/3690cb7c24bc.mp3": {
+  "text": "گرفتیم",
+  "voice": "f"
+ },
+ "audio/tts/f113011cbc51.mp3": {
+  "text": "گرفتین",
+  "voice": "d"
+ },
+ "audio/tts/66f8e2d70c30.mp3": {
+  "text": "نمی‌گیرم",
+  "voice": "d"
+ },
+ "audio/tts/3adea40f675f.mp3": {
+  "text": "نمی‌گیری",
+  "voice": "f"
+ },
+ "audio/tts/afe2fc0cb4f2.mp3": {
+  "text": "نمی‌گیره",
+  "voice": "d"
+ },
+ "audio/tts/c3373fabddfe.mp3": {
+  "text": "نمی‌گیریم",
+  "voice": "f"
+ },
+ "audio/tts/391a630df2ac.mp3": {
+  "text": "نمی‌گیرین",
+  "voice": "d"
+ },
+ "audio/tts/e7c3f4936953.mp3": {
+  "text": "نمی‌گیرن",
+  "voice": "f"
+ },
+ "audio/tts/50fb217b9494.mp3": {
+  "text": "نگرفتم",
+  "voice": "d"
+ },
+ "audio/tts/4ba7b562728c.mp3": {
+  "text": "نگرفتی",
+  "voice": "f"
+ },
+ "audio/tts/ab7c341e4684.mp3": {
+  "text": "نگرفت",
+  "voice": "d"
+ },
+ "audio/tts/e3a2d52142bd.mp3": {
+  "text": "نگرفتیم",
+  "voice": "f"
+ },
+ "audio/tts/86d42b244b8d.mp3": {
+  "text": "نگرفتین",
+  "voice": "d"
+ },
+ "audio/tts/3cb0a6a4973f.mp3": {
+  "text": "نگرفتن",
+  "voice": "f"
+ },
+ "audio/tts/5cdaf82f08f0.mp3": {
+  "text": "بگیر",
+  "voice": "d"
+ },
+ "audio/tts/361742e42e67.mp3": {
+  "text": "بگیرین",
+  "voice": "f"
+ },
+ "audio/tts/a58717b4f929.mp3": {
+  "text": "نگیر",
+  "voice": "d"
+ },
+ "audio/tts/65a722f26710.mp3": {
+  "text": "نگیرین",
+  "voice": "f"
+ },
+ "audio/tts/60f7faece1b7.mp3": {
+  "text": "دوش گرفتن",
+  "voice": "d"
+ },
+ "audio/tts/9e437b487a51.mp3": {
+  "text": "دوش می‌گیرم",
+  "voice": "f"
+ },
+ "audio/tts/2ab4b25af328.mp3": {
+  "text": "دوش می‌گیری",
+  "voice": "d"
+ },
+ "audio/tts/fb36a37b992a.mp3": {
+  "text": "دوش می‌گیره",
+  "voice": "f"
+ },
+ "audio/tts/e5319e2b6ff0.mp3": {
+  "text": "دوش می‌گیریم",
+  "voice": "d"
+ },
+ "audio/tts/b72857bc3ca6.mp3": {
+  "text": "دوش می‌گیرین",
+  "voice": "f"
+ },
+ "audio/tts/2794194db0b6.mp3": {
+  "text": "دوش می‌گیرن",
+  "voice": "d"
+ },
+ "audio/tts/4dc6f29d1c52.mp3": {
+  "text": "دوش گرفتم",
+  "voice": "f"
+ },
+ "audio/tts/6e736938399d.mp3": {
+  "text": "دوش گرفتی",
+  "voice": "d"
+ },
+ "audio/tts/9d65bdb74786.mp3": {
+  "text": "دوش گرفت",
+  "voice": "f"
+ },
+ "audio/tts/6f55abdae830.mp3": {
+  "text": "دوش گرفتیم",
+  "voice": "d"
+ },
+ "audio/tts/44eb5c9549ec.mp3": {
+  "text": "دوش گرفتین",
+  "voice": "f"
+ },
+ "audio/tts/7e8ba6386852.mp3": {
+  "text": "دوش نمی‌گیرم",
+  "voice": "f"
+ },
+ "audio/tts/a661b9ee9f8b.mp3": {
+  "text": "دوش نمی‌گیری",
+  "voice": "d"
+ },
+ "audio/tts/5cccaa7ef87b.mp3": {
+  "text": "دوش نمی‌گیره",
+  "voice": "f"
+ },
+ "audio/tts/a1872987f748.mp3": {
+  "text": "دوش نمی‌گیریم",
+  "voice": "d"
+ },
+ "audio/tts/853a451d9b0a.mp3": {
+  "text": "دوش نمی‌گیرین",
+  "voice": "f"
+ },
+ "audio/tts/9982df080fd2.mp3": {
+  "text": "دوش نمی‌گیرن",
+  "voice": "d"
+ },
+ "audio/tts/ca14142c5655.mp3": {
+  "text": "دوش نگرفتم",
+  "voice": "f"
+ },
+ "audio/tts/860fcc8fe17e.mp3": {
+  "text": "دوش نگرفتی",
+  "voice": "d"
+ },
+ "audio/tts/2bc3e1434598.mp3": {
+  "text": "دوش نگرفت",
+  "voice": "f"
+ },
+ "audio/tts/a96fbbc6c8ac.mp3": {
+  "text": "دوش نگرفتیم",
+  "voice": "d"
+ },
+ "audio/tts/b319587b88e2.mp3": {
+  "text": "دوش نگرفتین",
+  "voice": "f"
+ },
+ "audio/tts/21005fc12696.mp3": {
+  "text": "دوش نگرفتن",
+  "voice": "d"
+ },
+ "audio/tts/4f6fdd5b2272.mp3": {
+  "text": "دوش بگیر",
+  "voice": "f"
+ },
+ "audio/tts/479560b80c2a.mp3": {
+  "text": "دوش بگیرین",
+  "voice": "d"
+ },
+ "audio/tts/c519c88c214f.mp3": {
+  "text": "دوش نگیر",
+  "voice": "f"
+ },
+ "audio/tts/99839223baf0.mp3": {
+  "text": "دوش نگیرین",
+  "voice": "d"
+ },
+ "audio/tts/86e4c10ad37a.mp3": {
+  "text": "شنیدن",
+  "voice": "f"
+ },
+ "audio/tts/1bfbf8a77381.mp3": {
+  "text": "شنیدن",
+  "voice": "d"
+ },
+ "audio/tts/bac6b1a7029b.mp3": {
+  "text": "می‌شنوم",
+  "voice": "f"
+ },
+ "audio/tts/24b3e6bf988f.mp3": {
+  "text": "می‌شنوی",
+  "voice": "d"
+ },
+ "audio/tts/76999e14fb7a.mp3": {
+  "text": "می‌شنوه",
+  "voice": "f"
+ },
+ "audio/tts/ae26d6ff2002.mp3": {
+  "text": "می‌شنویم",
+  "voice": "d"
+ },
+ "audio/tts/c1f4b7237a3a.mp3": {
+  "text": "می‌شنوین",
+  "voice": "f"
+ },
+ "audio/tts/66b3b23b940a.mp3": {
+  "text": "می‌شنون",
+  "voice": "d"
+ },
+ "audio/tts/a81f75b8957a.mp3": {
+  "text": "شنیدم",
+  "voice": "f"
+ },
+ "audio/tts/61aa6ac69caf.mp3": {
+  "text": "شنیدی",
+  "voice": "d"
+ },
+ "audio/tts/2ba5f8b2535e.mp3": {
+  "text": "شنید",
+  "voice": "f"
+ },
+ "audio/tts/529b92ba132d.mp3": {
+  "text": "شنیدیم",
+  "voice": "d"
+ },
+ "audio/tts/ae93216e1c4f.mp3": {
+  "text": "شنیدین",
+  "voice": "f"
+ },
+ "audio/tts/754089f1e0b9.mp3": {
+  "text": "نمی‌شنوم",
+  "voice": "f"
+ },
+ "audio/tts/683698f71352.mp3": {
+  "text": "نمی‌شنوی",
+  "voice": "d"
+ },
+ "audio/tts/920c130776d5.mp3": {
+  "text": "نمی‌شنوه",
+  "voice": "f"
+ },
+ "audio/tts/4c779bd9b9e0.mp3": {
+  "text": "نمی‌شنویم",
+  "voice": "d"
+ },
+ "audio/tts/31adcc22e884.mp3": {
+  "text": "نمی‌شنوین",
+  "voice": "f"
+ },
+ "audio/tts/0892a8153f2c.mp3": {
+  "text": "نمی‌شنون",
+  "voice": "d"
+ },
+ "audio/tts/604766f78fae.mp3": {
+  "text": "نشنیدم",
+  "voice": "f"
+ },
+ "audio/tts/bae86b822424.mp3": {
+  "text": "نشنیدی",
+  "voice": "d"
+ },
+ "audio/tts/1dcbb72652d3.mp3": {
+  "text": "نشنید",
+  "voice": "f"
+ },
+ "audio/tts/ef3b3fa77708.mp3": {
+  "text": "نشنیدیم",
+  "voice": "d"
+ },
+ "audio/tts/84a839def65d.mp3": {
+  "text": "نشنیدین",
+  "voice": "f"
+ },
+ "audio/tts/00efcb4fd286.mp3": {
+  "text": "نشنیدن",
+  "voice": "d"
+ },
+ "audio/tts/9fa554cdba48.mp3": {
+  "text": "بشنو",
+  "voice": "f"
+ },
+ "audio/tts/63b9b43727fc.mp3": {
+  "text": "بشنوین",
+  "voice": "d"
+ },
+ "audio/tts/97bbb4bc953e.mp3": {
+  "text": "نشنو",
+  "voice": "f"
+ },
+ "audio/tts/3df09c6a6d2f.mp3": {
+  "text": "نشنوین",
+  "voice": "d"
+ },
+ "audio/tts/4c1bdac9082e.mp3": {
+  "text": "فهمیدن",
+  "voice": "f"
+ },
+ "audio/tts/9e1ec3742cc9.mp3": {
+  "text": "فهمیدن",
+  "voice": "d"
+ },
+ "audio/tts/5c1af6b02d0e.mp3": {
+  "text": "می‌فهمم",
+  "voice": "f"
+ },
+ "audio/tts/9dbf2f474301.mp3": {
+  "text": "می‌فهمی",
+  "voice": "d"
+ },
+ "audio/tts/0fee17fa0ff6.mp3": {
+  "text": "می‌فهمه",
+  "voice": "f"
+ },
+ "audio/tts/a1f2a0698414.mp3": {
+  "text": "می‌فهمیم",
+  "voice": "d"
+ },
+ "audio/tts/052802e9fc60.mp3": {
+  "text": "می‌فهمین",
+  "voice": "f"
+ },
+ "audio/tts/c48b694b3fe0.mp3": {
+  "text": "می‌فهمن",
+  "voice": "d"
+ },
+ "audio/tts/89ac9c6e25da.mp3": {
+  "text": "فهمیدم",
+  "voice": "f"
+ },
+ "audio/tts/33825e5c3ee9.mp3": {
+  "text": "فهمیدی",
+  "voice": "d"
+ },
+ "audio/tts/f8adf9995f8f.mp3": {
+  "text": "فهمید",
+  "voice": "f"
+ },
+ "audio/tts/d9062469e858.mp3": {
+  "text": "فهمیدیم",
+  "voice": "d"
+ },
+ "audio/tts/d50431e9b936.mp3": {
+  "text": "فهمیدین",
+  "voice": "f"
+ },
+ "audio/tts/a950d946ca7d.mp3": {
+  "text": "نمی‌فهمم",
+  "voice": "f"
+ },
+ "audio/tts/9e0b2e3d994d.mp3": {
+  "text": "نمی‌فهمی",
+  "voice": "d"
+ },
+ "audio/tts/7c320959ca32.mp3": {
+  "text": "نمی‌فهمه",
+  "voice": "f"
+ },
+ "audio/tts/ed98d60d912b.mp3": {
+  "text": "نمی‌فهمیم",
+  "voice": "d"
+ },
+ "audio/tts/1acbb8223aa9.mp3": {
+  "text": "نمی‌فهمین",
+  "voice": "f"
+ },
+ "audio/tts/6ebd4b2d9041.mp3": {
+  "text": "نمی‌فهمن",
+  "voice": "d"
+ },
+ "audio/tts/66dabc3a788d.mp3": {
+  "text": "نفهمیدم",
+  "voice": "f"
+ },
+ "audio/tts/e25751bdfb34.mp3": {
+  "text": "نفهمیدی",
+  "voice": "d"
+ },
+ "audio/tts/67feee2d5d67.mp3": {
+  "text": "نفهمید",
+  "voice": "f"
+ },
+ "audio/tts/f8383ebafa76.mp3": {
+  "text": "نفهمیدیم",
+  "voice": "d"
+ },
+ "audio/tts/fd74dccd898f.mp3": {
+  "text": "نفهمیدین",
+  "voice": "f"
+ },
+ "audio/tts/9404ed1e5afe.mp3": {
+  "text": "نفهمیدن",
+  "voice": "d"
+ },
+ "audio/tts/adc4a3bb96e8.mp3": {
+  "text": "بفهم",
+  "voice": "f"
+ },
+ "audio/tts/6e746d41f13e.mp3": {
+  "text": "بفهمین",
+  "voice": "d"
+ },
+ "audio/tts/4479190b16b3.mp3": {
+  "text": "نفهم",
+  "voice": "f"
+ },
+ "audio/tts/1d500a8029b0.mp3": {
+  "text": "نفهمین",
+  "voice": "d"
+ },
+ "audio/tts/9942dd21f4c7.mp3": {
+  "text": "دو روز پیش",
+  "voice": "d"
+ },
+ "audio/tts/770e868c73b6.mp3": {
+  "text": "پیش",
+  "voice": "f"
+ },
+ "audio/tts/bb84679b6dea.mp3": {
+  "text": "کاپشنت کجاست؟",
+  "voice": "d"
+ },
+ "audio/tts/8a5f99c36b32.mp3": {
+  "text": "کاپشن",
+  "voice": "f"
+ },
+ "audio/tts/ac795750f92f.mp3": {
+  "text": "خیلی ارزون بود!",
+  "voice": "d"
+ },
+ "audio/tts/431f2f6245ce.mp3": {
+  "text": "ارزون",
+  "voice": "f"
+ },
+ "audio/tts/65107244a88a.mp3": {
+  "text": "بعدش چی شد؟",
+  "voice": "d"
+ },
+ "audio/tts/c43c7e55b398.mp3": {
+  "text": "بعدش",
+  "voice": "f"
+ },
+ "audio/tts/ef823ebce188.mp3": {
+  "text": "یهو برف اومد!",
+  "voice": "d"
+ },
+ "audio/tts/ecd3d2f4f6eb.mp3": {
+  "text": "یهو",
+  "voice": "f"
+ },
+ "audio/tts/447b59d7b3a9.mp3": {
+  "text": "اول تو بگو.",
+  "voice": "d"
+ },
+ "audio/tts/dcf10c765443.mp3": {
+  "text": "اول",
+  "voice": "f"
+ },
+ "audio/tts/c9f57813cb7f.mp3": {
+  "text": "آخرش چی شد؟",
+  "voice": "d"
+ },
+ "audio/tts/831f9bd9b119.mp3": {
+  "text": "آخرش",
+  "voice": "f"
+ },
+ "audio/tts/ee2515745c6d.mp3": {
+  "text": "مرسی، سیر شدم.",
+  "voice": "d"
+ },
+ "audio/tts/58fe24fbcade.mp3": {
+  "text": "سیر",
+  "voice": "f"
+ },
+ "audio/tts/eb88035f57da.mp3": {
+  "text": "آشپزخونه کثیفه.",
+  "voice": "d"
+ },
+ "audio/tts/4e09b9a55d43.mp3": {
+  "text": "کثیف",
+  "voice": "f"
+ },
+ "audio/tts/d9bc997b6a93.mp3": {
+  "text": "مریضی؟",
+  "voice": "d"
+ },
+ "audio/tts/8ddf064f00f9.mp3": {
+  "text": "مریض",
+  "voice": "f"
+ },
+ "audio/tts/af73e810af81.mp3": {
+  "text": "سرما خوردم.",
+  "voice": "d"
+ },
+ "audio/tts/70709e770c00.mp3": {
+  "text": "سرما خوردن",
+  "voice": "f"
+ },
+ "audio/tts/96e6ce2d35bc.mp3": {
+  "text": "پریروز رفتم پارک.",
+  "voice": "d"
+ },
+ "audio/tts/0c2d20fa31c5.mp3": {
+  "text": "پریروز",
+  "voice": "f"
+ },
+ "audio/tts/63b367e49139.mp3": {
+  "text": "داروتو خوردی؟",
+  "voice": "d"
+ },
+ "audio/tts/101c98851dbb.mp3": {
+  "text": "دارو",
+  "voice": "f"
+ },
+ "audio/tts/0be575ad04d8.mp3": {
+  "text": "ببخشید، یادم رفت.",
+  "voice": "d"
+ },
+ "audio/tts/95d960dd8c49.mp3": {
+  "text": "یادم رفت",
+  "voice": "f"
+ },
+ "audio/tts/53d0cccfdc01.mp3": {
+  "text": "دروغ نگو!",
+  "voice": "d"
+ },
+ "audio/tts/f0c21cb4c6d1.mp3": {
+  "text": "دروغ",
+  "voice": "f"
+ },
+ "audio/tts/7a0b207ced52.mp3": {
+  "text": "با هم رفتیم.",
+  "voice": "d"
+ },
+ "audio/tts/8646f197fa27.mp3": {
+  "text": "با هم",
+  "voice": "f"
+ },
+ "audio/tts/cb1173fd33f3.mp3": {
+  "text": "خیلی خوش گذشت!",
+  "voice": "d"
+ },
+ "audio/tts/460fb4732a49.mp3": {
+  "text": "خوش گذشت",
+  "voice": "f"
+ },
+ "audio/tts/bad114156d7c.mp3": {
+  "text": "همه‌ش خوابیدم.",
+  "voice": "d"
+ },
+ "audio/tts/5c175f4d1472.mp3": {
+  "text": "همه‌ش",
+  "voice": "f"
+ },
+ "audio/tts/e6d3cf10f2cc.mp3": {
+  "text": "فروشگاه",
+  "voice": "d"
+ },
+ "audio/tts/25d886fb0db2.mp3": {
+  "text": "گرون",
+  "voice": "f"
+ },
+ "audio/tts/3a2c24b5673e.mp3": {
+  "text": "برف",
+  "voice": "d"
+ },
+ "audio/tts/ad0f46e4a710.mp3": {
+  "text": "خوشمزه",
+  "voice": "f"
+ },
+ "audio/tts/713d5ca568c7.mp3": {
+  "text": "هنوز",
+  "voice": "d"
+ },
+ "audio/tts/865977d74fe2.mp3": {
+  "text": "تمیز",
+  "voice": "f"
+ },
+ "audio/tts/d55e9029da3f.mp3": {
+  "text": "آشپزخونه",
+  "voice": "d"
+ },
+ "audio/tts/c481d0763d25.mp3": {
+  "text": "دیشب",
+  "voice": "f"
+ },
+ "audio/tts/91b4abd98e66.mp3": {
+  "text": "پارک",
+  "voice": "d"
+ },
+ "audio/tts/4ef19c257f8b.mp3": {
+  "text": "سرد",
+  "voice": "f"
+ },
+ "audio/tts/608acd3a2277.mp3": {
+  "text": "قشنگ",
+  "voice": "d"
+ },
+ "audio/tts/2e87baea39be.mp3": {
+  "text": "جوون",
+  "voice": "f"
+ },
+ "audio/tts/8bf3317d6a13.mp3": {
+  "text": "گذشته",
+  "voice": "d"
+ },
+ "audio/tts/738a2282d498.mp3": {
+  "text": "پارسال",
+  "voice": "f"
+ },
+ "audio/tts/a42662c5d704.mp3": {
+  "text": "صبح",
+  "voice": "d"
+ },
+ "audio/tts/a45719f91b42.mp3": {
+  "text": "صبر",
+  "voice": "f"
+ },
+ "audio/tts/aa8a5e310981.mp3": {
+  "text": "صدا",
+  "voice": "d"
+ },
+ "audio/tts/8b949e0a927f.mp3": {
+  "text": "حاضر",
+  "voice": "f"
+ },
+ "audio/tts/2308d6be2ed7.mp3": {
+  "text": "مریض",
+  "voice": "d"
+ },
+ "audio/tts/3bd095432670.mp3": {
+  "text": "راضی",
+  "voice": "f"
+ },
+ "audio/tts/524ec831e205.mp3": {
+  "text": "چطور",
+  "voice": "d"
+ },
+ "audio/tts/3664dd0e9732.mp3": {
+  "text": "وسط",
+  "voice": "f"
+ },
+ "audio/tts/86d94c58fc2a.mp3": {
+  "text": "خط",
+  "voice": "d"
+ },
+ "audio/tts/04c8e4ff8947.mp3": {
+  "text": "نظر",
+  "voice": "f"
+ },
+ "audio/tts/e4be8ae3d1b3.mp3": {
+  "text": "منتظر",
+  "voice": "d"
+ },
+ "audio/tts/8313f6a0aa43.mp3": {
+  "text": "عزیزم",
+  "voice": "f"
+ },
+ "audio/tts/fe4f9d48e290.mp3": {
+  "text": "غذا",
+  "voice": "d"
+ },
+ "audio/tts/9f5c50f7a38a.mp3": {
+  "text": "باغ",
+  "voice": "f"
+ },
+ "audio/tts/ca687c96174c.mp3": {
+  "text": "دروغ",
+  "voice": "d"
+ },
+ "audio/tts/0c23efd6fabc.mp3": {
+  "text": "فارسی",
+  "voice": "f"
+ },
+ "audio/tts/9bb5c273138c.mp3": {
+  "text": "فردا",
+  "voice": "d"
+ },
+ "audio/tts/bca95962bb36.mp3": {
+  "text": "اتاق",
+  "voice": "f"
+ },
+ "audio/tts/778134c5eb62.mp3": {
+  "text": "عاشق",
+  "voice": "d"
+ },
+ "audio/tts/1118e4c56835.mp3": {
+  "text": "کتاب",
+  "voice": "f"
+ },
+ "audio/tts/58a1f6a8ca62.mp3": {
+  "text": "بزرگ",
+  "voice": "d"
+ },
+ "audio/tts/8e493b0b4bdd.mp3": {
+  "text": "گوش",
+  "voice": "f"
+ },
+ "audio/tts/0b963c33d82e.mp3": {
+  "text": "بگو",
+  "voice": "d"
+ },
+ "audio/tts/57cea3184ccf.mp3": {
+  "text": "جمعه کجا رفتی؟",
+  "voice": "d"
+ },
+ "audio/tts/072666cd4e96.mp3": {
+  "text": "رفتم فروشگاه. یه کاپشن خریدم.",
+  "voice": "f"
+ },
+ "audio/tts/81369a053908.mp3": {
+  "text": "گرون بود؟",
+  "voice": "d"
+ },
+ "audio/tts/fe905397f9d3.mp3": {
+  "text": "نه! خیلی ارزون بود.",
+  "voice": "f"
+ },
+ "audio/tts/27638d889b67.mp3": {
+  "text": "کی برگشتی؟",
+  "voice": "d"
+ },
+ "audio/tts/766fa6fd3543.mp3": {
+  "text": "ساعتِ دو. بعدش رفتم پیشِ مامانم.",
+  "voice": "f"
+ },
+ "audio/tts/a72d836567d0.mp3": {
+  "text": "یهو برف اومد!",
+  "voice": "f"
+ },
+ "audio/tts/9126dc48650d.mp3": {
+  "text": "پس کاپشنو خوب خریدی! نشونم بده.",
+  "voice": "d"
+ },
+ "audio/tts/scene_41db39024544.mp3": {
+  "concat": [
+   "audio/tts/57cea3184ccf.mp3",
+   "audio/tts/072666cd4e96.mp3",
+   "audio/tts/81369a053908.mp3",
+   "audio/tts/fe905397f9d3.mp3",
+   "audio/tts/27638d889b67.mp3",
+   "audio/tts/766fa6fd3543.mp3",
+   "audio/tts/a72d836567d0.mp3",
+   "audio/tts/9126dc48650d.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/42ccf0bd0868.mp3": {
+  "text": "شیر",
+  "voice": "f"
+ },
+ "audio/tts/ab21de95cc7e.mp3": {
+  "text": "سیر",
+  "voice": "d"
+ },
+ "audio/tts/be27481ce145.mp3": {
+  "text": "سام",
+  "voice": "d"
+ },
+ "audio/tts/e76be8b6d82c.mp3": {
+  "text": "سام",
+  "voice": "f"
+ },
+ "audio/tts/53b0e3df16ca.mp3": {
+  "text": "شال",
+  "voice": "f"
+ },
+ "audio/tts/33a48e0f2c5c.mp3": {
+  "text": "شال",
+  "voice": "d"
+ },
+ "audio/tts/982ac22ff68c.mp3": {
+  "text": "سال",
+  "voice": "d"
+ },
+ "audio/tts/6c59f9696b18.mp3": {
+  "text": "سال",
+  "voice": "f"
+ },
+ "audio/tts/08f0c480bba9.mp3": {
+  "text": "چطوری؟",
+  "voice": "d"
+ },
+ "audio/tts/2a101a8e1978.mp3": {
+  "text": "حاضر",
+  "voice": "d"
+ },
+ "audio/tts/6f3b42b4a72a.mp3": {
+  "text": "یه کاپشن خریدم",
+  "voice": "f"
+ },
+ "audio/tts/5d0115481e63.mp3": {
+  "text": "پیشِ مامانم",
+  "voice": "d"
+ },
+ "audio/tts/b5e86b20cb0e.mp3": {
+  "text": "جمعه کجا رفتی؟",
+  "voice": "f"
+ },
+ "audio/tts/5797a6186af3.mp3": {
+  "text": "چی خریدی؟",
+  "voice": "d"
+ },
+ "audio/tts/90266908349f.mp3": {
+  "text": "کی برگشتی؟",
+  "voice": "f"
+ },
+ "audio/tts/af50ba991390.mp3": {
+  "text": "امروز چی کار کردی؟",
+  "voice": "d"
+ },
+ "audio/tts/dc5492a6b1e4.mp3": {
+  "text": "ناهار چی خوردی؟",
+  "voice": "f"
+ },
+ "audio/tts/43738f8742f0.mp3": {
+  "text": "با کی بازی کردی؟",
+  "voice": "d"
+ },
+ "audio/tts/0066039ac0b8.mp3": {
+  "text": "خوش گذشت؟",
+  "voice": "f"
+ },
+ "audio/tts/78409bfeb607.mp3": {
+  "text": "بوقلمونِ پنج‌شنبه خیلی خوشمزه بود!",
+  "voice": "d"
+ },
+ "audio/tts/9023cf8793fb.mp3": {
+  "text": "مرسی! اول فکر کردم خشک می‌شه.",
+  "voice": "f"
+ },
+ "audio/tts/ee825c393a53.mp3": {
+  "text": "کی پختش؟ تو یا مامانت؟",
+  "voice": "d"
+ },
+ "audio/tts/190049298ab6.mp3": {
+  "text": "من پختم! مامانم فقط پای آورد.",
+  "voice": "f"
+ },
+ "audio/tts/bd566cf68ed2.mp3": {
+  "text": "آخرش همه سیر شدن.",
+  "voice": "d"
+ },
+ "audio/tts/ad0793b987c0.mp3": {
+  "text": "من هنوز سیرم!",
+  "voice": "f"
+ },
+ "audio/tts/4d25ede27c3d.mp3": {
+  "text": "پس چرا آشپزخونه هنوز کثیفه؟",
+  "voice": "d"
+ },
+ "audio/tts/0f878aa41d2b.mp3": {
+  "text": "فردا تمیز می‌کنم!",
+  "voice": "f"
+ },
+ "audio/tts/ef492c7f5d64.mp3": {
+  "text": "همیشه می‌گی فردا!",
+  "voice": "d"
+ },
+ "audio/tts/scene_7f5d4d97db73.mp3": {
+  "concat": [
+   "audio/tts/78409bfeb607.mp3",
+   "audio/tts/9023cf8793fb.mp3",
+   "audio/tts/ee825c393a53.mp3",
+   "audio/tts/190049298ab6.mp3",
+   "audio/tts/bd566cf68ed2.mp3",
+   "audio/tts/ad0793b987c0.mp3",
+   "audio/tts/4d25ede27c3d.mp3",
+   "audio/tts/0f878aa41d2b.mp3",
+   "audio/tts/ef492c7f5d64.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/43372aafa85e.mp3": {
+  "text": "کی پخت؟",
+  "voice": "d"
+ },
+ "audio/tts/f8a00a320eea.mp3": {
+  "text": "کجا می‌ری؟",
+  "voice": "f",
+  "rate": "+15%"
+ },
+ "audio/tts/d60ba4888765.mp3": {
+  "text": "کجا می‌ری؟",
+  "voice": "d",
+  "rate": "+15%"
+ },
+ "audio/tts/311c09a009d6.mp3": {
+  "text": "کجا رفتی؟",
+  "voice": "d",
+  "rate": "+15%"
+ },
+ "audio/tts/a73ceef0bcb6.mp3": {
+  "text": "کجا رفتی؟",
+  "voice": "f",
+  "rate": "+15%"
+ },
+ "audio/tts/1c0df6cf3816.mp3": {
+  "text": "چی می‌خوری؟",
+  "voice": "f",
+  "rate": "+15%"
+ },
+ "audio/tts/d8dd0ebcaaef.mp3": {
+  "text": "چی می‌خوری؟",
+  "voice": "d",
+  "rate": "+15%"
+ },
+ "audio/tts/60cef30ced8a.mp3": {
+  "text": "چی خوردی؟",
+  "voice": "d",
+  "rate": "+15%"
+ },
+ "audio/tts/393c2ace8bb1.mp3": {
+  "text": "چی خوردی؟",
+  "voice": "f",
+  "rate": "+15%"
+ },
+ "audio/tts/ea1a69010543.mp3": {
+  "text": "مامانم میاد.",
+  "voice": "f",
+  "rate": "+15%"
+ },
+ "audio/tts/b79321af96e1.mp3": {
+  "text": "مامانم میاد.",
+  "voice": "d",
+  "rate": "+15%"
+ },
+ "audio/tts/54ad5b5c76d1.mp3": {
+  "text": "مامانم اومد.",
+  "voice": "d",
+  "rate": "+15%"
+ },
+ "audio/tts/48adb802e1ea.mp3": {
+  "text": "مامانم اومد.",
+  "voice": "f",
+  "rate": "+15%"
+ },
+ "audio/tts/abb1676c7242.mp3": {
+  "text": "غذا",
+  "voice": "f"
+ },
+ "audio/tts/90ebfee70333.mp3": {
+  "text": "عاشقتم",
+  "voice": "d"
+ },
+ "audio/tts/84f01d1f8b38.mp3": {
+  "text": "خداحافظ",
+  "voice": "f"
+ },
+ "audio/tts/6629d08f5a70.mp3": {
+  "text": "مامانم فقط پای آورد",
+  "voice": "d"
+ },
+ "audio/tts/d1c9df57784e.mp3": {
+  "text": "فارسی",
+  "voice": "d"
+ },
+ "audio/tts/8d2f532d508e.mp3": {
+  "text": "پنج‌شنبه چی پختی؟",
+  "voice": "f"
+ },
+ "audio/tts/0f69a8a979ee.mp3": {
+  "text": "کی چی آورد؟",
+  "voice": "d"
+ },
+ "audio/tts/924b5236166b.mp3": {
+  "text": "سیر شدی؟",
+  "voice": "f"
+ },
+ "audio/tts/6e807d05affd.mp3": {
+  "text": "دیشب خوب خوابیدی؟",
+  "voice": "d"
+ },
+ "audio/tts/56ebf9ef2fcd.mp3": {
+  "text": "نه. مریضم. سرما خوردم.",
+  "voice": "f"
+ },
+ "audio/tts/c48333a35a57.mp3": {
+  "text": "ای وای! کی؟",
+  "voice": "d"
+ },
+ "audio/tts/2c8d4e84cbd1.mp3": {
+  "text": "پریروز. تو پارک خیلی سرد بود.",
+  "voice": "f"
+ },
+ "audio/tts/af79f7609deb.mp3": {
+  "text": "دارو گرفتی؟",
+  "voice": "d"
+ },
+ "audio/tts/b6fdfc5b230d.mp3": {
+  "text": "نه… یادم رفت.",
+  "voice": "f"
+ },
+ "audio/tts/129cd068d89d.mp3": {
+  "text": "امروز سرِ کار نرو. بخواب!",
+  "voice": "d"
+ },
+ "audio/tts/4a108f4b5f2a.mp3": {
+  "text": "نمی‌تونم. ساعتِ ده جلسه دارم.",
+  "voice": "f"
+ },
+ "audio/tts/9872d2f5ff1e.mp3": {
+  "text": "تو همیشه جلسه داری!",
+  "voice": "d"
+ },
+ "audio/tts/scene_0acbb6c69a7b.mp3": {
+  "concat": [
+   "audio/tts/6e807d05affd.mp3",
+   "audio/tts/56ebf9ef2fcd.mp3",
+   "audio/tts/c48333a35a57.mp3",
+   "audio/tts/2c8d4e84cbd1.mp3",
+   "audio/tts/af79f7609deb.mp3",
+   "audio/tts/b6fdfc5b230d.mp3",
+   "audio/tts/129cd068d89d.mp3",
+   "audio/tts/4a108f4b5f2a.mp3",
+   "audio/tts/9872d2f5ff1e.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/1eb9a939f281.mp3": {
+  "text": "خونه‌ی بزرگ",
+  "voice": "d"
+ },
+ "audio/tts/21b6d01f3ee3.mp3": {
+  "text": "خونه‌ی بزرگ",
+  "voice": "f"
+ },
+ "audio/tts/1e11ee9bb4b3.mp3": {
+  "text": "خونه بزرگه",
+  "voice": "f"
+ },
+ "audio/tts/58088a22a525.mp3": {
+  "text": "خونه بزرگه",
+  "voice": "d"
+ },
+ "audio/tts/a168bb9c5955.mp3": {
+  "text": "چایِ داغ",
+  "voice": "d"
+ },
+ "audio/tts/599d2c7141d1.mp3": {
+  "text": "چایِ داغ",
+  "voice": "f"
+ },
+ "audio/tts/1d308e4465ed.mp3": {
+  "text": "چای داغه",
+  "voice": "f"
+ },
+ "audio/tts/e5fb2b044100.mp3": {
+  "text": "چای داغه",
+  "voice": "d"
+ },
+ "audio/tts/81ec00315fa2.mp3": {
+  "text": "دخترِ خوب",
+  "voice": "d"
+ },
+ "audio/tts/04d829bbdfa8.mp3": {
+  "text": "دخترِ خوب",
+  "voice": "f"
+ },
+ "audio/tts/78f538a2d05d.mp3": {
+  "text": "دختر خوبه",
+  "voice": "f"
+ },
+ "audio/tts/eaf4f295835c.mp3": {
+  "text": "دختر خوبه",
+  "voice": "d"
+ },
+ "audio/tts/3a003e5fd343.mp3": {
+  "text": "سرما خوردم",
+  "voice": "d"
+ },
+ "audio/tts/80a54ea426ec.mp3": {
+  "text": "کجا رفتی؟",
+  "voice": "f"
+ },
+ "audio/tts/16f33fcebd94.mp3": {
+  "text": "چی گفتی؟",
+  "voice": "d"
+ },
+ "audio/tts/d16d1492263d.mp3": {
+  "text": "بزرگ",
+  "voice": "f"
+ },
+ "audio/tts/c2a4a8ffb175.mp3": {
+  "text": "خوش گذشت",
+  "voice": "d"
+ },
+ "audio/tts/80b26305dde4.mp3": {
+  "text": "سرما خوردم",
+  "voice": "f"
+ },
+ "audio/tts/7d9dfec4cba6.mp3": {
+  "text": "پریروز",
+  "voice": "d"
+ },
+ "audio/tts/48487a5c50c8.mp3": {
+  "text": "چی گرفتی؟",
+  "voice": "f"
+ },
+ "audio/tts/bda62d03806e.mp3": {
+  "text": "یادت رفت؟",
+  "voice": "d"
+ },
+ "audio/tts/f473ce61eb95.mp3": {
+  "text": "دوشنبه‌ست. سام و معصومه سرِ میزِ صبحونه‌ان.",
+  "voice": "d"
+ },
+ "audio/tts/49675ab64e11.mp3": {
+  "text": "شنیدی؟",
+  "voice": "d"
+ },
+ "audio/tts/32188b0ad0df.mp3": {
+  "text": "چیو؟",
+  "voice": "f"
+ },
+ "audio/tts/4663f662f3f6.mp3": {
+  "text": "مهمونای همسایه… فهمیدم کی بودن!",
+  "voice": "d"
+ },
+ "audio/tts/fb77dc9cb5d3.mp3": {
+  "text": "خب؟ کی بودن؟",
+  "voice": "f"
+ },
+ "audio/tts/4a4a03e0a5f4.mp3": {
+  "text": "مادرش و یه خانومِ جوون. خیلی قشنگ بود!",
+  "voice": "d"
+ },
+ "audio/tts/f85d34610c85.mp3": {
+  "text": "از کجا فهمیدی؟",
+  "voice": "f"
+ },
+ "audio/tts/6fd21f47b569.mp3": {
+  "text": "از خانومِ طبقه‌ی پایین شنیدم.",
+  "voice": "d"
+ },
+ "audio/tts/4c2e976b5fc2.mp3": {
+  "text": "شاید دروغ می‌گه.",
+  "voice": "f"
+ },
+ "audio/tts/7e199053896b.mp3": {
+  "text": "نه! خودم دیدم. جمعه با هم رفتن بیرون، همه‌ش خندیدن!",
+  "voice": "d"
+ },
+ "audio/tts/fa2621139d79.mp3": {
+  "text": "پس به همسایه خوش گذشت!",
+  "voice": "f"
+ },
+ "audio/tts/b01ebb2c44f0.mp3": {
+  "text": "آره. ولی به کسی نگو!",
+  "voice": "d"
+ },
+ "audio/tts/scene_2f18c110dc3d.mp3": {
+  "concat": [
+   "audio/tts/f473ce61eb95.mp3",
+   "audio/tts/49675ab64e11.mp3",
+   "audio/tts/32188b0ad0df.mp3",
+   "audio/tts/4663f662f3f6.mp3",
+   "audio/tts/fb77dc9cb5d3.mp3",
+   "audio/tts/4a4a03e0a5f4.mp3",
+   "audio/tts/f85d34610c85.mp3",
+   "audio/tts/6fd21f47b569.mp3",
+   "audio/tts/4c2e976b5fc2.mp3",
+   "audio/tts/7e199053896b.mp3",
+   "audio/tts/fa2621139d79.mp3",
+   "audio/tts/b01ebb2c44f0.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/0d2cdb37241d.mp3": {
+  "text": "بوی جوی مولیان آید همی",
+  "voice": "f"
+ },
+ "audio/tts/415795aaf4be.mp3": {
+  "text": "یاد یار مهربان آید همی",
+  "voice": "f"
+ },
+ "audio/tts/873d99907e30.mp3": {
+  "text": "شنیدی؟",
+  "voice": "f"
+ },
+ "audio/tts/f45acf74fd39.mp3": {
+  "text": "فهمیدی؟",
+  "voice": "d"
+ },
+ "audio/tts/69dd997916b5.mp3": {
+  "text": "کی بهت گفت؟",
+  "voice": "f"
+ },
+ "audio/tts/6c6d0bf344f6.mp3": {
+  "text": "خودم دیدم.",
+  "voice": "d"
+ },
+ "audio/tts/aaf10ef1045d.mp3": {
+  "text": "باورم نشد!",
+  "voice": "f"
+ },
+ "audio/tts/947afa53e492.mp3": {
+  "text": "دروغ می‌گه!",
+  "voice": "f"
+ },
+ "audio/tts/98005f2683d0.mp3": {
+  "text": "نگفتم؟!",
+  "voice": "d"
+ },
+ "audio/tts/d9f78d5c149c.mp3": {
+  "text": "دروغگو کم‌حافظه است.",
+  "voice": "d"
+ },
+ "audio/tts/3c5731796157.mp3": {
+  "text": "تابستون",
+  "voice": "f"
+ },
+ "audio/tts/4f090782260f.mp3": {
+  "text": "زمستون",
+  "voice": "d"
+ },
+ "audio/tts/f4ed1a9ec445.mp3": {
+  "text": "بیمارستان",
+  "voice": "f"
+ },
+ "audio/tts/933b69d0330d.mp3": {
+  "text": "گلستان",
+  "voice": "d"
+ },
+ "audio/tts/593ab5327d7d.mp3": {
+  "text": "کودکستان",
+  "voice": "f"
+ },
+ "audio/tts/4352ebdaf26a.mp3": {
+  "text": "انگلستان",
+  "voice": "d"
+ },
+ "audio/tts/a3ce36610a94.mp3": {
+  "text": "خودم دیدم",
+  "voice": "f"
+ },
+ "audio/tts/969464c972e7.mp3": {
+  "text": "چی شد؟",
+  "voice": "d"
+ },
+ "audio/tts/1f126b6c1d0d.mp3": {
+  "text": "صبح بخیر!",
+  "voice": "d"
+ },
+ "audio/tts/d9fb514149fb.mp3": {
+  "text": "چطوری؟",
+  "voice": "f"
+ },
+ "audio/tts/67627b8c01fd.mp3": {
+  "text": "عزیزم",
+  "voice": "d"
+ },
+ "audio/tts/8989c6d30c98.mp3": {
+  "text": "عاشقتم",
+  "voice": "f"
+ },
+ "audio/tts/055c8567b12f.mp3": {
+  "text": "قربونت برم",
+  "voice": "d"
+ },
+ "audio/tts/5284506433f0.mp3": {
+  "text": "خوش گذشت؟",
+  "voice": "d"
+ },
+ "audio/tts/7eefac91bdba.mp3": {
+  "text": "هفته‌ی پیش",
+  "voice": "d"
+ },
+ "audio/tts/65d5cd6d6047.mp3": {
+  "text": "گفتار",
+  "voice": "f"
+ },
+ "audio/tts/28df780726cf.mp3": {
+  "text": "رفتار",
+  "voice": "d"
+ },
+ "audio/tts/5578f828dc2c.mp3": {
+  "text": "دیدار",
+  "voice": "f"
+ },
+ "audio/tts/a263338d0071.mp3": {
+  "text": "کردار",
+  "voice": "d"
+ },
+ "audio/tts/2203a87db7b2.mp3": {
+  "text": "خریدار",
+  "voice": "f"
+ },
+ "audio/tts/227ac8b2a1bf.mp3": {
+  "text": "خواستگار",
+  "voice": "d"
+ },
+ "audio/tts/6381bbfac50a.mp3": {
+  "text": "اول رفتیم پارک، بعدش یهو برف اومد",
+  "voice": "f"
+ },
+ "audio/tts/115f39a8d07c.mp3": {
+  "text": "خداحافظ",
+  "voice": "d"
+ },
+ "audio/tts/b2243c2672ca.mp3": {
+  "text": "هفته‌ی پیش چی کار کردی؟",
+  "voice": "f"
+ },
+ "audio/tts/40d9ffa5766f.mp3": {
+  "text": "رفتم بازار…",
+  "voice": "d"
+ },
+ "audio/tts/e68d2fa1c944.mp3": {
+  "text": "یه سیب خریدم.",
+  "voice": "f"
+ },
+ "audio/tts/0ff51866cea0.mp3": {
+  "text": "یه موز",
+  "voice": "d"
+ },
+ "audio/tts/ee352ef15457.mp3": {
+  "text": "یه نون",
+  "voice": "f"
+ },
+ "audio/tts/06775962c2ec.mp3": {
+  "text": "یه بستنی",
+  "voice": "d"
+ },
+ "audio/tts/1d7cdb69e3c4.mp3": {
+  "text": "یادت رفت!",
+  "voice": "f"
+ },
+ "audio/tts/eef70b392787.mp3": {
+  "text": "چی خریدی؟",
+  "voice": "f"
+ },
+ "audio/tts/68ca6788a5b6.mp3": {
+  "text": "یادت رفت؟",
+  "voice": "f"
+ },
+ "audio/tts/f255dd7b621c.mp3": {
+  "text": "بعدش چی شد؟",
+  "voice": "f"
+ },
+ "audio/tts/fbc234d170a9.mp3": {
+  "text": "همیشه می‌گی فردا!",
+  "voice": "f"
+ },
+ "audio/tts/4970cb5c74f0.mp3": {
+  "text": "بیار!",
+  "voice": "d"
+ },
+ "audio/tts/b171903bf743.mp3": {
+  "text": "بپز!",
+  "voice": "f"
+ },
+ "audio/tts/a018b179ce92.mp3": {
+  "text": "خوشمزه!",
+  "voice": "d"
+ },
+ "audio/tts/0eff0135efed.mp3": {
+  "text": "سیر شدم.",
+  "voice": "f"
+ },
+ "audio/tts/94edb3552c23.mp3": {
+  "text": "کثیف",
+  "voice": "d"
+ },
+ "audio/tts/a075c2a335b2.mp3": {
+  "text": "دارو",
+  "voice": "d"
+ },
+ "audio/tts/d366c255df74.mp3": {
+  "text": "بخواب!",
+  "voice": "f"
+ },
+ "audio/tts/0d7eae5b122e.mp3": {
+  "text": "دوش بگیر!",
+  "voice": "d"
+ },
+ "audio/tts/d873f5b8f529.mp3": {
+  "text": "یادت نره!",
+  "voice": "f"
+ },
+ "audio/tts/7dc02588114a.mp3": {
+  "text": "کاپشن",
+  "voice": "d"
+ },
+ "audio/tts/b913f990560c.mp3": {
+  "text": "برگرد!",
+  "voice": "d"
+ },
+ "audio/tts/5aafc0fb7286.mp3": {
+  "text": "هفته‌ی پیش چی کار کردی؟",
+  "voice": "d"
+ },
+ "audio/tts/3e3192dd77d0.mp3": {
+  "text": "بهترین روزت کدوم بود؟",
+  "voice": "f"
+ },
+ "audio/tts/0419947cdac8.mp3": {
+  "text": "چرا؟",
+  "voice": "d"
+ },
+ "audio/tts/80fc628e1386.mp3": {
+  "text": "پنج‌شنبه مهمون داشتیم.",
+  "voice": "f"
+ },
+ "audio/tts/0aca60e14e1d.mp3": {
+  "text": "من بوقلمون پختم!",
+  "voice": "d"
+ },
+ "audio/tts/6c8493ac8ac3.mp3": {
+  "text": "خیلی خوش گذشت.",
+  "voice": "f"
+ },
+ "audio/tts/a9006b12e05a.mp3": {
+  "text": "روندن",
+  "voice": "d"
+ },
+ "audio/tts/a5ecd5775f10.mp3": {
+  "text": "روندن",
+  "voice": "f"
+ },
+ "audio/tts/debbbe8a8fb2.mp3": {
+  "text": "می‌رونم",
+  "voice": "d"
+ },
+ "audio/tts/b3b18a390dfc.mp3": {
+  "text": "می‌رونی",
+  "voice": "f"
+ },
+ "audio/tts/323c31b62342.mp3": {
+  "text": "می‌رونه",
+  "voice": "d"
+ },
+ "audio/tts/b07702f5ad0d.mp3": {
+  "text": "می‌رونیم",
+  "voice": "f"
+ },
+ "audio/tts/b1b5832bfaae.mp3": {
+  "text": "می‌رونین",
+  "voice": "d"
+ },
+ "audio/tts/59a429131171.mp3": {
+  "text": "می‌رونن",
+  "voice": "f"
+ },
+ "audio/tts/bce5913019aa.mp3": {
+  "text": "روندم",
+  "voice": "d"
+ },
+ "audio/tts/37a9951da90e.mp3": {
+  "text": "روندی",
+  "voice": "f"
+ },
+ "audio/tts/a046033df6dc.mp3": {
+  "text": "روند",
+  "voice": "d"
+ },
+ "audio/tts/6234a0c827c8.mp3": {
+  "text": "روندیم",
+  "voice": "f"
+ },
+ "audio/tts/590737dc479f.mp3": {
+  "text": "روندین",
+  "voice": "d"
+ },
+ "audio/tts/93bd6b6e7063.mp3": {
+  "text": "نمی‌رونم",
+  "voice": "d"
+ },
+ "audio/tts/6f8918f97bbf.mp3": {
+  "text": "نمی‌رونی",
+  "voice": "f"
+ },
+ "audio/tts/64a67470163f.mp3": {
+  "text": "نمی‌رونه",
+  "voice": "d"
+ },
+ "audio/tts/e68f17e11624.mp3": {
+  "text": "نمی‌رونیم",
+  "voice": "f"
+ },
+ "audio/tts/642ec19d2655.mp3": {
+  "text": "نمی‌رونین",
+  "voice": "d"
+ },
+ "audio/tts/6ca8060f03c2.mp3": {
+  "text": "نمی‌رونن",
+  "voice": "f"
+ },
+ "audio/tts/488382835f69.mp3": {
+  "text": "نروندم",
+  "voice": "d"
+ },
+ "audio/tts/dd13e4f0cba0.mp3": {
+  "text": "نروندی",
+  "voice": "f"
+ },
+ "audio/tts/0e67f129857d.mp3": {
+  "text": "نروند",
+  "voice": "d"
+ },
+ "audio/tts/8e541c228f75.mp3": {
+  "text": "نروندیم",
+  "voice": "f"
+ },
+ "audio/tts/3d41ef2951d1.mp3": {
+  "text": "نروندین",
+  "voice": "d"
+ },
+ "audio/tts/40a806e68a2b.mp3": {
+  "text": "نروندن",
+  "voice": "f"
+ },
+ "audio/tts/d88131e812a9.mp3": {
+  "text": "برون",
+  "voice": "d"
+ },
+ "audio/tts/46e0889456e9.mp3": {
+  "text": "برونین",
+  "voice": "f"
+ },
+ "audio/tts/91be4be8e09e.mp3": {
+  "text": "نرون",
+  "voice": "d"
+ },
+ "audio/tts/62bd8bbc3424.mp3": {
+  "text": "نرونین",
+  "voice": "f"
+ },
+ "audio/tts/17d8c61de30d.mp3": {
+  "text": "موندن",
+  "voice": "d"
+ },
+ "audio/tts/1e9b33740f2c.mp3": {
+  "text": "موندن",
+  "voice": "f"
+ },
+ "audio/tts/ccb039bc477a.mp3": {
+  "text": "می‌مونم",
+  "voice": "d"
+ },
+ "audio/tts/b3e6675dd4d9.mp3": {
+  "text": "می‌مونی",
+  "voice": "f"
+ },
+ "audio/tts/022375f8b523.mp3": {
+  "text": "می‌مونه",
+  "voice": "d"
+ },
+ "audio/tts/f814cd52d3f7.mp3": {
+  "text": "می‌مونیم",
+  "voice": "f"
+ },
+ "audio/tts/1464df51de34.mp3": {
+  "text": "می‌مونین",
+  "voice": "d"
+ },
+ "audio/tts/ab2d88f12136.mp3": {
+  "text": "می‌مونن",
+  "voice": "f"
+ },
+ "audio/tts/7a00b0324ad7.mp3": {
+  "text": "موندم",
+  "voice": "d"
+ },
+ "audio/tts/b5465f3f6260.mp3": {
+  "text": "موندی",
+  "voice": "f"
+ },
+ "audio/tts/5de0327f0c5d.mp3": {
+  "text": "موند",
+  "voice": "d"
+ },
+ "audio/tts/de77850cbc7b.mp3": {
+  "text": "موندیم",
+  "voice": "f"
+ },
+ "audio/tts/83d00519f97d.mp3": {
+  "text": "موندین",
+  "voice": "d"
+ },
+ "audio/tts/cb97284b0fb3.mp3": {
+  "text": "نمی‌مونم",
+  "voice": "d"
+ },
+ "audio/tts/ebf786b3a29c.mp3": {
+  "text": "نمی‌مونی",
+  "voice": "f"
+ },
+ "audio/tts/bb1b591c6567.mp3": {
+  "text": "نمی‌مونه",
+  "voice": "d"
+ },
+ "audio/tts/6d8d0276874c.mp3": {
+  "text": "نمی‌مونیم",
+  "voice": "f"
+ },
+ "audio/tts/c50ddc978b8b.mp3": {
+  "text": "نمی‌مونین",
+  "voice": "d"
+ },
+ "audio/tts/6b694fca66d5.mp3": {
+  "text": "نمی‌مونن",
+  "voice": "f"
+ },
+ "audio/tts/bd16e3327f8e.mp3": {
+  "text": "نموندم",
+  "voice": "d"
+ },
+ "audio/tts/5054a93cf2d5.mp3": {
+  "text": "نموندی",
+  "voice": "f"
+ },
+ "audio/tts/c0b5bdd1839d.mp3": {
+  "text": "نموند",
+  "voice": "d"
+ },
+ "audio/tts/6e0b90e2d093.mp3": {
+  "text": "نموندیم",
+  "voice": "f"
+ },
+ "audio/tts/d3db23f69d2e.mp3": {
+  "text": "نموندین",
+  "voice": "d"
+ },
+ "audio/tts/c383ff0a63fd.mp3": {
+  "text": "نموندن",
+  "voice": "f"
+ },
+ "audio/tts/4c787bfe0309.mp3": {
+  "text": "بمون",
+  "voice": "d"
+ },
+ "audio/tts/b65e29952687.mp3": {
+  "text": "بمونین",
+  "voice": "f"
+ },
+ "audio/tts/0c8fb77d1be9.mp3": {
+  "text": "نمون",
+  "voice": "d"
+ },
+ "audio/tts/974b1b4f1206.mp3": {
+  "text": "نمونین",
+  "voice": "f"
+ },
+ "audio/tts/04d18a27bd1e.mp3": {
+  "text": "گذاشتن",
+  "voice": "d"
+ },
+ "audio/tts/f281e600e46a.mp3": {
+  "text": "گذاشتن",
+  "voice": "f"
+ },
+ "audio/tts/c5534bf32d35.mp3": {
+  "text": "می‌ذارم",
+  "voice": "d"
+ },
+ "audio/tts/dc45a3eb8da0.mp3": {
+  "text": "می‌ذاری",
+  "voice": "f"
+ },
+ "audio/tts/fec120d58ce1.mp3": {
+  "text": "می‌ذاره",
+  "voice": "d"
+ },
+ "audio/tts/81f851dc4543.mp3": {
+  "text": "می‌ذاریم",
+  "voice": "f"
+ },
+ "audio/tts/478000c3e1f9.mp3": {
+  "text": "می‌ذارین",
+  "voice": "d"
+ },
+ "audio/tts/42007f8e1bbe.mp3": {
+  "text": "می‌ذارن",
+  "voice": "f"
+ },
+ "audio/tts/f24d02244d86.mp3": {
+  "text": "گذاشتم",
+  "voice": "d"
+ },
+ "audio/tts/7f89d4f95eaf.mp3": {
+  "text": "گذاشتی",
+  "voice": "f"
+ },
+ "audio/tts/2181c1e48f6b.mp3": {
+  "text": "گذاشت",
+  "voice": "d"
+ },
+ "audio/tts/952b74d46f5f.mp3": {
+  "text": "گذاشتیم",
+  "voice": "f"
+ },
+ "audio/tts/5bc558b40fc2.mp3": {
+  "text": "گذاشتین",
+  "voice": "d"
+ },
+ "audio/tts/e15116ae6de0.mp3": {
+  "text": "نمی‌ذارم",
+  "voice": "d"
+ },
+ "audio/tts/8df10b0e3a5c.mp3": {
+  "text": "نمی‌ذاری",
+  "voice": "f"
+ },
+ "audio/tts/9db411b9f845.mp3": {
+  "text": "نمی‌ذاره",
+  "voice": "d"
+ },
+ "audio/tts/b11594d9dbf9.mp3": {
+  "text": "نمی‌ذاریم",
+  "voice": "f"
+ },
+ "audio/tts/d44ddd76a652.mp3": {
+  "text": "نمی‌ذارین",
+  "voice": "d"
+ },
+ "audio/tts/8ac51e80a0ac.mp3": {
+  "text": "نمی‌ذارن",
+  "voice": "f"
+ },
+ "audio/tts/9f3351c0cb2a.mp3": {
+  "text": "نگذاشتم",
+  "voice": "d"
+ },
+ "audio/tts/7804745e6d52.mp3": {
+  "text": "نگذاشتی",
+  "voice": "f"
+ },
+ "audio/tts/7a7a58464add.mp3": {
+  "text": "نگذاشت",
+  "voice": "d"
+ },
+ "audio/tts/034d24019903.mp3": {
+  "text": "نگذاشتیم",
+  "voice": "f"
+ },
+ "audio/tts/83cf01d6ef67.mp3": {
+  "text": "نگذاشتین",
+  "voice": "d"
+ },
+ "audio/tts/9657a8ab36da.mp3": {
+  "text": "نگذاشتن",
+  "voice": "f"
+ },
+ "audio/tts/1036e96358d7.mp3": {
+  "text": "بذار",
+  "voice": "d"
+ },
+ "audio/tts/71473461a464.mp3": {
+  "text": "بذارین",
+  "voice": "f"
+ },
+ "audio/tts/e926187b3ea6.mp3": {
+  "text": "نذار",
+  "voice": "d"
+ },
+ "audio/tts/9e7861cdb6de.mp3": {
+  "text": "نذارین",
+  "voice": "f"
+ },
+ "audio/tts/d729cc58fd20.mp3": {
+  "text": "پوشیدن",
+  "voice": "d"
+ },
+ "audio/tts/885564c2aa55.mp3": {
+  "text": "پوشیدن",
+  "voice": "f"
+ },
+ "audio/tts/e3ec49bce889.mp3": {
+  "text": "می‌پوشم",
+  "voice": "d"
+ },
+ "audio/tts/30bf59586664.mp3": {
+  "text": "می‌پوشی",
+  "voice": "f"
+ },
+ "audio/tts/aeee9e1cde2e.mp3": {
+  "text": "می‌پوشه",
+  "voice": "d"
+ },
+ "audio/tts/e0a249245c8a.mp3": {
+  "text": "می‌پوشیم",
+  "voice": "f"
+ },
+ "audio/tts/2dced6d77794.mp3": {
+  "text": "می‌پوشین",
+  "voice": "d"
+ },
+ "audio/tts/52eaa42615cd.mp3": {
+  "text": "می‌پوشن",
+  "voice": "f"
+ },
+ "audio/tts/19ac2efb9d7a.mp3": {
+  "text": "پوشیدم",
+  "voice": "d"
+ },
+ "audio/tts/a059857b7acf.mp3": {
+  "text": "پوشیدی",
+  "voice": "f"
+ },
+ "audio/tts/a9f738a1cbab.mp3": {
+  "text": "پوشید",
+  "voice": "d"
+ },
+ "audio/tts/0656fabe5322.mp3": {
+  "text": "پوشیدیم",
+  "voice": "f"
+ },
+ "audio/tts/e781f3871b2e.mp3": {
+  "text": "پوشیدین",
+  "voice": "d"
+ },
+ "audio/tts/1e35f5e4db28.mp3": {
+  "text": "نمی‌پوشم",
+  "voice": "d"
+ },
+ "audio/tts/21ff21b9003f.mp3": {
+  "text": "نمی‌پوشی",
+  "voice": "f"
+ },
+ "audio/tts/47d63516fd76.mp3": {
+  "text": "نمی‌پوشه",
+  "voice": "d"
+ },
+ "audio/tts/e73808222b74.mp3": {
+  "text": "نمی‌پوشیم",
+  "voice": "f"
+ },
+ "audio/tts/7a8673abbf33.mp3": {
+  "text": "نمی‌پوشین",
+  "voice": "d"
+ },
+ "audio/tts/1cbf70534379.mp3": {
+  "text": "نمی‌پوشن",
+  "voice": "f"
+ },
+ "audio/tts/1afa7b7fc476.mp3": {
+  "text": "نپوشیدم",
+  "voice": "d"
+ },
+ "audio/tts/851fd999a0ca.mp3": {
+  "text": "نپوشیدی",
+  "voice": "f"
+ },
+ "audio/tts/70fb5dd59c00.mp3": {
+  "text": "نپوشید",
+  "voice": "d"
+ },
+ "audio/tts/712420aa5268.mp3": {
+  "text": "نپوشیدیم",
+  "voice": "f"
+ },
+ "audio/tts/cace2ec9a0d4.mp3": {
+  "text": "نپوشیدین",
+  "voice": "d"
+ },
+ "audio/tts/b5572709677b.mp3": {
+  "text": "نپوشیدن",
+  "voice": "f"
+ },
+ "audio/tts/e1788c484b2a.mp3": {
+  "text": "بپوش",
+  "voice": "d"
+ },
+ "audio/tts/70bd5c0b26f9.mp3": {
+  "text": "بپوشین",
+  "voice": "f"
+ },
+ "audio/tts/b6953db4404f.mp3": {
+  "text": "نپوش",
+  "voice": "d"
+ },
+ "audio/tts/93bb694c3c2b.mp3": {
+  "text": "نپوشین",
+  "voice": "f"
+ },
+ "audio/tts/93c11ee7c4ff.mp3": {
+  "text": "بیام",
+  "voice": "d"
+ },
+ "audio/tts/360fe634f13b.mp3": {
+  "text": "بیای",
+  "voice": "f"
+ },
+ "audio/tts/2b14298f9218.mp3": {
+  "text": "بیاد",
+  "voice": "d"
+ },
+ "audio/tts/dc6f898c4e5e.mp3": {
+  "text": "بیایم",
+  "voice": "f"
+ },
+ "audio/tts/78872fe15d97.mp3": {
+  "text": "بیان",
+  "voice": "f"
+ },
+ "audio/tts/d4c67416c268.mp3": {
+  "text": "نیام",
+  "voice": "d"
+ },
+ "audio/tts/d3c31765a802.mp3": {
+  "text": "نیای",
+  "voice": "f"
+ },
+ "audio/tts/1b170d92dcd5.mp3": {
+  "text": "نیاد",
+  "voice": "d"
+ },
+ "audio/tts/e9af24466e95.mp3": {
+  "text": "نیایم",
+  "voice": "f"
+ },
+ "audio/tts/a3ffb68e266d.mp3": {
+  "text": "نیان",
+  "voice": "f"
+ },
+ "audio/tts/7d5d4b41239c.mp3": {
+  "text": "برم",
+  "voice": "d"
+ },
+ "audio/tts/5bc8b5d38391.mp3": {
+  "text": "بری",
+  "voice": "f"
+ },
+ "audio/tts/c2d38ee4d4d8.mp3": {
+  "text": "بره",
+  "voice": "d"
+ },
+ "audio/tts/04a933c1fb3f.mp3": {
+  "text": "بریم",
+  "voice": "f"
+ },
+ "audio/tts/3385737eac05.mp3": {
+  "text": "برن",
+  "voice": "f"
+ },
+ "audio/tts/7ff36a12af9d.mp3": {
+  "text": "نرم",
+  "voice": "d"
+ },
+ "audio/tts/aace4615880c.mp3": {
+  "text": "نری",
+  "voice": "f"
+ },
+ "audio/tts/51f632c7d0c7.mp3": {
+  "text": "نره",
+  "voice": "d"
+ },
+ "audio/tts/8ff406b7776a.mp3": {
+  "text": "نریم",
+  "voice": "f"
+ },
+ "audio/tts/ef681a890ea4.mp3": {
+  "text": "نرن",
+  "voice": "f"
+ },
+ "audio/tts/855b53a24671.mp3": {
+  "text": "بلند شم",
+  "voice": "d"
+ },
+ "audio/tts/cc02a4c3c1fa.mp3": {
+  "text": "بلند شی",
+  "voice": "f"
+ },
+ "audio/tts/d5fd7d7ccabd.mp3": {
+  "text": "بلند شه",
+  "voice": "d"
+ },
+ "audio/tts/5ce2701d1579.mp3": {
+  "text": "بلند شیم",
+  "voice": "f"
+ },
+ "audio/tts/b793b63d25eb.mp3": {
+  "text": "بلند شن",
+  "voice": "f"
+ },
+ "audio/tts/c927b590e716.mp3": {
+  "text": "بلند نشم",
+  "voice": "d"
+ },
+ "audio/tts/05799575ba2c.mp3": {
+  "text": "بلند نشی",
+  "voice": "f"
+ },
+ "audio/tts/7415985273a8.mp3": {
+  "text": "بلند نشه",
+  "voice": "d"
+ },
+ "audio/tts/4e127297a225.mp3": {
+  "text": "بلند نشیم",
+  "voice": "f"
+ },
+ "audio/tts/81c5f9f36f7c.mp3": {
+  "text": "بلند نشن",
+  "voice": "f"
+ },
+ "audio/tts/e6c4cb1b1f39.mp3": {
+  "text": "بیدار شم",
+  "voice": "d"
+ },
+ "audio/tts/eacf46bab73d.mp3": {
+  "text": "بیدار شی",
+  "voice": "f"
+ },
+ "audio/tts/185fce4d2421.mp3": {
+  "text": "بیدار شه",
+  "voice": "d"
+ },
+ "audio/tts/5c9454a79a2d.mp3": {
+  "text": "بیدار شیم",
+  "voice": "f"
+ },
+ "audio/tts/8822b35222ee.mp3": {
+  "text": "بیدار شین",
+  "voice": "d"
+ },
+ "audio/tts/040aab695306.mp3": {
+  "text": "بیدار شن",
+  "voice": "f"
+ },
+ "audio/tts/f2a647a06038.mp3": {
+  "text": "بیدار نشم",
+  "voice": "d"
+ },
+ "audio/tts/0351332a19b3.mp3": {
+  "text": "بیدار نشی",
+  "voice": "f"
+ },
+ "audio/tts/2fb4c5ad4794.mp3": {
+  "text": "بیدار نشه",
+  "voice": "d"
+ },
+ "audio/tts/ca49b8943c94.mp3": {
+  "text": "بیدار نشیم",
+  "voice": "f"
+ },
+ "audio/tts/fa4fa2198178.mp3": {
+  "text": "بیدار نشین",
+  "voice": "d"
+ },
+ "audio/tts/d53267d03bd9.mp3": {
+  "text": "بیدار نشن",
+  "voice": "f"
+ },
+ "audio/tts/45ada1413ab7.mp3": {
+  "text": "بشم",
+  "voice": "d"
+ },
+ "audio/tts/bbc57e5e126d.mp3": {
+  "text": "بشی",
+  "voice": "f"
+ },
+ "audio/tts/ac39f2afa11c.mp3": {
+  "text": "بشه",
+  "voice": "d"
+ },
+ "audio/tts/2f25890a0584.mp3": {
+  "text": "بشیم",
+  "voice": "f"
+ },
+ "audio/tts/e43393bdf237.mp3": {
+  "text": "بشن",
+  "voice": "f"
+ },
+ "audio/tts/071dcce5e739.mp3": {
+  "text": "نشم",
+  "voice": "d"
+ },
+ "audio/tts/af41f737679b.mp3": {
+  "text": "نشی",
+  "voice": "f"
+ },
+ "audio/tts/4da1124df212.mp3": {
+  "text": "نشه",
+  "voice": "d"
+ },
+ "audio/tts/7abf29d7f061.mp3": {
+  "text": "نشیم",
+  "voice": "f"
+ },
+ "audio/tts/5efa00ba59e3.mp3": {
+  "text": "نشن",
+  "voice": "f"
+ },
+ "audio/tts/aba4e91df15f.mp3": {
+  "text": "بشینم",
+  "voice": "d"
+ },
+ "audio/tts/5d505926207f.mp3": {
+  "text": "بشینی",
+  "voice": "f"
+ },
+ "audio/tts/7cd70afcf931.mp3": {
+  "text": "بشینه",
+  "voice": "d"
+ },
+ "audio/tts/b2445dcfbfd4.mp3": {
+  "text": "بشینیم",
+  "voice": "f"
+ },
+ "audio/tts/780fc98995e5.mp3": {
+  "text": "بشینن",
+  "voice": "f"
+ },
+ "audio/tts/dd4294140111.mp3": {
+  "text": "نشینم",
+  "voice": "d"
+ },
+ "audio/tts/399810a18546.mp3": {
+  "text": "نشینی",
+  "voice": "f"
+ },
+ "audio/tts/0faba400fadf.mp3": {
+  "text": "نشینه",
+  "voice": "d"
+ },
+ "audio/tts/e566ff7d2716.mp3": {
+  "text": "نشینیم",
+  "voice": "f"
+ },
+ "audio/tts/d61d3bd21c2f.mp3": {
+  "text": "نشینن",
+  "voice": "f"
+ },
+ "audio/tts/83cb85390244.mp3": {
+  "text": "خوب باشم",
+  "voice": "d"
+ },
+ "audio/tts/63086fc8410b.mp3": {
+  "text": "خوب باشی",
+  "voice": "f"
+ },
+ "audio/tts/d87990f9843d.mp3": {
+  "text": "خوب باشه",
+  "voice": "d"
+ },
+ "audio/tts/f1ab48afdec0.mp3": {
+  "text": "خوب باشیم",
+  "voice": "f"
+ },
+ "audio/tts/a3e5fb8bfa19.mp3": {
+  "text": "خوب باشن",
+  "voice": "f"
+ },
+ "audio/tts/b87bdf367931.mp3": {
+  "text": "خوب نباشم",
+  "voice": "d"
+ },
+ "audio/tts/3576717fb14b.mp3": {
+  "text": "خوب نباشی",
+  "voice": "f"
+ },
+ "audio/tts/697b6c763b05.mp3": {
+  "text": "خوب نباشه",
+  "voice": "d"
+ },
+ "audio/tts/959be6b5511f.mp3": {
+  "text": "خوب نباشیم",
+  "voice": "f"
+ },
+ "audio/tts/a4391e9858b6.mp3": {
+  "text": "خوب نباشن",
+  "voice": "f"
+ },
+ "audio/tts/a2e01a918b70.mp3": {
+  "text": "خوشحال باشم",
+  "voice": "d"
+ },
+ "audio/tts/8db51bafe05a.mp3": {
+  "text": "خوشحال باشی",
+  "voice": "f"
+ },
+ "audio/tts/1717658c6f28.mp3": {
+  "text": "خوشحال باشه",
+  "voice": "d"
+ },
+ "audio/tts/1dcacce94318.mp3": {
+  "text": "خوشحال باشیم",
+  "voice": "f"
+ },
+ "audio/tts/268a325f85d4.mp3": {
+  "text": "خوشحال باشین",
+  "voice": "d"
+ },
+ "audio/tts/550febb77e66.mp3": {
+  "text": "خوشحال باشن",
+  "voice": "f"
+ },
+ "audio/tts/dcc963a5fdf6.mp3": {
+  "text": "خوشحال نباشم",
+  "voice": "d"
+ },
+ "audio/tts/dca44d91236a.mp3": {
+  "text": "خوشحال نباشی",
+  "voice": "f"
+ },
+ "audio/tts/04f3962cfeaf.mp3": {
+  "text": "خوشحال نباشه",
+  "voice": "d"
+ },
+ "audio/tts/11e1f46ff4c8.mp3": {
+  "text": "خوشحال نباشیم",
+  "voice": "f"
+ },
+ "audio/tts/1f17e7bc4cd0.mp3": {
+  "text": "خوشحال نباشین",
+  "voice": "d"
+ },
+ "audio/tts/0bd46d541424.mp3": {
+  "text": "خوشحال نباشن",
+  "voice": "f"
+ },
+ "audio/tts/886c01458f68.mp3": {
+  "text": "خسته باشم",
+  "voice": "d"
+ },
+ "audio/tts/dff6b1db0d48.mp3": {
+  "text": "خسته باشی",
+  "voice": "f"
+ },
+ "audio/tts/9a6bc2da03f3.mp3": {
+  "text": "خسته باشه",
+  "voice": "d"
+ },
+ "audio/tts/d1cc90292593.mp3": {
+  "text": "خسته باشیم",
+  "voice": "f"
+ },
+ "audio/tts/840654fac043.mp3": {
+  "text": "خسته باشن",
+  "voice": "f"
+ },
+ "audio/tts/d3b55660aa4a.mp3": {
+  "text": "خسته نباشم",
+  "voice": "d"
+ },
+ "audio/tts/c82828d1133a.mp3": {
+  "text": "خسته نباشه",
+  "voice": "d"
+ },
+ "audio/tts/bfa6a23caff7.mp3": {
+  "text": "خسته نباشیم",
+  "voice": "f"
+ },
+ "audio/tts/c7ae76c968a0.mp3": {
+  "text": "خسته نباشن",
+  "voice": "f"
+ },
+ "audio/tts/bd29f3942a7e.mp3": {
+  "text": "صبر کنم",
+  "voice": "d"
+ },
+ "audio/tts/6f5bae987ada.mp3": {
+  "text": "صبر کنی",
+  "voice": "f"
+ },
+ "audio/tts/4e7d4d75ab17.mp3": {
+  "text": "صبر کنه",
+  "voice": "d"
+ },
+ "audio/tts/f7a31a090c7d.mp3": {
+  "text": "صبر کنیم",
+  "voice": "f"
+ },
+ "audio/tts/3b3908fb7938.mp3": {
+  "text": "صبر کنن",
+  "voice": "f"
+ },
+ "audio/tts/640c553e9d0a.mp3": {
+  "text": "صبر نکنم",
+  "voice": "d"
+ },
+ "audio/tts/65a0ad2fbf29.mp3": {
+  "text": "صبر نکنی",
+  "voice": "f"
+ },
+ "audio/tts/f1a22aab8997.mp3": {
+  "text": "صبر نکنه",
+  "voice": "d"
+ },
+ "audio/tts/39714aee1e01.mp3": {
+  "text": "صبر نکنیم",
+  "voice": "f"
+ },
+ "audio/tts/156682dedd4d.mp3": {
+  "text": "صبر نکنن",
+  "voice": "f"
+ },
+ "audio/tts/9ef507481e83.mp3": {
+  "text": "عجله کنم",
+  "voice": "d"
+ },
+ "audio/tts/828a84db18df.mp3": {
+  "text": "عجله کنی",
+  "voice": "f"
+ },
+ "audio/tts/015ec9884ac2.mp3": {
+  "text": "عجله کنه",
+  "voice": "d"
+ },
+ "audio/tts/80a115721f2e.mp3": {
+  "text": "عجله کنیم",
+  "voice": "f"
+ },
+ "audio/tts/98f46a04152f.mp3": {
+  "text": "عجله کنین",
+  "voice": "d"
+ },
+ "audio/tts/db6978513f7e.mp3": {
+  "text": "عجله کنن",
+  "voice": "f"
+ },
+ "audio/tts/10af5b86e7da.mp3": {
+  "text": "عجله نکنم",
+  "voice": "d"
+ },
+ "audio/tts/3098e2c4ef8e.mp3": {
+  "text": "عجله نکنی",
+  "voice": "f"
+ },
+ "audio/tts/022f909cf5b9.mp3": {
+  "text": "عجله نکنه",
+  "voice": "d"
+ },
+ "audio/tts/ba859cac59bb.mp3": {
+  "text": "عجله نکنیم",
+  "voice": "f"
+ },
+ "audio/tts/299e2fa28a43.mp3": {
+  "text": "عجله نکنین",
+  "voice": "d"
+ },
+ "audio/tts/b2771001b6ac.mp3": {
+  "text": "عجله نکنن",
+  "voice": "f"
+ },
+ "audio/tts/7dd8f75c6671.mp3": {
+  "text": "نگاه کنم",
+  "voice": "d"
+ },
+ "audio/tts/3bd0d489e91b.mp3": {
+  "text": "نگاه کنی",
+  "voice": "f"
+ },
+ "audio/tts/03c0620b9ee3.mp3": {
+  "text": "نگاه کنه",
+  "voice": "d"
+ },
+ "audio/tts/2ef7abea63e3.mp3": {
+  "text": "نگاه کنیم",
+  "voice": "f"
+ },
+ "audio/tts/bcd60ac8a683.mp3": {
+  "text": "نگاه کنن",
+  "voice": "f"
+ },
+ "audio/tts/42e12822c4c2.mp3": {
+  "text": "نگاه نکنم",
+  "voice": "d"
+ },
+ "audio/tts/e071bca8f92f.mp3": {
+  "text": "نگاه نکنی",
+  "voice": "f"
+ },
+ "audio/tts/9d03cd2d77b1.mp3": {
+  "text": "نگاه نکنه",
+  "voice": "d"
+ },
+ "audio/tts/0350f3ec922d.mp3": {
+  "text": "نگاه نکنیم",
+  "voice": "f"
+ },
+ "audio/tts/aaaf41c0156f.mp3": {
+  "text": "نگاه نکنن",
+  "voice": "f"
+ },
+ "audio/tts/a1487d5baa5e.mp3": {
+  "text": "بکنم",
+  "voice": "d"
+ },
+ "audio/tts/21438d05ba1c.mp3": {
+  "text": "بکنی",
+  "voice": "f"
+ },
+ "audio/tts/fed0625a4aa8.mp3": {
+  "text": "بکنه",
+  "voice": "d"
+ },
+ "audio/tts/eb62bb4e5da4.mp3": {
+  "text": "بکنیم",
+  "voice": "f"
+ },
+ "audio/tts/1d4500cb035e.mp3": {
+  "text": "بکنین",
+  "voice": "d"
+ },
+ "audio/tts/cd7e89938f9a.mp3": {
+  "text": "بکنن",
+  "voice": "f"
+ },
+ "audio/tts/3cd1d172f412.mp3": {
+  "text": "نکنم",
+  "voice": "d"
+ },
+ "audio/tts/f69c86b8d885.mp3": {
+  "text": "نکنی",
+  "voice": "f"
+ },
+ "audio/tts/1e10bb5eecbd.mp3": {
+  "text": "نکنه",
+  "voice": "d"
+ },
+ "audio/tts/986c84e6ce96.mp3": {
+  "text": "نکنیم",
+  "voice": "f"
+ },
+ "audio/tts/70110fcd2541.mp3": {
+  "text": "نکنین",
+  "voice": "d"
+ },
+ "audio/tts/c741247003e6.mp3": {
+  "text": "نکنن",
+  "voice": "f"
+ },
+ "audio/tts/c6593f33296d.mp3": {
+  "text": "ببینم",
+  "voice": "d"
+ },
+ "audio/tts/2afb487d259d.mp3": {
+  "text": "ببینی",
+  "voice": "f"
+ },
+ "audio/tts/0966f8ae1afd.mp3": {
+  "text": "ببینه",
+  "voice": "d"
+ },
+ "audio/tts/f560992bded2.mp3": {
+  "text": "ببینیم",
+  "voice": "f"
+ },
+ "audio/tts/dbebce8cd347.mp3": {
+  "text": "ببینین",
+  "voice": "d"
+ },
+ "audio/tts/ff628e2ec97a.mp3": {
+  "text": "ببینن",
+  "voice": "f"
+ },
+ "audio/tts/292549a8e7ee.mp3": {
+  "text": "نبینم",
+  "voice": "d"
+ },
+ "audio/tts/ac17d513d680.mp3": {
+  "text": "نبینی",
+  "voice": "f"
+ },
+ "audio/tts/79248b9cd090.mp3": {
+  "text": "نبینه",
+  "voice": "d"
+ },
+ "audio/tts/e40cf7e3b58d.mp3": {
+  "text": "نبینیم",
+  "voice": "f"
+ },
+ "audio/tts/97f16599ae23.mp3": {
+  "text": "نبینین",
+  "voice": "d"
+ },
+ "audio/tts/1708b5b8e85c.mp3": {
+  "text": "نبینن",
+  "voice": "f"
+ },
+ "audio/tts/d3c96d40ff57.mp3": {
+  "text": "بخورم",
+  "voice": "d"
+ },
+ "audio/tts/d56b870c9716.mp3": {
+  "text": "بخوری",
+  "voice": "f"
+ },
+ "audio/tts/8e5254b811f6.mp3": {
+  "text": "بخوره",
+  "voice": "d"
+ },
+ "audio/tts/76dca46c6688.mp3": {
+  "text": "بخوریم",
+  "voice": "f"
+ },
+ "audio/tts/820e0f904a9d.mp3": {
+  "text": "بخورین",
+  "voice": "d"
+ },
+ "audio/tts/e0b78c70740c.mp3": {
+  "text": "بخورن",
+  "voice": "f"
+ },
+ "audio/tts/05cd404a1577.mp3": {
+  "text": "نخورم",
+  "voice": "d"
+ },
+ "audio/tts/50ddf93752ff.mp3": {
+  "text": "نخوری",
+  "voice": "f"
+ },
+ "audio/tts/984949c64093.mp3": {
+  "text": "نخوره",
+  "voice": "d"
+ },
+ "audio/tts/d0e33e7cff38.mp3": {
+  "text": "نخوریم",
+  "voice": "f"
+ },
+ "audio/tts/a04c88bd7bb7.mp3": {
+  "text": "نخورین",
+  "voice": "d"
+ },
+ "audio/tts/4a8313c7512e.mp3": {
+  "text": "نخورن",
+  "voice": "f"
+ },
+ "audio/tts/b5fb8e755444.mp3": {
+  "text": "صبحونه بخورم",
+  "voice": "d"
+ },
+ "audio/tts/3b418199980e.mp3": {
+  "text": "صبحونه بخوری",
+  "voice": "f"
+ },
+ "audio/tts/50a66e3730bc.mp3": {
+  "text": "صبحونه بخوره",
+  "voice": "d"
+ },
+ "audio/tts/610fa06f0ed4.mp3": {
+  "text": "صبحونه بخوریم",
+  "voice": "f"
+ },
+ "audio/tts/0b347a1ea24f.mp3": {
+  "text": "صبحونه بخورن",
+  "voice": "f"
+ },
+ "audio/tts/8723a6635313.mp3": {
+  "text": "صبحونه نخورم",
+  "voice": "d"
+ },
+ "audio/tts/0ef1ac716d1d.mp3": {
+  "text": "صبحونه نخوری",
+  "voice": "f"
+ },
+ "audio/tts/6801f71c11c2.mp3": {
+  "text": "صبحونه نخوره",
+  "voice": "d"
+ },
+ "audio/tts/3b1c6083f34f.mp3": {
+  "text": "صبحونه نخوریم",
+  "voice": "f"
+ },
+ "audio/tts/0a15cae1b408.mp3": {
+  "text": "صبحونه نخورن",
+  "voice": "f"
+ },
+ "audio/tts/f7b6afa810b2.mp3": {
+  "text": "چای بخورم",
+  "voice": "d"
+ },
+ "audio/tts/3bf799b71550.mp3": {
+  "text": "چای بخوری",
+  "voice": "f"
+ },
+ "audio/tts/a4ea55cc648b.mp3": {
+  "text": "چای بخوره",
+  "voice": "d"
+ },
+ "audio/tts/41d5782cd656.mp3": {
+  "text": "چای بخوریم",
+  "voice": "f"
+ },
+ "audio/tts/993b89fdfc82.mp3": {
+  "text": "چای بخورین",
+  "voice": "d"
+ },
+ "audio/tts/23c48906346a.mp3": {
+  "text": "چای بخورن",
+  "voice": "f"
+ },
+ "audio/tts/879b8540d5f3.mp3": {
+  "text": "چای نخورم",
+  "voice": "d"
+ },
+ "audio/tts/10637046f2b9.mp3": {
+  "text": "چای نخوری",
+  "voice": "f"
+ },
+ "audio/tts/473f33b29fea.mp3": {
+  "text": "چای نخوره",
+  "voice": "d"
+ },
+ "audio/tts/7b3501557fed.mp3": {
+  "text": "چای نخوریم",
+  "voice": "f"
+ },
+ "audio/tts/23c5cc5ddf14.mp3": {
+  "text": "چای نخورین",
+  "voice": "d"
+ },
+ "audio/tts/65960621646e.mp3": {
+  "text": "چای نخورن",
+  "voice": "f"
+ },
+ "audio/tts/86907fe042a7.mp3": {
+  "text": "بخوام",
+  "voice": "d"
+ },
+ "audio/tts/1c9cfa598cea.mp3": {
+  "text": "بخوای",
+  "voice": "f"
+ },
+ "audio/tts/0fb40b8b22de.mp3": {
+  "text": "بخواد",
+  "voice": "d"
+ },
+ "audio/tts/73b497c5da85.mp3": {
+  "text": "بخوایم",
+  "voice": "f"
+ },
+ "audio/tts/97428eb29a59.mp3": {
+  "text": "بخواین",
+  "voice": "d"
+ },
+ "audio/tts/660f7945b558.mp3": {
+  "text": "بخوان",
+  "voice": "f"
+ },
+ "audio/tts/63920af783ff.mp3": {
+  "text": "نخوام",
+  "voice": "d"
+ },
+ "audio/tts/5a46eb6847fd.mp3": {
+  "text": "نخوای",
+  "voice": "f"
+ },
+ "audio/tts/d8656e584234.mp3": {
+  "text": "نخواد",
+  "voice": "d"
+ },
+ "audio/tts/593d7d74b52e.mp3": {
+  "text": "نخوایم",
+  "voice": "f"
+ },
+ "audio/tts/23eded95a6d7.mp3": {
+  "text": "نخواین",
+  "voice": "d"
+ },
+ "audio/tts/7a843674f7f5.mp3": {
+  "text": "نخوان",
+  "voice": "f"
+ },
+ "audio/tts/76db36c9ff17.mp3": {
+  "text": "بدونم",
+  "voice": "d"
+ },
+ "audio/tts/77a0937bf208.mp3": {
+  "text": "بدونی",
+  "voice": "f"
+ },
+ "audio/tts/071752dc81f2.mp3": {
+  "text": "بدونه",
+  "voice": "d"
+ },
+ "audio/tts/8268743d7737.mp3": {
+  "text": "بدونیم",
+  "voice": "f"
+ },
+ "audio/tts/0a787e5cd1c9.mp3": {
+  "text": "بدونین",
+  "voice": "d"
+ },
+ "audio/tts/b3a6159bde4d.mp3": {
+  "text": "بدونن",
+  "voice": "f"
+ },
+ "audio/tts/3b0a932a4642.mp3": {
+  "text": "ندونم",
+  "voice": "d"
+ },
+ "audio/tts/1421c8574bdc.mp3": {
+  "text": "ندونی",
+  "voice": "f"
+ },
+ "audio/tts/093a276ad73d.mp3": {
+  "text": "ندونه",
+  "voice": "d"
+ },
+ "audio/tts/423d57fcdd0e.mp3": {
+  "text": "ندونیم",
+  "voice": "f"
+ },
+ "audio/tts/10a20f8e3948.mp3": {
+  "text": "ندونین",
+  "voice": "d"
+ },
+ "audio/tts/5bed25f1db36.mp3": {
+  "text": "ندونن",
+  "voice": "f"
+ },
+ "audio/tts/2cd06adef3ad.mp3": {
+  "text": "بتونم",
+  "voice": "d"
+ },
+ "audio/tts/e32fb7d4cb1d.mp3": {
+  "text": "بتونی",
+  "voice": "f"
+ },
+ "audio/tts/ead612b5b4b6.mp3": {
+  "text": "بتونه",
+  "voice": "d"
+ },
+ "audio/tts/bdef9c6afc9f.mp3": {
+  "text": "بتونیم",
+  "voice": "f"
+ },
+ "audio/tts/acfa7faf333e.mp3": {
+  "text": "بتونین",
+  "voice": "d"
+ },
+ "audio/tts/2aa807aba55d.mp3": {
+  "text": "بتونن",
+  "voice": "f"
+ },
+ "audio/tts/697811f849aa.mp3": {
+  "text": "نتونم",
+  "voice": "d"
+ },
+ "audio/tts/7c4df9dd114b.mp3": {
+  "text": "نتونی",
+  "voice": "f"
+ },
+ "audio/tts/73c452b83e4e.mp3": {
+  "text": "نتونه",
+  "voice": "d"
+ },
+ "audio/tts/cf62075b91be.mp3": {
+  "text": "نتونیم",
+  "voice": "f"
+ },
+ "audio/tts/edb71fc488f7.mp3": {
+  "text": "نتونین",
+  "voice": "d"
+ },
+ "audio/tts/094e70b4044d.mp3": {
+  "text": "نتونن",
+  "voice": "f"
+ },
+ "audio/tts/93b30e7794c9.mp3": {
+  "text": "بگم",
+  "voice": "d"
+ },
+ "audio/tts/cf1c699d4526.mp3": {
+  "text": "بگی",
+  "voice": "f"
+ },
+ "audio/tts/6eed4a750b32.mp3": {
+  "text": "بگه",
+  "voice": "d"
+ },
+ "audio/tts/613a9965e164.mp3": {
+  "text": "بگیم",
+  "voice": "f"
+ },
+ "audio/tts/d619d4a2df2e.mp3": {
+  "text": "بگن",
+  "voice": "f"
+ },
+ "audio/tts/ecffb1a605cf.mp3": {
+  "text": "نگم",
+  "voice": "d"
+ },
+ "audio/tts/d44ae8e74a1b.mp3": {
+  "text": "نگی",
+  "voice": "f"
+ },
+ "audio/tts/f9c80ffdd86c.mp3": {
+  "text": "نگه",
+  "voice": "d"
+ },
+ "audio/tts/3f5913699a14.mp3": {
+  "text": "نگیم",
+  "voice": "f"
+ },
+ "audio/tts/417e68be2a23.mp3": {
+  "text": "نگن",
+  "voice": "f"
+ },
+ "audio/tts/3d6930a4a0bb.mp3": {
+  "text": "بدم",
+  "voice": "d"
+ },
+ "audio/tts/20dd1be5fdd4.mp3": {
+  "text": "بدی",
+  "voice": "f"
+ },
+ "audio/tts/2251736190e0.mp3": {
+  "text": "بده",
+  "voice": "d"
+ },
+ "audio/tts/eeda9dc6f73b.mp3": {
+  "text": "بدیم",
+  "voice": "f"
+ },
+ "audio/tts/4828cd621381.mp3": {
+  "text": "بدن",
+  "voice": "f"
+ },
+ "audio/tts/4f2b1779eb29.mp3": {
+  "text": "ندم",
+  "voice": "d"
+ },
+ "audio/tts/8d252fc3422f.mp3": {
+  "text": "ندی",
+  "voice": "f"
+ },
+ "audio/tts/67bad93061d5.mp3": {
+  "text": "نده",
+  "voice": "d"
+ },
+ "audio/tts/7bbf41f4adb7.mp3": {
+  "text": "ندیم",
+  "voice": "f"
+ },
+ "audio/tts/8f35c36a16f2.mp3": {
+  "text": "ندن",
+  "voice": "f"
+ },
+ "audio/tts/5e1a7bd72389.mp3": {
+  "text": "گوش بدم",
+  "voice": "d"
+ },
+ "audio/tts/3f7176190fc3.mp3": {
+  "text": "گوش بدی",
+  "voice": "f"
+ },
+ "audio/tts/d408f7fb8671.mp3": {
+  "text": "گوش بدیم",
+  "voice": "f"
+ },
+ "audio/tts/c662bbf008f5.mp3": {
+  "text": "گوش بدین",
+  "voice": "d"
+ },
+ "audio/tts/6cce66618f5b.mp3": {
+  "text": "گوش بدن",
+  "voice": "f"
+ },
+ "audio/tts/26622062e0d1.mp3": {
+  "text": "گوش ندم",
+  "voice": "d"
+ },
+ "audio/tts/93f75334853d.mp3": {
+  "text": "گوش ندی",
+  "voice": "f"
+ },
+ "audio/tts/73eab5b8dcaa.mp3": {
+  "text": "گوش ندیم",
+  "voice": "f"
+ },
+ "audio/tts/cc3a2f4d2ed8.mp3": {
+  "text": "گوش ندین",
+  "voice": "d"
+ },
+ "audio/tts/3b17fb379c79.mp3": {
+  "text": "گوش ندن",
+  "voice": "f"
+ },
+ "audio/tts/ba697822a528.mp3": {
+  "text": "بخرم",
+  "voice": "d"
+ },
+ "audio/tts/c68515bfc9d9.mp3": {
+  "text": "بخری",
+  "voice": "f"
+ },
+ "audio/tts/f2e01a33e7cf.mp3": {
+  "text": "بخره",
+  "voice": "d"
+ },
+ "audio/tts/a51fe8962fcf.mp3": {
+  "text": "بخریم",
+  "voice": "f"
+ },
+ "audio/tts/311b2f67f39a.mp3": {
+  "text": "بخرین",
+  "voice": "d"
+ },
+ "audio/tts/92440f676270.mp3": {
+  "text": "بخرن",
+  "voice": "f"
+ },
+ "audio/tts/335d9f374f1d.mp3": {
+  "text": "نخرم",
+  "voice": "d"
+ },
+ "audio/tts/e7c795f0a2fd.mp3": {
+  "text": "نخری",
+  "voice": "f"
+ },
+ "audio/tts/d2a3676c4976.mp3": {
+  "text": "نخره",
+  "voice": "d"
+ },
+ "audio/tts/9abb70a4ea36.mp3": {
+  "text": "نخریم",
+  "voice": "f"
+ },
+ "audio/tts/44055e1993ac.mp3": {
+  "text": "نخرین",
+  "voice": "d"
+ },
+ "audio/tts/5a5194b86863.mp3": {
+  "text": "نخرن",
+  "voice": "f"
+ },
+ "audio/tts/316a3fdd4b1f.mp3": {
+  "text": "برگردم",
+  "voice": "d"
+ },
+ "audio/tts/b19dae82d2c4.mp3": {
+  "text": "برگردی",
+  "voice": "f"
+ },
+ "audio/tts/0017d88c9b15.mp3": {
+  "text": "برگرده",
+  "voice": "d"
+ },
+ "audio/tts/9d96d1bdcd13.mp3": {
+  "text": "برگردیم",
+  "voice": "f"
+ },
+ "audio/tts/92fb846e7fc9.mp3": {
+  "text": "برگردین",
+  "voice": "d"
+ },
+ "audio/tts/8f10b3db4b5b.mp3": {
+  "text": "برگردن",
+  "voice": "f"
+ },
+ "audio/tts/40015f313d64.mp3": {
+  "text": "برنگردم",
+  "voice": "d"
+ },
+ "audio/tts/59c9a85703ae.mp3": {
+  "text": "برنگردی",
+  "voice": "f"
+ },
+ "audio/tts/890584784f5a.mp3": {
+  "text": "برنگرده",
+  "voice": "d"
+ },
+ "audio/tts/d2363a622b09.mp3": {
+  "text": "برنگردیم",
+  "voice": "f"
+ },
+ "audio/tts/189c97f21cb7.mp3": {
+  "text": "برنگردین",
+  "voice": "d"
+ },
+ "audio/tts/a41fa2029e69.mp3": {
+  "text": "برنگردن",
+  "voice": "f"
+ },
+ "audio/tts/e6f1f6445694.mp3": {
+  "text": "بپزم",
+  "voice": "d"
+ },
+ "audio/tts/abf70e539189.mp3": {
+  "text": "بپزی",
+  "voice": "f"
+ },
+ "audio/tts/e6c1cb4207a2.mp3": {
+  "text": "بپزه",
+  "voice": "d"
+ },
+ "audio/tts/42d5ddcb97b4.mp3": {
+  "text": "بپزیم",
+  "voice": "f"
+ },
+ "audio/tts/3ba819222c0e.mp3": {
+  "text": "بپزین",
+  "voice": "d"
+ },
+ "audio/tts/56c7ca70d8f3.mp3": {
+  "text": "بپزن",
+  "voice": "f"
+ },
+ "audio/tts/cfbbffa67136.mp3": {
+  "text": "نپزم",
+  "voice": "d"
+ },
+ "audio/tts/d16ae93e30ed.mp3": {
+  "text": "نپزی",
+  "voice": "f"
+ },
+ "audio/tts/fa689bcc6a66.mp3": {
+  "text": "نپزه",
+  "voice": "d"
+ },
+ "audio/tts/e173ec5cbc3c.mp3": {
+  "text": "نپزیم",
+  "voice": "f"
+ },
+ "audio/tts/df93c635e01c.mp3": {
+  "text": "نپزین",
+  "voice": "d"
+ },
+ "audio/tts/406cf0b1df3a.mp3": {
+  "text": "نپزن",
+  "voice": "f"
+ },
+ "audio/tts/c236cf4f41d8.mp3": {
+  "text": "بیارم",
+  "voice": "d"
+ },
+ "audio/tts/90eb6c7b365d.mp3": {
+  "text": "بیاری",
+  "voice": "f"
+ },
+ "audio/tts/5d8f88b913b8.mp3": {
+  "text": "بیاره",
+  "voice": "d"
+ },
+ "audio/tts/75bc65e99af9.mp3": {
+  "text": "بیاریم",
+  "voice": "f"
+ },
+ "audio/tts/713385d3dc47.mp3": {
+  "text": "بیارین",
+  "voice": "d"
+ },
+ "audio/tts/bb6d9820f244.mp3": {
+  "text": "بیارن",
+  "voice": "f"
+ },
+ "audio/tts/eb727a2399b8.mp3": {
+  "text": "نیارم",
+  "voice": "d"
+ },
+ "audio/tts/6125e3197cee.mp3": {
+  "text": "نیاری",
+  "voice": "f"
+ },
+ "audio/tts/b778f195bd75.mp3": {
+  "text": "نیاره",
+  "voice": "d"
+ },
+ "audio/tts/9f466db2ee26.mp3": {
+  "text": "نیاریم",
+  "voice": "f"
+ },
+ "audio/tts/9d1df69d32bb.mp3": {
+  "text": "نیارین",
+  "voice": "d"
+ },
+ "audio/tts/e583cbdb7bdc.mp3": {
+  "text": "نیارن",
+  "voice": "f"
+ },
+ "audio/tts/7cecac1225a5.mp3": {
+  "text": "بخوابم",
+  "voice": "d"
+ },
+ "audio/tts/ee9998024a17.mp3": {
+  "text": "بخوابی",
+  "voice": "f"
+ },
+ "audio/tts/380ecc01e05c.mp3": {
+  "text": "بخوابه",
+  "voice": "d"
+ },
+ "audio/tts/34fd2def9ca9.mp3": {
+  "text": "بخوابیم",
+  "voice": "f"
+ },
+ "audio/tts/0dfc40168470.mp3": {
+  "text": "بخوابین",
+  "voice": "d"
+ },
+ "audio/tts/e39be976fd98.mp3": {
+  "text": "بخوابن",
+  "voice": "f"
+ },
+ "audio/tts/2d28d82ce113.mp3": {
+  "text": "نخوابم",
+  "voice": "d"
+ },
+ "audio/tts/35d57d6027cd.mp3": {
+  "text": "نخوابی",
+  "voice": "f"
+ },
+ "audio/tts/a986f3b74030.mp3": {
+  "text": "نخوابه",
+  "voice": "d"
+ },
+ "audio/tts/988d9d5e447e.mp3": {
+  "text": "نخوابیم",
+  "voice": "f"
+ },
+ "audio/tts/29a205cb4bc6.mp3": {
+  "text": "نخوابین",
+  "voice": "d"
+ },
+ "audio/tts/b8b7b9d2168e.mp3": {
+  "text": "نخوابن",
+  "voice": "f"
+ },
+ "audio/tts/df972a464cea.mp3": {
+  "text": "بگیرم",
+  "voice": "d"
+ },
+ "audio/tts/0814762a3939.mp3": {
+  "text": "بگیری",
+  "voice": "f"
+ },
+ "audio/tts/e6b8afe7a9bd.mp3": {
+  "text": "بگیره",
+  "voice": "d"
+ },
+ "audio/tts/7ed31cda7518.mp3": {
+  "text": "بگیریم",
+  "voice": "f"
+ },
+ "audio/tts/3c5aafbeeb89.mp3": {
+  "text": "بگیرین",
+  "voice": "d"
+ },
+ "audio/tts/b6f9829c7021.mp3": {
+  "text": "بگیرن",
+  "voice": "f"
+ },
+ "audio/tts/fd354ac45a84.mp3": {
+  "text": "نگیرم",
+  "voice": "d"
+ },
+ "audio/tts/0cc0565ee7a9.mp3": {
+  "text": "نگیری",
+  "voice": "f"
+ },
+ "audio/tts/18107e9f6087.mp3": {
+  "text": "نگیره",
+  "voice": "d"
+ },
+ "audio/tts/736794bb49bc.mp3": {
+  "text": "نگیریم",
+  "voice": "f"
+ },
+ "audio/tts/d4fca25aba3b.mp3": {
+  "text": "نگیرین",
+  "voice": "d"
+ },
+ "audio/tts/fbcbf981149f.mp3": {
+  "text": "نگیرن",
+  "voice": "f"
+ },
+ "audio/tts/e144ab8fb6d8.mp3": {
+  "text": "دوش بگیرم",
+  "voice": "d"
+ },
+ "audio/tts/58a1337d046a.mp3": {
+  "text": "دوش بگیری",
+  "voice": "f"
+ },
+ "audio/tts/fe3a80659b7b.mp3": {
+  "text": "دوش بگیره",
+  "voice": "d"
+ },
+ "audio/tts/d36b9635e463.mp3": {
+  "text": "دوش بگیریم",
+  "voice": "f"
+ },
+ "audio/tts/16c6a101b9ba.mp3": {
+  "text": "دوش بگیرن",
+  "voice": "f"
+ },
+ "audio/tts/6125b8d8deaa.mp3": {
+  "text": "دوش نگیرم",
+  "voice": "d"
+ },
+ "audio/tts/f6ef760d8ceb.mp3": {
+  "text": "دوش نگیری",
+  "voice": "f"
+ },
+ "audio/tts/9646abdeb68a.mp3": {
+  "text": "دوش نگیره",
+  "voice": "d"
+ },
+ "audio/tts/2dfbc151e667.mp3": {
+  "text": "دوش نگیریم",
+  "voice": "f"
+ },
+ "audio/tts/ee354d8814a6.mp3": {
+  "text": "دوش نگیرن",
+  "voice": "f"
+ },
+ "audio/tts/591d074427f5.mp3": {
+  "text": "بشنوم",
+  "voice": "d"
+ },
+ "audio/tts/70174c2d1c1d.mp3": {
+  "text": "بشنوی",
+  "voice": "f"
+ },
+ "audio/tts/fbeb1c6c8bc0.mp3": {
+  "text": "بشنوه",
+  "voice": "d"
+ },
+ "audio/tts/ca0054e1acae.mp3": {
+  "text": "بشنویم",
+  "voice": "f"
+ },
+ "audio/tts/20db2e8fe15d.mp3": {
+  "text": "بشنون",
+  "voice": "f"
+ },
+ "audio/tts/b5fbf6a82239.mp3": {
+  "text": "نشنوم",
+  "voice": "d"
+ },
+ "audio/tts/ad3434c12427.mp3": {
+  "text": "نشنوی",
+  "voice": "f"
+ },
+ "audio/tts/8c0495be7180.mp3": {
+  "text": "نشنوه",
+  "voice": "d"
+ },
+ "audio/tts/733bf8a3fa0a.mp3": {
+  "text": "نشنویم",
+  "voice": "f"
+ },
+ "audio/tts/2329fafb2b54.mp3": {
+  "text": "نشنون",
+  "voice": "f"
+ },
+ "audio/tts/ae25021ea8af.mp3": {
+  "text": "بفهمم",
+  "voice": "d"
+ },
+ "audio/tts/ed9f51503e3c.mp3": {
+  "text": "بفهمی",
+  "voice": "f"
+ },
+ "audio/tts/f69eb27a1f7a.mp3": {
+  "text": "بفهمه",
+  "voice": "d"
+ },
+ "audio/tts/6279a1da63c2.mp3": {
+  "text": "بفهمیم",
+  "voice": "f"
+ },
+ "audio/tts/404efb51834c.mp3": {
+  "text": "بفهمن",
+  "voice": "f"
+ },
+ "audio/tts/813777cb98fa.mp3": {
+  "text": "نفهمم",
+  "voice": "d"
+ },
+ "audio/tts/5583ae4d0f4d.mp3": {
+  "text": "نفهمی",
+  "voice": "f"
+ },
+ "audio/tts/0d2f86c61b93.mp3": {
+  "text": "نفهمه",
+  "voice": "d"
+ },
+ "audio/tts/df111b0cbee4.mp3": {
+  "text": "نفهمیم",
+  "voice": "f"
+ },
+ "audio/tts/e009a55da18b.mp3": {
+  "text": "نفهمن",
+  "voice": "f"
+ },
+ "audio/tts/1469f846f95b.mp3": {
+  "text": "برونم",
+  "voice": "d"
+ },
+ "audio/tts/a39dfade30ef.mp3": {
+  "text": "برونی",
+  "voice": "f"
+ },
+ "audio/tts/fb547e4b715c.mp3": {
+  "text": "برونه",
+  "voice": "d"
+ },
+ "audio/tts/380ae2ec55d6.mp3": {
+  "text": "برونیم",
+  "voice": "f"
+ },
+ "audio/tts/29762dbd81c1.mp3": {
+  "text": "برونین",
+  "voice": "d"
+ },
+ "audio/tts/643bf5e087d4.mp3": {
+  "text": "برونن",
+  "voice": "f"
+ },
+ "audio/tts/95759cfb0f2f.mp3": {
+  "text": "نرونم",
+  "voice": "d"
+ },
+ "audio/tts/401b02eeeb94.mp3": {
+  "text": "نرونی",
+  "voice": "f"
+ },
+ "audio/tts/a23db8ecf1f5.mp3": {
+  "text": "نرونه",
+  "voice": "d"
+ },
+ "audio/tts/e271f6a22760.mp3": {
+  "text": "نرونیم",
+  "voice": "f"
+ },
+ "audio/tts/145413669f79.mp3": {
+  "text": "نرونین",
+  "voice": "d"
+ },
+ "audio/tts/0ed1ad7a5041.mp3": {
+  "text": "نرونن",
+  "voice": "f"
+ },
+ "audio/tts/632e75449ce5.mp3": {
+  "text": "بمونم",
+  "voice": "d"
+ },
+ "audio/tts/a2e1c4ee07cc.mp3": {
+  "text": "بمونی",
+  "voice": "f"
+ },
+ "audio/tts/d664715af04c.mp3": {
+  "text": "بمونه",
+  "voice": "d"
+ },
+ "audio/tts/cdcae0b92789.mp3": {
+  "text": "بمونیم",
+  "voice": "f"
+ },
+ "audio/tts/ee88413213d7.mp3": {
+  "text": "بمونین",
+  "voice": "d"
+ },
+ "audio/tts/30b3d32b6cc0.mp3": {
+  "text": "بمونن",
+  "voice": "f"
+ },
+ "audio/tts/2d265745326b.mp3": {
+  "text": "نمونم",
+  "voice": "d"
+ },
+ "audio/tts/3e0a3d21bdab.mp3": {
+  "text": "نمونی",
+  "voice": "f"
+ },
+ "audio/tts/1dc3bf3d9aa7.mp3": {
+  "text": "نمونه",
+  "voice": "d"
+ },
+ "audio/tts/1cb0b3b535d6.mp3": {
+  "text": "نمونیم",
+  "voice": "f"
+ },
+ "audio/tts/7c9df960b7e8.mp3": {
+  "text": "نمونین",
+  "voice": "d"
+ },
+ "audio/tts/bb2dad14efb4.mp3": {
+  "text": "نمونن",
+  "voice": "f"
+ },
+ "audio/tts/640f474ad7ae.mp3": {
+  "text": "بذارم",
+  "voice": "d"
+ },
+ "audio/tts/921be64ffd46.mp3": {
+  "text": "بذاری",
+  "voice": "f"
+ },
+ "audio/tts/1a3a2d6779a6.mp3": {
+  "text": "بذاره",
+  "voice": "d"
+ },
+ "audio/tts/99dab520e9bc.mp3": {
+  "text": "بذاریم",
+  "voice": "f"
+ },
+ "audio/tts/bb2d9fc903f9.mp3": {
+  "text": "بذارین",
+  "voice": "d"
+ },
+ "audio/tts/48f713f847de.mp3": {
+  "text": "بذارن",
+  "voice": "f"
+ },
+ "audio/tts/b755b9fd9242.mp3": {
+  "text": "نذارم",
+  "voice": "d"
+ },
+ "audio/tts/eca992eb9136.mp3": {
+  "text": "نذاری",
+  "voice": "f"
+ },
+ "audio/tts/fc2c8e65dbed.mp3": {
+  "text": "نذاره",
+  "voice": "d"
+ },
+ "audio/tts/2845c8e3b52d.mp3": {
+  "text": "نذاریم",
+  "voice": "f"
+ },
+ "audio/tts/d2dc352042ae.mp3": {
+  "text": "نذارین",
+  "voice": "d"
+ },
+ "audio/tts/d0d2734afef1.mp3": {
+  "text": "نذارن",
+  "voice": "f"
+ },
+ "audio/tts/ef63ea4ed8ed.mp3": {
+  "text": "بپوشم",
+  "voice": "d"
+ },
+ "audio/tts/66f9e587cc74.mp3": {
+  "text": "بپوشی",
+  "voice": "f"
+ },
+ "audio/tts/3f3600d02805.mp3": {
+  "text": "بپوشه",
+  "voice": "d"
+ },
+ "audio/tts/215f49a8e64e.mp3": {
+  "text": "بپوشیم",
+  "voice": "f"
+ },
+ "audio/tts/59421024ace0.mp3": {
+  "text": "بپوشین",
+  "voice": "d"
+ },
+ "audio/tts/9668cb5d42e1.mp3": {
+  "text": "بپوشن",
+  "voice": "f"
+ },
+ "audio/tts/b30b0f25951d.mp3": {
+  "text": "نپوشم",
+  "voice": "d"
+ },
+ "audio/tts/4b3375db8a15.mp3": {
+  "text": "نپوشی",
+  "voice": "f"
+ },
+ "audio/tts/f87b905b4eac.mp3": {
+  "text": "نپوشه",
+  "voice": "d"
+ },
+ "audio/tts/3521801b162d.mp3": {
+  "text": "نپوشیم",
+  "voice": "f"
+ },
+ "audio/tts/da1b96daeb76.mp3": {
+  "text": "نپوشین",
+  "voice": "d"
+ },
+ "audio/tts/3ca4d244ad64.mp3": {
+  "text": "نپوشن",
+  "voice": "f"
+ },
+ "audio/tts/009e1c6009c2.mp3": {
+  "text": "آخرِ هفته چی کار کنیم؟",
+  "voice": "d"
+ },
+ "audio/tts/aeffb4ff1dd9.mp3": {
+  "text": "آخرِ هفته",
+  "voice": "f"
+ },
+ "audio/tts/7550b44d1a8b.mp3": {
+  "text": "بریم خونه.",
+  "voice": "d"
+ },
+ "audio/tts/8f705ff1759b.mp3": {
+  "text": "بریم!",
+  "voice": "f"
+ },
+ "audio/tts/9a78e14b1795.mp3": {
+  "text": "امروز حالشو ندارم.",
+  "voice": "d"
+ },
+ "audio/tts/93c409d018ce.mp3": {
+  "text": "حالشو ندارم",
+  "voice": "f"
+ },
+ "audio/tts/50a388b8c7a2.mp3": {
+  "text": "منم می‌خوام بیام.",
+  "voice": "d"
+ },
+ "audio/tts/28c292e82981.mp3": {
+  "text": "منم",
+  "voice": "f"
+ },
+ "audio/tts/2572dd01b2b5.mp3": {
+  "text": "نوبتِ توئه.",
+  "voice": "d"
+ },
+ "audio/tts/ff99c5ad8fbd.mp3": {
+  "text": "نوبت",
+  "voice": "f"
+ },
+ "audio/tts/487f9f124542.mp3": {
+  "text": "جاده شلوغه.",
+  "voice": "d"
+ },
+ "audio/tts/a14869ffc1ea.mp3": {
+  "text": "جاده",
+  "voice": "f"
+ },
+ "audio/tts/95c42dbb9cf4.mp3": {
+  "text": "باید بنزین بزنیم.",
+  "voice": "d"
+ },
+ "audio/tts/7860043ae905.mp3": {
+  "text": "بنزین",
+  "voice": "f"
+ },
+ "audio/tts/5673000a70c4.mp3": {
+  "text": "کمربندتو ببند!",
+  "voice": "d"
+ },
+ "audio/tts/608706f6cdb7.mp3": {
+  "text": "کمربند",
+  "voice": "f"
+ },
+ "audio/tts/7304cc2321af.mp3": {
+  "text": "لباست قشنگه.",
+  "voice": "d"
+ },
+ "audio/tts/7df5b09c3157.mp3": {
+  "text": "لباس",
+  "voice": "f"
+ },
+ "audio/tts/6f1b22040f36.mp3": {
+  "text": "خیلی رسمیه.",
+  "voice": "d"
+ },
+ "audio/tts/f22b16a26aea.mp3": {
+  "text": "رسمی",
+  "voice": "f"
+ },
+ "audio/tts/5edb1f8b65bc.mp3": {
+  "text": "یه چیزِ ساده بپوش.",
+  "voice": "d"
+ },
+ "audio/tts/20d25890f36c.mp3": {
+  "text": "ساده",
+  "voice": "f"
+ },
+ "audio/tts/bbbcc53d14d0.mp3": {
+  "text": "کفشات دمِ دره.",
+  "voice": "d"
+ },
+ "audio/tts/72508ecf82ae.mp3": {
+  "text": "دمِ در",
+  "voice": "f"
+ },
+ "audio/tts/338e6dae7293.mp3": {
+  "text": "همون رستوران",
+  "voice": "d"
+ },
+ "audio/tts/34cbddf04fe5.mp3": {
+  "text": "همون",
+  "voice": "f"
+ },
+ "audio/tts/2a1abdd214b0.mp3": {
+  "text": "هیچی نگفتم!",
+  "voice": "d"
+ },
+ "audio/tts/2a96c3bd6278.mp3": {
+  "text": "هیچی",
+  "voice": "f"
+ },
+ "audio/tts/10f88733c53d.mp3": {
+  "text": "دیر اومد. خب که چی؟",
+  "voice": "d"
+ },
+ "audio/tts/192e005f160c.mp3": {
+  "text": "خب که چی؟",
+  "voice": "f"
+ },
+ "audio/tts/72ba238f3f0e.mp3": {
+  "text": "تو جاسوسی!",
+  "voice": "d"
+ },
+ "audio/tts/f946468679c0.mp3": {
+  "text": "جاسوس",
+  "voice": "f"
+ },
+ "audio/tts/123385229d09.mp3": {
+  "text": "کوه",
+  "voice": "d"
+ },
+ "audio/tts/01d724410213.mp3": {
+  "text": "هوا",
+  "voice": "f"
+ },
+ "audio/tts/4c9672e65aef.mp3": {
+  "text": "سینما",
+  "voice": "d"
+ },
+ "audio/tts/492ffc860a20.mp3": {
+  "text": "باید",
+  "voice": "f"
+ },
+ "audio/tts/6f13a23e8727.mp3": {
+  "text": "شاید",
+  "voice": "d"
+ },
+ "audio/tts/045873605a99.mp3": {
+  "text": "شلوغ",
+  "voice": "f"
+ },
+ "audio/tts/b4ebc31fed24.mp3": {
+  "text": "راه افتادن",
+  "voice": "d"
+ },
+ "audio/tts/7bdf80ee2eab.mp3": {
+  "text": "قرمز",
+  "voice": "f"
+ },
+ "audio/tts/684227052e1e.mp3": {
+  "text": "شلوار",
+  "voice": "d"
+ },
+ "audio/tts/e45fbd57e2f1.mp3": {
+  "text": "کفش",
+  "voice": "f"
+ },
+ "audio/tts/5c1fbbf6fe84.mp3": {
+  "text": "امشب",
+  "voice": "d"
+ },
+ "audio/tts/298598b3ab3b.mp3": {
+  "text": "رستوران",
+  "voice": "f"
+ },
+ "audio/tts/9caaff3f4854.mp3": {
+  "text": "بالکن",
+  "voice": "d"
+ },
+ "audio/tts/bd977069fa8b.mp3": {
+  "text": "برنامه",
+  "voice": "f"
+ },
+ "audio/tts/0cfb3c59bd8d.mp3": {
+  "text": "خیلی",
+  "voice": "f"
+ },
+ "audio/tts/36cc51a555eb.mp3": {
+  "text": "لباس",
+  "voice": "d"
+ },
+ "audio/tts/d61a02a94434.mp3": {
+  "text": "گل",
+  "voice": "f"
+ },
+ "audio/tts/2c1bfa1d2259.mp3": {
+  "text": "هفته",
+  "voice": "d"
+ },
+ "audio/tts/61921de82bc4.mp3": {
+  "text": "خونه",
+  "voice": "f"
+ },
+ "audio/tts/309f44b148f0.mp3": {
+  "text": "معصومه",
+  "voice": "d"
+ },
+ "audio/tts/29d03328a955.mp3": {
+  "text": "ماه",
+  "voice": "f"
+ },
+ "audio/tts/d0938efaa944.mp3": {
+  "text": "شیء",
+  "voice": "d"
+ },
+ "audio/tts/7fb6c6f8f680.mp3": {
+  "text": "جزء",
+  "voice": "f"
+ },
+ "audio/tts/d806a0f88b0b.mp3": {
+  "text": "رئیس",
+  "voice": "d"
+ },
+ "audio/tts/bdbe65f79a4c.mp3": {
+  "text": "مسئله",
+  "voice": "f"
+ },
+ "audio/tts/54c44ef35746.mp3": {
+  "text": "می‌خوام برم کوه.",
+  "voice": "f"
+ },
+ "audio/tts/4efe02364cc2.mp3": {
+  "text": "کوه؟ هوا خیلی سرده!",
+  "voice": "d"
+ },
+ "audio/tts/72ded06a3f4c.mp3": {
+  "text": "پس بریم سینما.",
+  "voice": "f"
+ },
+ "audio/tts/42c7cbee72e0.mp3": {
+  "text": "باشه. ولی اول باید بریم خرید.",
+  "voice": "d"
+ },
+ "audio/tts/5bae341a09d4.mp3": {
+  "text": "حالشو ندارم…",
+  "voice": "f"
+ },
+ "audio/tts/07c70520470d.mp3": {
+  "text": "باید بیای! یکشنبه می‌خوام خونه بمونم.",
+  "voice": "d"
+ },
+ "audio/tts/5b19f288a4b9.mp3": {
+  "text": "منم!",
+  "voice": "f"
+ },
+ "audio/tts/scene_a0ade10459ee.mp3": {
+  "concat": [
+   "audio/tts/009e1c6009c2.mp3",
+   "audio/tts/54c44ef35746.mp3",
+   "audio/tts/4efe02364cc2.mp3",
+   "audio/tts/72ded06a3f4c.mp3",
+   "audio/tts/42c7cbee72e0.mp3",
+   "audio/tts/5bae341a09d4.mp3",
+   "audio/tts/07c70520470d.mp3",
+   "audio/tts/5b19f288a4b9.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/f3f61bb1f6f5.mp3": {
+  "text": "می‌رم",
+  "voice": "d"
+ },
+ "audio/tts/6e63d9f6e5bc.mp3": {
+  "text": "برم",
+  "voice": "f"
+ },
+ "audio/tts/500bb0f9ab84.mp3": {
+  "text": "می‌خورم",
+  "voice": "f"
+ },
+ "audio/tts/0528c180a1c8.mp3": {
+  "text": "بخورم",
+  "voice": "f"
+ },
+ "audio/tts/b62cf258ed4d.mp3": {
+  "text": "میام",
+  "voice": "d"
+ },
+ "audio/tts/6dfb177aeabe.mp3": {
+  "text": "بیام",
+  "voice": "f"
+ },
+ "audio/tts/2b614f1964cf.mp3": {
+  "text": "سلام",
+  "voice": "f"
+ },
+ "audio/tts/4d076a8da085.mp3": {
+  "text": "می‌خوام برم کوه",
+  "voice": "f"
+ },
+ "audio/tts/28e3939c86d5.mp3": {
+  "text": "آخرِ هفته چی کار کنیم؟",
+  "voice": "f"
+ },
+ "audio/tts/99122a54f754.mp3": {
+  "text": "کجا می‌خوای بری؟",
+  "voice": "d"
+ },
+ "audio/tts/7ce959b5035f.mp3": {
+  "text": "بریم سینما؟",
+  "voice": "f"
+ },
+ "audio/tts/deba148a3ee5.mp3": {
+  "text": "بریم!",
+  "voice": "d"
+ },
+ "audio/tts/0134711dec20.mp3": {
+  "text": "بریم پارک!",
+  "voice": "f"
+ },
+ "audio/tts/1e7781e9407c.mp3": {
+  "text": "بازی کنیم!",
+  "voice": "d"
+ },
+ "audio/tts/120f44444fcc.mp3": {
+  "text": "شام بخوریم!",
+  "voice": "f"
+ },
+ "audio/tts/0e24a4fea5df.mp3": {
+  "text": "بریم بخوابیم!",
+  "voice": "d"
+ },
+ "audio/tts/ba2e66a1755c.mp3": {
+  "text": "فردا نوبتِ کیه برونه؟",
+  "voice": "f"
+ },
+ "audio/tts/d2cd1b73a16a.mp3": {
+  "text": "نوبتِ توئه. من خسته‌ام.",
+  "voice": "d"
+ },
+ "audio/tts/d2821aacfe6a.mp3": {
+  "text": "باشه. ساعت چند باید راه بیفتیم؟",
+  "voice": "f"
+ },
+ "audio/tts/a47e8efb9105.mp3": {
+  "text": "ساعتِ نه. جاده شلوغه.",
+  "voice": "d"
+ },
+ "audio/tts/9b9bb645d15f.mp3": {
+  "text": "بنزین داریم؟",
+  "voice": "f"
+ },
+ "audio/tts/be0e39eb57d1.mp3": {
+  "text": "نه. باید بنزین بزنیم.",
+  "voice": "d"
+ },
+ "audio/tts/bd7e65de44de.mp3": {
+  "text": "بچه‌ها، کمربندتونو ببندین!",
+  "voice": "f"
+ },
+ "audio/tts/1e32cb6ae663.mp3": {
+  "text": "هنوز تو خونه‌ایم!",
+  "voice": "d"
+ },
+ "audio/tts/scene_85afec7257c4.mp3": {
+  "concat": [
+   "audio/tts/ba2e66a1755c.mp3",
+   "audio/tts/d2cd1b73a16a.mp3",
+   "audio/tts/d2821aacfe6a.mp3",
+   "audio/tts/a47e8efb9105.mp3",
+   "audio/tts/9b9bb645d15f.mp3",
+   "audio/tts/be0e39eb57d1.mp3",
+   "audio/tts/bd7e65de44de.mp3",
+   "audio/tts/1e32cb6ae663.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/8eb1b1e19f25.mp3": {
+  "text": "هست",
+  "voice": "f"
+ },
+ "audio/tts/f6a0548bd401.mp3": {
+  "text": "هست",
+  "voice": "d"
+ },
+ "audio/tts/9bf474a88889.mp3": {
+  "text": "است",
+  "voice": "d"
+ },
+ "audio/tts/c77a52760141.mp3": {
+  "text": "است",
+  "voice": "f"
+ },
+ "audio/tts/736eef25f5f1.mp3": {
+  "text": "ماه",
+  "voice": "d"
+ },
+ "audio/tts/f822a7a817a3.mp3": {
+  "text": "ما",
+  "voice": "d"
+ },
+ "audio/tts/1517e29efc07.mp3": {
+  "text": "ما",
+  "voice": "f"
+ },
+ "audio/tts/16e513f9f97b.mp3": {
+  "text": "راه",
+  "voice": "f"
+ },
+ "audio/tts/db18e658b789.mp3": {
+  "text": "راه",
+  "voice": "d"
+ },
+ "audio/tts/da054726b589.mp3": {
+  "text": "را",
+  "voice": "d"
+ },
+ "audio/tts/4807b443323a.mp3": {
+  "text": "را",
+  "voice": "f"
+ },
+ "audio/tts/97330b09a4cf.mp3": {
+  "text": "کی می‌رونه؟",
+  "voice": "f"
+ },
+ "audio/tts/eaa3843cca1b.mp3": {
+  "text": "باید بنزین بزنیم",
+  "voice": "f"
+ },
+ "audio/tts/7609b19f30f0.mp3": {
+  "text": "کمربندتونو ببندین!",
+  "voice": "d"
+ },
+ "audio/tts/e975b52efab7.mp3": {
+  "text": "فردا کی می‌رونه؟",
+  "voice": "f"
+ },
+ "audio/tts/8569f701df61.mp3": {
+  "text": "ساعت چند باید راه بیفتیم؟",
+  "voice": "d"
+ },
+ "audio/tts/46a1d4c71cf1.mp3": {
+  "text": "چی باید بخریم؟",
+  "voice": "f"
+ },
+ "audio/tts/ba2123d46525.mp3": {
+  "text": "امشب چی بپوشم؟",
+  "voice": "d"
+ },
+ "audio/tts/2c198e149a68.mp3": {
+  "text": "اون لباسِ قرمزه رو بپوش.",
+  "voice": "f"
+ },
+ "audio/tts/5c814954fa0f.mp3": {
+  "text": "نه، اون خیلی رسمیه.",
+  "voice": "d"
+ },
+ "audio/tts/5c9e362c331c.mp3": {
+  "text": "پس یه چیزِ ساده بپوش. شاید شلوار جین؟",
+  "voice": "f"
+ },
+ "audio/tts/a238ad6cfcb3.mp3": {
+  "text": "بذار فکر کنم… کفشامو کجا گذاشتم؟",
+  "voice": "d"
+ },
+ "audio/tts/16969ef11ed4.mp3": {
+  "text": "دمِ در. زود باش، دیر می‌شه!",
+  "voice": "f"
+ },
+ "audio/tts/3d3e9d5799d8.mp3": {
+  "text": "تو همیشه عجله داری!",
+  "voice": "d"
+ },
+ "audio/tts/scene_982ed0b971f0.mp3": {
+  "concat": [
+   "audio/tts/ba2123d46525.mp3",
+   "audio/tts/2c198e149a68.mp3",
+   "audio/tts/5c814954fa0f.mp3",
+   "audio/tts/5c9e362c331c.mp3",
+   "audio/tts/a238ad6cfcb3.mp3",
+   "audio/tts/16969ef11ed4.mp3",
+   "audio/tts/3d3e9d5799d8.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/62aeeafa90c4.mp3": {
+  "text": "می‌خواهم بروم",
+  "voice": "d"
+ },
+ "audio/tts/4d044b51a652.mp3": {
+  "text": "می‌خوام برم",
+  "voice": "d"
+ },
+ "audio/tts/9ef59f52fb55.mp3": {
+  "text": "باید بیایی",
+  "voice": "f"
+ },
+ "audio/tts/345e122bf420.mp3": {
+  "text": "باید بیای",
+  "voice": "f"
+ },
+ "audio/tts/a2d8440c3f1c.mp3": {
+  "text": "برویم",
+  "voice": "d"
+ },
+ "audio/tts/4eab076ea4eb.mp3": {
+  "text": "بریم",
+  "voice": "d"
+ },
+ "audio/tts/254fa034ca8d.mp3": {
+  "text": "نمی‌توانم بمانم",
+  "voice": "f"
+ },
+ "audio/tts/6119f4c27125.mp3": {
+  "text": "نمی‌تونم بمونم",
+  "voice": "f"
+ },
+ "audio/tts/f962cd33088c.mp3": {
+  "text": "بگذار ببینم",
+  "voice": "d"
+ },
+ "audio/tts/97ca10b0f27c.mp3": {
+  "text": "بذار ببینم",
+  "voice": "d"
+ },
+ "audio/tts/64c999157e3f.mp3": {
+  "text": "بگذار فکر کنم",
+  "voice": "f"
+ },
+ "audio/tts/6c27626c7427.mp3": {
+  "text": "بذار فکر کنم",
+  "voice": "f"
+ },
+ "audio/tts/aae2e6d5dd4e.mp3": {
+  "text": "چی بپوشم؟",
+  "voice": "d"
+ },
+ "audio/tts/72f0e88d640e.mp3": {
+  "text": "رئیس",
+  "voice": "f"
+ },
+ "audio/tts/261a3294ccb7.mp3": {
+  "text": "مسئله",
+  "voice": "d"
+ },
+ "audio/tts/ea03670b0077.mp3": {
+  "text": "دوستت دارم معصومه",
+  "voice": "f"
+ },
+ "audio/tts/8a52c132f656.mp3": {
+  "text": "بذار فکر کنم…",
+  "voice": "f"
+ },
+ "audio/tts/0e44b5f3ece3.mp3": {
+  "text": "رسمی",
+  "voice": "d"
+ },
+ "audio/tts/185266e2eae3.mp3": {
+  "text": "کلیدا رو کجا گذاشتی؟",
+  "voice": "f"
+ },
+ "audio/tts/ddaf1fa46de5.mp3": {
+  "text": "شاید دیر برسیم.",
+  "voice": "d"
+ },
+ "audio/tts/0853bce254d9.mp3": {
+  "text": "پنج‌شنبه عصره. سام و معصومه تو بالکن‌ان.",
+  "voice": "d"
+ },
+ "audio/tts/ef8d79023830.mp3": {
+  "text": "ببین! همسایه و اون خانومه دارن می‌رن.",
+  "voice": "d"
+ },
+ "audio/tts/9e0b04ae0fe2.mp3": {
+  "text": "کجا می‌خوان برن؟",
+  "voice": "f"
+ },
+ "audio/tts/8a4864d17d5a.mp3": {
+  "text": "نمی‌دونم. ولی می‌خوام بدونم!",
+  "voice": "d"
+ },
+ "audio/tts/8c6c60891e33.mp3": {
+  "text": "معصومه، تو جاسوسی!",
+  "voice": "f"
+ },
+ "audio/tts/7b7c1a419d9c.mp3": {
+  "text": "بذار ببینم… کی می‌رونه؟ خانومه!",
+  "voice": "d"
+ },
+ "audio/tts/a1126594e9ad.mp3": {
+  "text": "هیچی. شاید برن همون رستورانِ ما.",
+  "voice": "d"
+ },
+ "audio/tts/0e4af8885892.mp3": {
+  "text": "نباید دنبالشون بریم!",
+  "voice": "f"
+ },
+ "audio/tts/f60011f6021f.mp3": {
+  "text": "باشه، باشه. ولی باید به مامانش بگم.",
+  "voice": "d"
+ },
+ "audio/tts/9e3d50f6c2e1.mp3": {
+  "text": "نه! بیا بریم تو. شام بخوریم.",
+  "voice": "f"
+ },
+ "audio/tts/scene_b3f6a44337b1.mp3": {
+  "concat": [
+   "audio/tts/0853bce254d9.mp3",
+   "audio/tts/ef8d79023830.mp3",
+   "audio/tts/9e0b04ae0fe2.mp3",
+   "audio/tts/8a4864d17d5a.mp3",
+   "audio/tts/8c6c60891e33.mp3",
+   "audio/tts/7b7c1a419d9c.mp3",
+   "audio/tts/192e005f160c.mp3",
+   "audio/tts/a1126594e9ad.mp3",
+   "audio/tts/0e4af8885892.mp3",
+   "audio/tts/f60011f6021f.mp3",
+   "audio/tts/9e3d50f6c2e1.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/5168cf130fca.mp3": {
+  "text": "چترها را باید بست",
+  "voice": "f"
+ },
+ "audio/tts/7a1bd475dcbf.mp3": {
+  "text": "زیر باران باید رفت",
+  "voice": "f"
+ },
+ "audio/tts/f792830de1e3.mp3": {
+  "text": "بذار ببینم!",
+  "voice": "f"
+ },
+ "audio/tts/651868b37c16.mp3": {
+  "text": "می‌خوای بدونی؟",
+  "voice": "d"
+ },
+ "audio/tts/4d6e9055a52c.mp3": {
+  "text": "باید بهت بگم…",
+  "voice": "f"
+ },
+ "audio/tts/5b29ac35e5c2.mp3": {
+  "text": "نمی‌خوام بگم، ولی…",
+  "voice": "d"
+ },
+ "audio/tts/46342dab95d5.mp3": {
+  "text": "شاید بدونه.",
+  "voice": "f"
+ },
+ "audio/tts/1bb0ffe8e26e.mp3": {
+  "text": "نباید بفهمه!",
+  "voice": "d"
+ },
+ "audio/tts/2eeda358b3e5.mp3": {
+  "text": "بریم ببینیم!",
+  "voice": "f"
+ },
+ "audio/tts/21c0450e323f.mp3": {
+  "text": "به کسی نگی!",
+  "voice": "d"
+ },
+ "audio/tts/afca93eb9774.mp3": {
+  "text": "تا نباشد چیزکی، مردم نگویند چیزها",
+  "voice": "d"
+ },
+ "audio/tts/9e67dfe80708.mp3": {
+  "text": "نمکدون",
+  "voice": "f"
+ },
+ "audio/tts/cfa4d5213bd1.mp3": {
+  "text": "قندون",
+  "voice": "d"
+ },
+ "audio/tts/0bdf1d6d0fd5.mp3": {
+  "text": "گلدون",
+  "voice": "f"
+ },
+ "audio/tts/4ea745788ad0.mp3": {
+  "text": "آشغالدونی",
+  "voice": "d"
+ },
+ "audio/tts/16acae35f78a.mp3": {
+  "text": "چمدون",
+  "voice": "f"
+ },
+ "audio/tts/76334e80b7ab.mp3": {
+  "text": "چی کار کنیم؟",
+  "voice": "f"
+ },
+ "audio/tts/be73e4cefd62.mp3": {
+  "text": "سلام عزیزم!",
+  "voice": "f"
+ },
+ "audio/tts/8d877cc37b18.mp3": {
+  "text": "دوستت دارم، معصومه",
+  "voice": "d"
+ },
+ "audio/tts/ba1c275e909f.mp3": {
+  "text": "بریم سینما؟",
+  "voice": "d"
+ },
+ "audio/tts/0a6eba8823ff.mp3": {
+  "text": "خیلی خوش گذشت!",
+  "voice": "f"
+ },
+ "audio/tts/2dd3524ac836.mp3": {
+  "text": "شب یلدا مبارک!",
+  "voice": "d"
+ },
+ "audio/tts/d9fbf8ecd589.mp3": {
+  "text": "الفبا",
+  "voice": "f"
+ },
+ "audio/tts/4f5aa9a4e474.mp3": {
+  "text": "نویسنده",
+  "voice": "d"
+ },
+ "audio/tts/6467a953f156.mp3": {
+  "text": "راننده",
+  "voice": "f"
+ },
+ "audio/tts/3e8e71dc16f7.mp3": {
+  "text": "خواننده",
+  "voice": "d"
+ },
+ "audio/tts/239bade24ee2.mp3": {
+  "text": "بیننده",
+  "voice": "f"
+ },
+ "audio/tts/561ddb8b3b9f.mp3": {
+  "text": "آینده",
+  "voice": "d"
+ },
+ "audio/tts/98e93856b1d2.mp3": {
+  "text": "شنبه باید بریم خرید، یکشنبه می‌خوام بمونم خونه",
+  "voice": "f"
+ },
+ "audio/tts/1c17d1c23efa.mp3": {
+  "text": "آخرِ هفته‌ی بعد چی کار کنیم؟",
+  "voice": "f"
+ },
+ "audio/tts/5765c214f5a0.mp3": {
+  "text": "یلدا کجا بریم؟",
+  "voice": "d"
+ },
+ "audio/tts/26848bb1e48e.mp3": {
+  "text": "کی باید بیاد؟",
+  "voice": "f"
+ },
+ "audio/tts/d18614199568.mp3": {
+  "text": "چی کار می‌خوای بکنی؟",
+  "voice": "d"
+ },
+ "audio/tts/caa6533bf3d0.mp3": {
+  "text": "پارک یا خونه؟",
+  "voice": "f"
+ },
+ "audio/tts/da21613c0289.mp3": {
+  "text": "می‌خوام برم پارک!",
+  "voice": "d"
+ },
+ "audio/tts/0d10526f15fe.mp3": {
+  "text": "می‌خوام بازی کنم!",
+  "voice": "f"
+ },
+ "audio/tts/d144031ec5ab.mp3": {
+  "text": "باید بخوابی!",
+  "voice": "d"
+ },
+ "audio/tts/8efbd9e473b2.mp3": {
+  "text": "باید بیای!",
+  "voice": "d"
+ },
+ "audio/tts/6344efff903c.mp3": {
+  "text": "حالشو ندارم.",
+  "voice": "f"
+ },
+ "audio/tts/4154190a28ab.mp3": {
+  "text": "چی بپوشم؟",
+  "voice": "f"
+ },
+ "audio/tts/4fa8f9d1595d.mp3": {
+  "text": "بذار فکر کنم…",
+  "voice": "d"
+ },
+ "audio/tts/583f202bde6c.mp3": {
+  "text": "نباید بفهمه!",
+  "voice": "f"
+ },
+ "audio/tts/b6a012107714.mp3": {
+  "text": "بیا بریم!",
+  "voice": "d"
+ },
+ "audio/tts/c5a71874864e.mp3": {
+  "text": "دمِ در",
+  "voice": "d"
+ },
+ "audio/tts/49211cdea107.mp3": {
+  "text": "کمربند!",
+  "voice": "f"
+ },
+ "audio/tts/4ac0509349e1.mp3": {
+  "text": "باید برم!",
+  "voice": "f"
+ },
+ "audio/tts/727c5cbac93b.mp3": {
+  "text": "بمون!",
+  "voice": "d"
+ },
+ "audio/tts/fc42334c9b74.mp3": {
+  "text": "بذار ببینم…",
+  "voice": "f"
+ },
+ "audio/tts/e5353648c4b8.mp3": {
+  "text": "آخرِ هفته",
+  "voice": "d"
+ },
+ "audio/tts/7a03d2c4fa6e.mp3": {
+  "text": "فردا چی کار کنیم؟",
+  "voice": "f"
+ },
+ "audio/tts/c0e4a1b7ca25.mp3": {
+  "text": "کجا بریم؟",
+  "voice": "d"
+ },
+ "audio/tts/9c1bd3406089.mp3": {
+  "text": "کی برونه؟",
+  "voice": "f"
+ },
+ "audio/tts/50c3806b24d7.mp3": {
+  "text": "بذار ببینم!",
+  "voice": "d"
+ },
+ "audio/tts/843fab5a23e3.mp3": {
+  "text": "می‌خوای بدونی؟",
+  "voice": "f"
  }
 }

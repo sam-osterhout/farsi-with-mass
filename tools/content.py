@@ -133,7 +133,9 @@ def form(fa, trm, w=None, wtrm=None, en=None, prefix=None, voice=None):
     d = {'fa': fa, 'tr': ''.join(t for _, t in p), 'trp': p}
     if en:
         d['en'] = en
-    if w and w != fa:
+    # Keep the written form when its script differs, or when the script is the same but
+    # it's read differently (آوردم: Mass says āvordam, the page says āvardam).
+    if w and (w != fa or (wtrm and plain(wtrm) != d['tr'])):
         d['w'] = w
         d['wtr'] = plain(wtrm) if wtrm else None
     d['audio'] = audio_for(fa, voice)

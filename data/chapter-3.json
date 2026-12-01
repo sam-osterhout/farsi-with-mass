@@ -1,0 +1,3765 @@
+{
+ "number": 3,
+ "season": 1,
+ "week": "2026-11-30",
+ "title": {
+  "fa": "هفته‌ی پیش",
+  "tr": "hafte-ye pish",
+  "en": "Last week",
+  "audio": "audio/tts/7eefac91bdba.mp3"
+ },
+ "description": "Telling what happened. The past tense in depth, eight new verbs, how to tell a story in order, and ten more letters, leaving two.",
+ "objectives": [
+  "Tell what you did last week in order: avval, ba’desh, yeho, ākharesh.",
+  "Find the past stem of any verb, and conjugate eight new verbs (buy, come back, cook, bring, sleep, get, hear, find out) in present and past.",
+  "Hear sh against s, past against present at speed, and the ezafe against “is.”",
+  "Read and write 10 more letters (ص ض ط ظ ع غ ف ق ک گ): 30 of 32, enough to read فارسی and عاشقتم.",
+  "Add gossip kit part 3, and play “raftam bāzār” with the girls."
+ ],
+ "letters": [
+  "ص",
+  "ض",
+  "ط",
+  "ظ",
+  "ع",
+  "غ",
+  "ف",
+  "ق",
+  "ک",
+  "گ"
+ ],
+ "words": [
+  {
+   "id": 1038,
+   "isNew": true,
+   "fa": "پیش",
+   "tr": "pish",
+   "en": "ago; at (someone’s place)",
+   "audio": "audio/tts/770e868c73b6.mp3",
+   "root": "Two jobs. After a time it means ago: do ruz pish, two days ago; hafte-ye pish, last week. Before a person it means at their place: pish-e māmānam, at my mom’s.",
+   "example": {
+    "fa": "دو روز پیش",
+    "tr": "do ruz pish",
+    "en": "two days ago",
+    "audio": "audio/tts/9942dd21f4c7.mp3"
+   }
+  },
+  {
+   "id": 1039,
+   "isNew": true,
+   "fa": "کاپشن",
+   "tr": "kāpshen",
+   "en": "winter jacket, parka",
+   "audio": "audio/tts/8a5f99c36b32.mp3",
+   "example": {
+    "fa": "کاپشنت کجاست؟",
+    "tr": "kāpshenet kojāst?",
+    "en": "Where’s your jacket?",
+    "audio": "audio/tts/bb84679b6dea.mp3"
+   }
+  },
+  {
+   "id": 1040,
+   "isNew": true,
+   "fa": "ارزون",
+   "tr": "arzun",
+   "en": "cheap",
+   "w": "ارزان",
+   "wtr": "arzān",
+   "audio": "audio/tts/431f2f6245ce.mp3",
+   "root": "The ān → un rule again: written arzān, spoken arzun. Its opposite, gerun (expensive), follows the same rule.",
+   "example": {
+    "fa": "خیلی ارزون بود!",
+    "tr": "kheyli arzun bud!",
+    "en": "It was really cheap!",
+    "audio": "audio/tts/ac795750f92f.mp3"
+   }
+  },
+  {
+   "id": 1041,
+   "isNew": true,
+   "fa": "بعدش",
+   "tr": "ba’desh",
+   "en": "after that, then",
+   "audio": "audio/tts/c43c7e55b398.mp3",
+   "root": "ba’d (after) + -esh (it): after it. The glue of every story: avval… ba’desh… ba’desh… ākharesh.",
+   "example": {
+    "fa": "بعدش چی شد؟",
+    "tr": "ba’desh chi shod?",
+    "en": "And then what happened?",
+    "audio": "audio/tts/65107244a88a.mp3"
+   }
+  },
+  {
+   "id": 1042,
+   "isNew": true,
+   "fa": "یهو",
+   "tr": "yeho",
+   "en": "suddenly",
+   "w": "ناگهان",
+   "wtr": "nāgahān",
+   "audio": "audio/tts/ecd3d2f4f6eb.mp3",
+   "root": "Pure kitchen-table Persian. Writing uses a different word, nāgahān.",
+   "example": {
+    "fa": "یهو برف اومد!",
+    "tr": "yeho barf umad!",
+    "en": "Suddenly it snowed!",
+    "audio": "audio/tts/ef823ebce188.mp3"
+   }
+  },
+  {
+   "id": 1043,
+   "isNew": true,
+   "fa": "اول",
+   "tr": "avval",
+   "en": "first; at first",
+   "audio": "audio/tts/dcf10c765443.mp3",
+   "root": "From Arabic. Avval-e hafte is the start of the week, and avval to! means “you first!”",
+   "example": {
+    "fa": "اول تو بگو.",
+    "tr": "avval to begu.",
+    "en": "You tell it first.",
+    "audio": "audio/tts/447b59d7b3a9.mp3"
+   }
+  },
+  {
+   "id": 1044,
+   "isNew": true,
+   "fa": "آخرش",
+   "tr": "ākharesh",
+   "en": "in the end, finally",
+   "audio": "audio/tts/831f9bd9b119.mp3",
+   "root": "ākhar (the end) + -esh (of it). Ākhar-e hafte, the end of the week, is next chapter’s title: the weekend.",
+   "example": {
+    "fa": "آخرش چی شد؟",
+    "tr": "ākharesh chi shod?",
+    "en": "How did it end?",
+    "audio": "audio/tts/c9f57813cb7f.mp3"
+   }
+  },
+  {
+   "id": 1045,
+   "isNew": true,
+   "fa": "سیر",
+   "tr": "sir",
+   "en": "full (from eating); also, garlic",
+   "audio": "audio/tts/58fe24fbcade.mp3",
+   "root": "Two words, one spelling. Sir shodam, “I became full,” is how you turn down a third helping. Siram is “I’m full.”",
+   "example": {
+    "fa": "مرسی، سیر شدم.",
+    "tr": "mersi, sir shodam.",
+    "en": "Thanks, I’m full.",
+    "audio": "audio/tts/ee2515745c6d.mp3"
+   }
+  },
+  {
+   "id": 1046,
+   "isNew": true,
+   "fa": "کثیف",
+   "tr": "kasif",
+   "en": "dirty",
+   "audio": "audio/tts/4e09b9a55d43.mp3",
+   "example": {
+    "fa": "آشپزخونه کثیفه.",
+    "tr": "āshpazkhune kasife.",
+    "en": "The kitchen is dirty.",
+    "audio": "audio/tts/eb88035f57da.mp3"
+   }
+  },
+  {
+   "id": 1047,
+   "isNew": true,
+   "fa": "مریض",
+   "tr": "mariz",
+   "en": "sick",
+   "audio": "audio/tts/8ddf064f00f9.mp3",
+   "root": "From Arabic. Bimār is the Persian word, kept for buildings: bimārestān, the hospital (Day 4).",
+   "example": {
+    "fa": "مریضی؟",
+    "tr": "marizi?",
+    "en": "Are you sick?",
+    "audio": "audio/tts/d9bc997b6a93.mp3"
+   }
+  },
+  {
+   "id": 1048,
+   "isNew": true,
+   "fa": "سرما خوردن",
+   "tr": "sarmā khordan",
+   "en": "to catch a cold",
+   "audio": "audio/tts/70709e770c00.mp3",
+   "root": "sarmā (cold, the weather) + khordan (eat): you eat the cold. Sarmā khordam, I caught a cold.",
+   "example": {
+    "fa": "سرما خوردم.",
+    "tr": "sarmā khordam.",
+    "en": "I caught a cold.",
+    "audio": "audio/tts/af73e810af81.mp3"
+   }
+  },
+  {
+   "id": 1049,
+   "isNew": true,
+   "fa": "پریروز",
+   "tr": "pariruz",
+   "en": "the day before yesterday",
+   "audio": "audio/tts/0c2d20fa31c5.mp3",
+   "root": "Persian has a word for every day within reach: pariruz, diruz, emruz, fardā, pas-fardā.",
+   "example": {
+    "fa": "پریروز رفتم پارک.",
+    "tr": "pariruz raftam pārk.",
+    "en": "I went to the park the day before yesterday.",
+    "audio": "audio/tts/96e6ce2d35bc.mp3"
+   }
+  },
+  {
+   "id": 1050,
+   "isNew": true,
+   "fa": "دارو",
+   "tr": "dāru",
+   "en": "medicine",
+   "audio": "audio/tts/101c98851dbb.mp3",
+   "root": "dārukhune, “the medicine house,” is a pharmacy.",
+   "example": {
+    "fa": "داروتو خوردی؟",
+    "tr": "dāruto khordi?",
+    "en": "Did you take your medicine? (literally “eat”)",
+    "audio": "audio/tts/63b367e49139.mp3"
+   }
+  },
+  {
+   "id": 1051,
+   "isNew": true,
+   "fa": "یادم رفت",
+   "tr": "yādam raft",
+   "en": "I forgot",
+   "audio": "audio/tts/95d960dd8c49.mp3",
+   "root": "yād (memory) + -am (my) + raft (went): my memory went. Yādet nare! is “don’t forget!” (may it not leave your memory).",
+   "example": {
+    "fa": "ببخشید، یادم رفت.",
+    "tr": "bebakhshid, yādam raft.",
+    "en": "Sorry, I forgot.",
+    "audio": "audio/tts/0be575ad04d8.mp3"
+   }
+  },
+  {
+   "id": 1052,
+   "isNew": true,
+   "fa": "دروغ",
+   "tr": "dorugh",
+   "en": "a lie",
+   "audio": "audio/tts/f0c21cb4c6d1.mp3",
+   "root": "One of the oldest words you know: Old Persian drauga, the Lie, the enemy Darius denounces on his inscriptions. Dorugh goftan is to tell a lie.",
+   "example": {
+    "fa": "دروغ نگو!",
+    "tr": "dorugh nagu!",
+    "en": "Don’t lie!",
+    "audio": "audio/tts/53d0cccfdc01.mp3"
+   }
+  },
+  {
+   "id": 1053,
+   "isNew": true,
+   "fa": "با هم",
+   "tr": "bā ham",
+   "en": "together",
+   "audio": "audio/tts/8646f197fa27.mp3",
+   "root": "bā (with) + ham (each other, the same ham as in hamsar). With-each-other.",
+   "example": {
+    "fa": "با هم رفتیم.",
+    "tr": "bā ham raftim.",
+    "en": "We went together.",
+    "audio": "audio/tts/7a0b207ced52.mp3"
+   }
+  },
+  {
+   "id": 1054,
+   "isNew": true,
+   "fa": "خوش گذشت",
+   "tr": "khosh gozasht",
+   "en": "it was fun; (I) had a good time",
+   "audio": "audio/tts/460fb4732a49.mp3",
+   "root": "khosh (pleasant) + gozasht (it passed): the time passed pleasantly. The person goes after be: be man khosh gozasht, I had a good time. Khosh gozasht? Did you have fun?",
+   "example": {
+    "fa": "خیلی خوش گذشت!",
+    "tr": "kheyli khosh gozasht!",
+    "en": "We had a great time!",
+    "audio": "audio/tts/cb1173fd33f3.mp3"
+   }
+  },
+  {
+   "id": 1055,
+   "isNew": true,
+   "fa": "همه‌ش",
+   "tr": "hamash",
+   "en": "the whole time; all of it",
+   "w": "همه‌اش",
+   "wtr": "hame-ash",
+   "audio": "audio/tts/5c175f4d1472.mp3",
+   "root": "hame (all) + -ash (of it).",
+   "example": {
+    "fa": "همه‌ش خوابیدم.",
+    "tr": "hamash khābidam.",
+    "en": "I slept the whole time.",
+    "audio": "audio/tts/bad114156d7c.mp3"
+   }
+  },
+  {
+   "id": 209,
+   "isNew": false,
+   "fa": "فروشگاه",
+   "tr": "forushgāh",
+   "en": "store",
+   "audio": "audio/tts/e6d3cf10f2cc.mp3"
+  },
+  {
+   "id": 474,
+   "isNew": false,
+   "fa": "گرون",
+   "tr": "gerun",
+   "en": "expensive",
+   "w": "گران",
+   "wtr": "gerān",
+   "audio": "audio/tts/25d886fb0db2.mp3"
+  },
+  {
+   "id": 571,
+   "isNew": false,
+   "fa": "برف",
+   "tr": "barf",
+   "en": "snow",
+   "audio": "audio/tts/3a2c24b5673e.mp3"
+  },
+  {
+   "id": 207,
+   "isNew": false,
+   "fa": "خوشمزه",
+   "tr": "khoshmaze",
+   "en": "delicious",
+   "audio": "audio/tts/ad0f46e4a710.mp3"
+  },
+  {
+   "id": 328,
+   "isNew": false,
+   "fa": "هنوز",
+   "tr": "hanuz",
+   "en": "still; yet",
+   "audio": "audio/tts/713d5ca568c7.mp3"
+  },
+  {
+   "id": 376,
+   "isNew": false,
+   "fa": "تمیز",
+   "tr": "tamiz",
+   "en": "clean",
+   "audio": "audio/tts/865977d74fe2.mp3"
+  },
+  {
+   "id": 359,
+   "isNew": false,
+   "fa": "آشپزخونه",
+   "tr": "āshpazkhune",
+   "en": "kitchen",
+   "w": "آشپزخانه",
+   "wtr": "āshpazkhāne",
+   "audio": "audio/tts/d55e9029da3f.mp3"
+  },
+  {
+   "id": 710,
+   "isNew": false,
+   "fa": "دیشب",
+   "tr": "dishab",
+   "en": "last night",
+   "audio": "audio/tts/c481d0763d25.mp3"
+  },
+  {
+   "id": 107,
+   "isNew": false,
+   "fa": "پارک",
+   "tr": "pārk",
+   "en": "park",
+   "audio": "audio/tts/91b4abd98e66.mp3"
+  },
+  {
+   "id": 567,
+   "isNew": false,
+   "fa": "سرد",
+   "tr": "sard",
+   "en": "cold",
+   "audio": "audio/tts/4ef19c257f8b.mp3"
+  },
+  {
+   "id": 378,
+   "isNew": false,
+   "fa": "قشنگ",
+   "tr": "ghashang",
+   "en": "pretty, lovely",
+   "audio": "audio/tts/608acd3a2277.mp3"
+  },
+  {
+   "id": 315,
+   "isNew": false,
+   "fa": "جوون",
+   "tr": "javun",
+   "en": "young",
+   "w": "جوان",
+   "wtr": "javān",
+   "audio": "audio/tts/2e87baea39be.mp3"
+  },
+  {
+   "id": 672,
+   "isNew": false,
+   "fa": "گذشته",
+   "tr": "gozashte",
+   "en": "past; last (hafte-ye gozashte, last week)",
+   "audio": "audio/tts/8bf3317d6a13.mp3"
+  },
+  {
+   "id": 601,
+   "isNew": false,
+   "fa": "پارسال",
+   "tr": "pārsāl",
+   "en": "last year",
+   "audio": "audio/tts/738a2282d498.mp3"
+  }
+ ],
+ "days": [
+  {
+   "number": 1,
+   "title": {
+    "fa": "کجا رفتی؟",
+    "tr": "kojā rafti?",
+    "en": "Where did you go?",
+    "audio": "audio/tts/f0a827909713.mp3"
+   },
+   "subtitle": "Buy and come back: the past is the easy tense",
+   "objective": "Tell where you went and what you bought, find the past stem in any infinitive, hear sh against s, and read ص ض ط ظ.",
+   "newWordIds": [
+    1038,
+    1039,
+    1040,
+    1041,
+    1042
+   ],
+   "reviewWordIds": [
+    209,
+    474,
+    571
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "New chapter. Last week’s words come back first, mixed with Mango."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_41db39024544.mp3",
+     "instruction": "Monday evening. Mass wants to know what Sam did on Black Friday. Play it twice before you look. The English is hidden: tap a line to reveal it.",
+     "lines": [
+      {
+       "fa": "جمعه کجا رفتی؟",
+       "tr": "jome kojā rafti?",
+       "en": "Where did you go on Friday?",
+       "audio": "audio/tts/57cea3184ccf.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "رفتم فروشگاه. یه کاپشن خریدم.",
+       "tr": "raftam forushgāh. ye kāpshen kharidam.",
+       "en": "I went to the store. I bought a jacket.",
+       "audio": "audio/tts/072666cd4e96.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "گرون بود؟",
+       "tr": "gerun bud?",
+       "en": "Was it expensive?",
+       "audio": "audio/tts/81369a053908.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نه! خیلی ارزون بود.",
+       "tr": "na! kheyli arzun bud.",
+       "en": "No! It was really cheap.",
+       "audio": "audio/tts/fe905397f9d3.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "کی برگشتی؟",
+       "tr": "key bargashti?",
+       "en": "When did you get back?",
+       "audio": "audio/tts/27638d889b67.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "ساعتِ دو. بعدش رفتم پیشِ مامانم.",
+       "tr": "sā’at-e do. ba’desh raftam pish-e māmānam.",
+       "en": "At two. After that I went to my mom’s.",
+       "audio": "audio/tts/766fa6fd3543.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "یهو برف اومد!",
+       "tr": "yeho barf umad!",
+       "en": "Suddenly it snowed! (literally “snow came”)",
+       "audio": "audio/tts/a72d836567d0.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "پس کاپشنو خوب خریدی! نشونم بده.",
+       "tr": "pas kāpshen-o khub kharidi! neshunam bede.",
+       "en": "Then that was a good buy! Show me.",
+       "audio": "audio/tts/9126dc48650d.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 4,
+     "instruction": "Five words for telling what happened, including the two that move a story along: ba’desh (after that) and yeho (suddenly)."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: buy and come back",
+     "minutes": 8,
+     "verbs": [
+      "kharidan",
+      "bargashtan"
+     ],
+     "intro": "<b>The past is the easy tense.</b> Every infinitive hides its past stem: cut off the -an. kharidan → <b>kharid</b>, bargashtan → <b>bargasht</b>, raftan → raft. Add the endings you already know (-am, -i, nothing, -im, -in, -an) and you’re done: no mi-, no spoken shrinking. The present stem is the one you have to learn by heart (kharid → khar, bargasht → bargard). <b>bargashtan</b> has a front piece, bar- (back), that stays in front of everything, so mi- and na- go inside: <b>barmigardam</b>, <b>barnagashtam</b>.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "kharidan",
+       "variant": "kharidan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "kharidan",
+       "variant": "kharidan",
+       "tense": "past",
+       "person": 4
+      },
+      {
+       "type": "conj",
+       "verb": "bargashtan",
+       "variant": "bargashtan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "bargashtan",
+       "variant": "bargashtan",
+       "tense": "neg_past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "kharidan",
+       "variant": "kharidan",
+       "tense": "present",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "bargashtan",
+       "variant": "bargashtan",
+       "tense": "present",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "kharidan",
+       "variant": "kharidan",
+       "tense": "neg_past",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "bargashtan",
+       "variant": "bargashtan",
+       "tense": "imperative",
+       "person": 0
+      }
+     ]
+    },
+    {
+     "type": "ear",
+     "title": "Ear gym: sh or s?",
+     "minutes": 3,
+     "instruction": "Easy for English ears, until it’s fast. This week’s new word sir (full) has a twin, shir (milk), and one of these pairs is your own name.",
+     "pairs": [
+      {
+       "a": {
+        "fa": "شیر",
+        "tr": "shir",
+        "en": "milk; lion",
+        "audio": "audio/tts/42ccf0bd0868.mp3",
+        "audio2": "audio/tts/76b9160f7810.mp3"
+       },
+       "b": {
+        "fa": "سیر",
+        "tr": "sir",
+        "en": "full; garlic",
+        "audio": "audio/tts/ab21de95cc7e.mp3",
+        "audio2": "audio/tts/58fe24fbcade.mp3"
+       },
+       "contrast": "sh / s"
+      },
+      {
+       "a": {
+        "fa": "شام",
+        "tr": "shām",
+        "en": "dinner",
+        "audio": "audio/tts/2ac41961be84.mp3",
+        "audio2": "audio/tts/59df7f815bae.mp3"
+       },
+       "b": {
+        "fa": "سام",
+        "tr": "sām",
+        "en": "Sam",
+        "audio": "audio/tts/be27481ce145.mp3",
+        "audio2": "audio/tts/e76be8b6d82c.mp3"
+       },
+       "contrast": "sh / s"
+      },
+      {
+       "a": {
+        "fa": "شال",
+        "tr": "shāl",
+        "en": "shawl",
+        "audio": "audio/tts/53b0e3df16ca.mp3",
+        "audio2": "audio/tts/33a48e0f2c5c.mp3"
+       },
+       "b": {
+        "fa": "سال",
+        "tr": "sāl",
+        "en": "year",
+        "audio": "audio/tts/982ac22ff68c.mp3",
+        "audio2": "audio/tts/6c59f9696b18.mp3"
+       },
+       "contrast": "sh / s"
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "script",
+     "title": "Reading: ص ض ط ظ",
+     "minutes": 7,
+     "letters": [
+      {
+       "ch": "ص",
+       "name": "sād",
+       "sound": "s (in words from Arabic)",
+       "forms": {
+        "initial": "صـ",
+        "medial": "ـصـ",
+        "final": "ـص",
+        "isolated": "ص"
+       },
+       "connects": true,
+       "tip": "A long, flat loop with a little tooth after it. At the end of a word it adds a bowl, like sin. You’ve said it since Chapter 1: sobh and sabr both start with sād.",
+       "examples": [
+        {
+         "fa": "صبح",
+         "tr": "sobh",
+         "en": "morning",
+         "audio": "audio/tts/a42662c5d704.mp3"
+        },
+        {
+         "fa": "صبر",
+         "tr": "sabr",
+         "en": "patience",
+         "audio": "audio/tts/a45719f91b42.mp3"
+        },
+        {
+         "fa": "صدا",
+         "tr": "sedā",
+         "en": "sound; voice",
+         "audio": "audio/tts/aa8a5e310981.mp3"
+        }
+       ]
+      },
+      {
+       "ch": "ض",
+       "name": "zād",
+       "sound": "z (in words from Arabic)",
+       "forms": {
+        "initial": "ضـ",
+        "medial": "ـضـ",
+        "final": "ـض",
+        "isolated": "ض"
+       },
+       "connects": true,
+       "tip": "Sād with a dot on top. Rare, but it’s in a word you hear at every meal: hāzer, ready.",
+       "examples": [
+        {
+         "fa": "حاضر",
+         "tr": "hāzer",
+         "en": "ready",
+         "audio": "audio/tts/8b949e0a927f.mp3"
+        },
+        {
+         "fa": "مریض",
+         "tr": "mariz",
+         "en": "sick",
+         "audio": "audio/tts/2308d6be2ed7.mp3"
+        },
+        {
+         "fa": "راضی",
+         "tr": "rāzi",
+         "en": "satisfied",
+         "audio": "audio/tts/3bd095432670.mp3"
+        }
+       ]
+      },
+      {
+       "ch": "ط",
+       "name": "tā",
+       "sound": "t (in words from Arabic)",
+       "forms": {
+        "initial": "طـ",
+        "medial": "ـطـ",
+        "final": "ـط",
+        "isolated": "ط"
+       },
+       "connects": true,
+       "tip": "A loop with a tall stroke rising out of it, like a flag on a pole. Write the loop first and the pole last. It’s the t in chetori.",
+       "examples": [
+        {
+         "fa": "چطور",
+         "tr": "chetor",
+         "en": "how",
+         "audio": "audio/tts/524ec831e205.mp3"
+        },
+        {
+         "fa": "وسط",
+         "tr": "vasat",
+         "en": "middle",
+         "audio": "audio/tts/3664dd0e9732.mp3"
+        },
+        {
+         "fa": "خط",
+         "tr": "khat",
+         "en": "line; handwriting",
+         "audio": "audio/tts/86d94c58fc2a.mp3"
+        }
+       ]
+      },
+      {
+       "ch": "ظ",
+       "name": "zā",
+       "sound": "z (in words from Arabic)",
+       "forms": {
+        "initial": "ظـ",
+        "medial": "ـظـ",
+        "final": "ـظ",
+        "isolated": "ظ"
+       },
+       "connects": true,
+       "tip": "Tā with a dot. The fourth and last z: ز ذ ض ظ. You met it in Chapter 2’s zohr (noon).",
+       "examples": [
+        {
+         "fa": "نظر",
+         "tr": "nazar",
+         "en": "opinion; a look",
+         "audio": "audio/tts/04c8e4ff8947.mp3"
+        },
+        {
+         "fa": "منتظر",
+         "tr": "montazer",
+         "en": "waiting",
+         "audio": "audio/tts/e4be8ae3d1b3.mp3"
+        }
+       ]
+      }
+     ],
+     "intro": "Persian borrowed thousands of words from Arabic and kept their spelling, so it has spare letters for sounds it already had. Today’s four turn up mostly in Arabic loans: ص is another s, ط is another t, and ض and ظ are two more z’s. Two shape families: ص and ض are a long loop with a tooth; ط and ظ are a loop with a tall pole. The dot is what turns s into z, and t into z.",
+     "readIt": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "صبح بخیر",
+        "tr": "sobh bekheyr",
+        "audio": "audio/tts/8ffb85d1cdd8.mp3"
+       },
+       "options": [
+        "sobh bekheyr",
+        "shab bekheyr",
+        "sabr kon",
+        "sobhune"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "چطوری؟",
+        "tr": "chetori?",
+        "audio": "audio/tts/08f0c480bba9.mp3"
+       },
+       "options": [
+        "chetori?",
+        "chi?",
+        "chand?",
+        "cherā?"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "مریض",
+        "tr": "mariz",
+        "audio": "audio/tts/8ddf064f00f9.mp3"
+       },
+       "options": [
+        "mariz",
+        "mādar",
+        "rāzi",
+        "miz"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "حاضر",
+        "tr": "hāzer",
+        "audio": "audio/tts/2a101a8e1978.mp3"
+       },
+       "options": [
+        "hāzer",
+        "hāfez",
+        "khāter",
+        "zard"
+       ],
+       "answer": 0
+      }
+     ],
+     "aside": "Why four letters for z? Arabic says them differently; Persian kept the spelling but not the sounds. Iranian schoolkids take a weekly dictation test, emlā, largely to get these letters right."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 3,
+     "instruction": "In the past tense the beat falls on the stem, not the ending: RAF-tam, kha-RI-dam, bar-GASH-ti. Endings are light. In the negative the beat jumps to na-: NA-raftam.",
+     "lines": [
+      {
+       "fa": "رفتم فروشگاه. یه کاپشن خریدم.",
+       "tr": "raftam forushgāh. ye kāpshen kharidam.",
+       "en": "I went to the store. I bought a jacket.",
+       "audio": "audio/tts/072666cd4e96.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه! خیلی ارزون بود.",
+       "tr": "na! kheyli arzun bud.",
+       "en": "No! It was really cheap.",
+       "audio": "audio/tts/fe905397f9d3.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "ساعتِ دو. بعدش رفتم پیشِ مامانم.",
+       "tr": "sā’at-e do. ba’desh raftam pish-e māmānam.",
+       "en": "At two. After that I went to my mom’s.",
+       "audio": "audio/tts/766fa6fd3543.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "یهو برف اومد!",
+       "tr": "yeho barf umad!",
+       "en": "Suddenly it snowed! (literally “snow came”)",
+       "audio": "audio/tts/a72d836567d0.mp3",
+       "speaker": "Sam"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 1 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "یه کاپشن خریدم",
+        "tr": "ye kāpshen kharidam",
+        "en": "I bought a jacket.",
+        "audio": "audio/tts/6f3b42b4a72a.mp3"
+       },
+       "options": [
+        "I bought a jacket.",
+        "I’m buying a jacket.",
+        "I didn’t buy a jacket.",
+        "I want a jacket."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "conj",
+       "verb": "kharidan",
+       "variant": "kharidan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "bargashtan",
+       "variant": "bargashtan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "mc",
+       "prompt": "Mass asks “gerun bud?” It was a bargain. What do you say?",
+       "options": [
+        {
+         "fa": "نه، ارزون بود!",
+         "tr": "na, arzun bud!"
+        },
+        {
+         "fa": "آره، گرون بود.",
+         "tr": "āre, gerun bud."
+        },
+        {
+         "fa": "نه، ارزونه!",
+         "tr": "na, arzune!"
+        },
+        {
+         "fa": "گرون نیست.",
+         "tr": "gerun nist."
+        }
+       ],
+       "answer": 0,
+       "explain": "bud is “was.” Arzune would be “it’s cheap,” right now."
+      },
+      {
+       "type": "mc",
+       "prompt": "What does this mean?",
+       "options": [
+        "at my mom’s",
+        "before my mom",
+        "my mom’s jacket",
+        "with my mom"
+       ],
+       "answer": 0,
+       "item": {
+        "fa": "پیشِ مامانم",
+        "tr": "pish-e māmānam",
+        "audio": "audio/tts/5d0115481e63.mp3"
+       }
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "یهو",
+        "tr": "yeho",
+        "en": "suddenly",
+        "audio": "audio/tts/ecd3d2f4f6eb.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "مریض",
+        "tr": "mariz",
+        "audio": "audio/tts/2308d6be2ed7.mp3"
+       },
+       "options": [
+        "mariz",
+        "mādar",
+        "rāzi",
+        "miz"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "Suddenly it snowed.",
+       "tiles": [
+        {
+         "fa": "یهو",
+         "tr": "yeho"
+        },
+        {
+         "fa": "برف",
+         "tr": "barf"
+        },
+        {
+         "fa": "اومد",
+         "tr": "umad"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Write ص, ض, ط, and ظ five times each, in all four shapes. Say the sound every time.",
+      "Write صبح بخیر, چطوری؟, حاضر, and مریض. Under each: phonetics and meaning.",
+      "Make a list called “Past stems for free.” Write ten infinitives you know (raftan, khordan, didan, kardan, goftan…) and next to each, its past stem.",
+      "Write your Black Friday, or any day last week, in five phonetic sentences: raftam…, kharidam…, ba’desh…, yeho…"
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Where did you go?",
+     "openers": [
+      {
+       "fa": "جمعه کجا رفتی؟",
+       "tr": "jome kojā rafti?",
+       "en": "Where did you go on Friday?",
+       "audio": "audio/tts/b5e86b20cb0e.mp3"
+      },
+      {
+       "fa": "چی خریدی؟",
+       "tr": "chi kharidi?",
+       "en": "What did you buy?",
+       "audio": "audio/tts/5797a6186af3.mp3"
+      },
+      {
+       "fa": "کی برگشتی؟",
+       "tr": "key bargashti?",
+       "en": "When did you get back?",
+       "audio": "audio/tts/90266908349f.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "رفتم",
+       "tr": "raftam"
+      },
+      {
+       "fa": "خریدم",
+       "tr": "kharidam"
+      },
+      {
+       "fa": "برگشتم",
+       "tr": "bargashtam"
+      },
+      {
+       "fa": "بعدش",
+       "tr": "ba’desh"
+      },
+      {
+       "fa": "یهو",
+       "tr": "yeho"
+      },
+      {
+       "fa": "ارزون",
+       "tr": "arzun"
+      }
+     ],
+     "massNote": "Sam is learning the past tense in depth. Ask him what he did yesterday, and after every answer say “ba’desh?” (and then?) until he runs out."
+    },
+    {
+     "type": "teach",
+     "title": "Teach the girls: what did you do today?",
+     "game": "Make it the pickup routine. Every afternoon, ask the same four questions in the same order. They can answer in English at first; you echo the answer back in Persian. Within a couple of weeks, the questions are just what pickup sounds like.",
+     "items": [
+      {
+       "fa": "امروز چی کار کردی؟",
+       "tr": "emruz chi kār kardi?",
+       "en": "What did you do today?",
+       "audio": "audio/tts/af50ba991390.mp3"
+      },
+      {
+       "fa": "ناهار چی خوردی؟",
+       "tr": "nāhār chi khordi?",
+       "en": "What did you have for lunch?",
+       "audio": "audio/tts/dc5492a6b1e4.mp3"
+      },
+      {
+       "fa": "با کی بازی کردی؟",
+       "tr": "bā ki bāzi kardi?",
+       "en": "Who did you play with?",
+       "audio": "audio/tts/43738f8742f0.mp3"
+      },
+      {
+       "fa": "خوش گذشت؟",
+       "tr": "khosh gozasht?",
+       "en": "Did you have fun?",
+       "audio": "audio/tts/0066039ac0b8.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": {
+    "fa": "کی پخت؟",
+    "tr": "ki pokht?",
+    "en": "Who cooked?",
+    "audio": "audio/tts/43372aafa85e.mp3"
+   },
+   "subtitle": "Cook and bring: Thanksgiving, after the fact",
+   "objective": "Tell a story in order (first, then, in the end), conjugate two kitchen verbs, hear past from present at speed, and read ع غ ف ق, including فارسی.",
+   "newWordIds": [
+    1043,
+    1044,
+    1045,
+    1046
+   ],
+   "reviewWordIds": [
+    207,
+    328,
+    376,
+    359
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "Yesterday’s words and some old friends."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_7f5d4d97db73.mp3",
+     "instruction": "The Thanksgiving postmortem. Listen twice, then tap lines for the English.",
+     "lines": [
+      {
+       "fa": "بوقلمونِ پنج‌شنبه خیلی خوشمزه بود!",
+       "tr": "bughalamun-e panjshanbe kheyli khoshmaze bud!",
+       "en": "Thursday’s turkey was really delicious!",
+       "audio": "audio/tts/78409bfeb607.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "مرسی! اول فکر کردم خشک می‌شه.",
+       "tr": "mersi! avval fekr kardam khoshk mishe.",
+       "en": "Thanks! At first I thought it would come out dry.",
+       "audio": "audio/tts/9023cf8793fb.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "کی پختش؟ تو یا مامانت؟",
+       "tr": "ki pokhtesh? to yā māmānet?",
+       "en": "Who cooked it? You or your mom?",
+       "audio": "audio/tts/ee825c393a53.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "من پختم! مامانم فقط پای آورد.",
+       "tr": "man pokhtam! māmānam faghat pāy āvord.",
+       "en": "I cooked it! My mom just brought pie.",
+       "audio": "audio/tts/190049298ab6.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آخرش همه سیر شدن.",
+       "tr": "ākharesh hame sir shodan.",
+       "en": "In the end, everyone was stuffed.",
+       "audio": "audio/tts/bd566cf68ed2.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "من هنوز سیرم!",
+       "tr": "man hanuz siram!",
+       "en": "I’m still full!",
+       "audio": "audio/tts/ad0793b987c0.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "پس چرا آشپزخونه هنوز کثیفه؟",
+       "tr": "pas cherā āshpazkhune hanuz kasife?",
+       "en": "Then why is the kitchen still dirty?",
+       "audio": "audio/tts/4d25ede27c3d.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "فردا تمیز می‌کنم!",
+       "tr": "fardā tamiz mikonam!",
+       "en": "I’ll clean it tomorrow!",
+       "audio": "audio/tts/0f878aa41d2b.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "همیشه می‌گی فردا!",
+       "tr": "hamishe migi fardā!",
+       "en": "You always say tomorrow!",
+       "audio": "audio/tts/ef492c7f5d64.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 3,
+     "instruction": "Four words for the end of a big meal. Avval and ākharesh are the bookends of every story."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: cook and bring",
+     "minutes": 8,
+     "verbs": [
+      "pokhtan",
+      "avordan"
+     ],
+     "intro": "Two kitchen verbs with stubborn present stems. <b>pokhtan</b> (cook): past pokht, present <b>paz</b>, the paz hiding in āshpaz, a cook. <b>āvordan</b> (bring): past āvord, present āvar, which Mass squeezes to <b>-yār</b>: miyāram (I bring), <b>biyār!</b> (bring it!). One more thing about the past: the script stays the same between spoken and written, but here the vowel doesn’t. The page says āvardam; Mass says āvordam. Turn on written forms to see both.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "pokhtan",
+       "variant": "pokhtan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "avordan",
+       "variant": "avordan",
+       "tense": "past",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "avordan",
+       "variant": "avordan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "pokhtan",
+       "variant": "pokhtan",
+       "tense": "present",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "avordan",
+       "variant": "avordan",
+       "tense": "present",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "pokhtan",
+       "variant": "pokhtan",
+       "tense": "neg_past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "avordan",
+       "variant": "avordan",
+       "tense": "neg_past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "pokhtan",
+       "variant": "pokhtan",
+       "tense": "imperative",
+       "person": 0
+      }
+     ]
+    },
+    {
+     "type": "ear",
+     "title": "Ear gym: past or present, at speed",
+     "minutes": 3,
+     "instruction": "Real questions come fast. “Where are you going?” and “Where did you go?” differ by one syllable in the middle of a rush. Listen for the mi- (present) or a bare stem (past). These play a little faster than usual.",
+     "pairs": [
+      {
+       "a": {
+        "fa": "کجا می‌ری؟",
+        "tr": "kojā miri?",
+        "en": "Where are you going?",
+        "audio": "audio/tts/f8a00a320eea.mp3",
+        "audio2": "audio/tts/d60ba4888765.mp3"
+       },
+       "b": {
+        "fa": "کجا رفتی؟",
+        "tr": "kojā rafti?",
+        "en": "Where did you go?",
+        "audio": "audio/tts/311c09a009d6.mp3",
+        "audio2": "audio/tts/a73ceef0bcb6.mp3"
+       },
+       "contrast": "present / past"
+      },
+      {
+       "a": {
+        "fa": "چی می‌خوری؟",
+        "tr": "chi mikhori?",
+        "en": "What are you eating?",
+        "audio": "audio/tts/1c0df6cf3816.mp3",
+        "audio2": "audio/tts/d8dd0ebcaaef.mp3"
+       },
+       "b": {
+        "fa": "چی خوردی؟",
+        "tr": "chi khordi?",
+        "en": "What did you eat?",
+        "audio": "audio/tts/60cef30ced8a.mp3",
+        "audio2": "audio/tts/393c2ace8bb1.mp3"
+       },
+       "contrast": "present / past"
+      },
+      {
+       "a": {
+        "fa": "مامانم میاد.",
+        "tr": "māmānam miyād.",
+        "en": "My mom is coming.",
+        "audio": "audio/tts/ea1a69010543.mp3",
+        "audio2": "audio/tts/b79321af96e1.mp3"
+       },
+       "b": {
+        "fa": "مامانم اومد.",
+        "tr": "māmānam umad.",
+        "en": "My mom came.",
+        "audio": "audio/tts/54ad5b5c76d1.mp3",
+        "audio2": "audio/tts/48adb802e1ea.mp3"
+       },
+       "contrast": "present / past"
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "script",
+     "title": "Reading: ع غ ف ق",
+     "minutes": 7,
+     "letters": [
+      {
+       "ch": "ع",
+       "name": "eyn",
+       "sound": "the glottal stop (’), or just a longer vowel",
+       "forms": {
+        "initial": "عـ",
+        "medial": "ـعـ",
+        "final": "ـع",
+        "isolated": "ع"
+       },
+       "connects": true,
+       "tip": "An open c sitting on a tail. In the middle of a word it closes into a small filled triangle. It’s the catch you trained in Chapter 2: sā’at, rob’.",
+       "examples": [
+        {
+         "fa": "عزیزم",
+         "tr": "azizam",
+         "en": "my dear",
+         "audio": "audio/tts/8313f6a0aa43.mp3"
+        },
+        {
+         "fa": "ساعت",
+         "tr": "sā’at",
+         "en": "hour; clock",
+         "audio": "audio/tts/733f7188d2ff.mp3"
+        },
+        {
+         "fa": "بعد",
+         "tr": "ba’d",
+         "en": "after",
+         "audio": "audio/tts/70e5681563ed.mp3"
+        }
+       ]
+      },
+      {
+       "ch": "غ",
+       "name": "gheyn",
+       "sound": "gh",
+       "forms": {
+        "initial": "غـ",
+        "medial": "ـغـ",
+        "final": "ـغ",
+        "isolated": "غ"
+       },
+       "connects": true,
+       "tip": "Eyn with a dot on top. The gargled gh from Chapter 2’s ear gym.",
+       "examples": [
+        {
+         "fa": "غذا",
+         "tr": "ghazā",
+         "en": "food",
+         "audio": "audio/tts/fe4f9d48e290.mp3"
+        },
+        {
+         "fa": "باغ",
+         "tr": "bāgh",
+         "en": "garden",
+         "audio": "audio/tts/9f5c50f7a38a.mp3"
+        },
+        {
+         "fa": "دروغ",
+         "tr": "dorugh",
+         "en": "a lie",
+         "audio": "audio/tts/ca687c96174c.mp3"
+        }
+       ]
+      },
+      {
+       "ch": "ف",
+       "name": "fe",
+       "sound": "f",
+       "forms": {
+        "initial": "فـ",
+        "medial": "ـفـ",
+        "final": "ـف",
+        "isolated": "ف"
+       },
+       "connects": true,
+       "tip": "A small loop on a line with one dot above. With it you can write the name of the language: فارسی.",
+       "examples": [
+        {
+         "fa": "فارسی",
+         "tr": "fārsi",
+         "en": "Persian",
+         "audio": "audio/tts/0c23efd6fabc.mp3"
+        },
+        {
+         "fa": "فردا",
+         "tr": "fardā",
+         "en": "tomorrow",
+         "audio": "audio/tts/9bb5c273138c.mp3"
+        },
+        {
+         "fa": "حرف",
+         "tr": "harf",
+         "en": "talk; a letter",
+         "audio": "audio/tts/20223ba51bef.mp3"
+        }
+       ]
+      },
+      {
+       "ch": "ق",
+       "name": "ghāf",
+       "sound": "gh",
+       "forms": {
+        "initial": "قـ",
+        "medial": "ـقـ",
+        "final": "ـق",
+        "isolated": "ق"
+       },
+       "connects": true,
+       "tip": "Fe with two dots, and at the end of a word its bowl dips deep below the line. In Tehran it sounds exactly like غ; you just learn which words use which.",
+       "examples": [
+        {
+         "fa": "قند",
+         "tr": "ghand",
+         "en": "sugar cube",
+         "audio": "audio/tts/727eed111da6.mp3"
+        },
+        {
+         "fa": "اتاق",
+         "tr": "otāgh",
+         "en": "room",
+         "audio": "audio/tts/bca95962bb36.mp3"
+        },
+        {
+         "fa": "عاشق",
+         "tr": "āshegh",
+         "en": "in love; a lover",
+         "audio": "audio/tts/778134c5eb62.mp3"
+        }
+       ]
+      }
+     ],
+     "intro": "Two pairs. ع (eyn) and غ (gheyn) share a shape; the dot makes the gh. ف (fe) and ق (ghāf) share a loop; one dot on top is f, two is gh. So Persian has two gh letters, غ and ق, and in Tehran they sound the same. ع is the odd one: it’s the glottal stop from Chapter 2, or, in quick Tehrani speech, nothing but a slightly longer vowel.",
+     "readIt": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "فارسی",
+        "tr": "fārsi",
+        "audio": "audio/tts/0c23efd6fabc.mp3"
+       },
+       "options": [
+        "fārsi",
+        "fardā",
+        "pārsi",
+        "fārs"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "ساعت",
+        "tr": "sā’at",
+        "audio": "audio/tts/733f7188d2ff.mp3"
+       },
+       "options": [
+        "sā’at",
+        "sād",
+        "sabr",
+        "sāz"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "غذا",
+        "tr": "ghazā",
+        "audio": "audio/tts/abb1676c7242.mp3"
+       },
+       "options": [
+        "ghazā",
+        "ghand",
+        "ghadā",
+        "zabān"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "عاشقتم",
+        "tr": "āsheghetam",
+        "audio": "audio/tts/90ebfee70333.mp3"
+       },
+       "options": [
+        "āsheghetam",
+        "āsheghet",
+        "āshegh nistam",
+        "azizam"
+       ],
+       "answer": 0,
+       "explain": "āshegh (in love) + -et (with you) + -am (I am): I’m in love with you."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خداحافظ",
+        "tr": "khodāhāfez",
+        "audio": "audio/tts/84f01d1f8b38.mp3"
+       },
+       "options": [
+        "khodāhāfez",
+        "khodā",
+        "hāfez",
+        "khoshhāl"
+       ],
+       "answer": 0
+      }
+     ],
+     "aside": "You just read فارسی, the name of the language. Fārs is the province around Shiraz, home of Hafez and Saadi. The Greeks heard it as Persis, and that’s where “Persian” comes from."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 3,
+     "instruction": "Mass’s last line is a complaint with a tune: up on hamishe, down on fardā. Copy the tune.",
+     "lines": [
+      {
+       "fa": "بوقلمونِ پنج‌شنبه خیلی خوشمزه بود!",
+       "tr": "bughalamun-e panjshanbe kheyli khoshmaze bud!",
+       "en": "Thursday’s turkey was really delicious!",
+       "audio": "audio/tts/78409bfeb607.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "من پختم! مامانم فقط پای آورد.",
+       "tr": "man pokhtam! māmānam faghat pāy āvord.",
+       "en": "I cooked it! My mom just brought pie.",
+       "audio": "audio/tts/190049298ab6.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آخرش همه سیر شدن.",
+       "tr": "ākharesh hame sir shodan.",
+       "en": "In the end, everyone was stuffed.",
+       "audio": "audio/tts/bd566cf68ed2.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "همیشه می‌گی فردا!",
+       "tr": "hamishe migi fardā!",
+       "en": "You always say tomorrow!",
+       "audio": "audio/tts/ef492c7f5d64.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 2 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "مامانم فقط پای آورد",
+        "tr": "māmānam faghat pāy āvord",
+        "en": "My mom just brought pie.",
+        "audio": "audio/tts/6629d08f5a70.mp3"
+       },
+       "options": [
+        "My mom just brought pie.",
+        "My mom is bringing pie.",
+        "My mom made pie.",
+        "My mom didn’t bring pie."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "conj",
+       "verb": "pokhtan",
+       "variant": "pokhtan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "avordan",
+       "variant": "avordan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "How do you say “In the end, everyone was full”?",
+       "options": [
+        {
+         "fa": "آخرش همه سیر شدن.",
+         "tr": "ākharesh hame sir shodan."
+        },
+        {
+         "fa": "اول همه سیر شدن.",
+         "tr": "avval hame sir shodan."
+        },
+        {
+         "fa": "آخرش همه شیر خوردن.",
+         "tr": "ākharesh hame shir khordan."
+        },
+        {
+         "fa": "آخرش همه سیرن.",
+         "tr": "ākharesh hame siran."
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "کثیف",
+        "tr": "kasif",
+        "en": "dirty",
+        "audio": "audio/tts/4e09b9a55d43.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "فارسی",
+        "tr": "fārsi",
+        "audio": "audio/tts/d1c9df57784e.mp3"
+       },
+       "options": [
+        "fārsi",
+        "fardā",
+        "pārsi",
+        "fārs"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "My mom brought pie.",
+       "tiles": [
+        {
+         "fa": "مامانم",
+         "tr": "māmānam"
+        },
+        {
+         "fa": "پای",
+         "tr": "pāy"
+        },
+        {
+         "fa": "آورد",
+         "tr": "āvord"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Write ع, غ, ف, and ق five times each in all their shapes.",
+      "Write فارسی, ساعت, غذا, عاشقتم, and خداحافظ. Under each: phonetics and meaning.",
+      "Retell Thanksgiving in phonetics, in order: avval…, ba’desh…, ba’desh…, ākharesh…",
+      "Add pokhtan and āvordan to “Verbs I own,” with both stems. Next to āvordan write: biyār!"
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Thanksgiving, after the fact",
+     "openers": [
+      {
+       "fa": "پنج‌شنبه چی پختی؟",
+       "tr": "panjshanbe chi pokhti?",
+       "en": "What did you cook on Thursday?",
+       "audio": "audio/tts/8d2f532d508e.mp3"
+      },
+      {
+       "fa": "کی چی آورد؟",
+       "tr": "ki chi āvord?",
+       "en": "Who brought what?",
+       "audio": "audio/tts/0f69a8a979ee.mp3"
+      },
+      {
+       "fa": "سیر شدی؟",
+       "tr": "sir shodi?",
+       "en": "Are you full?",
+       "audio": "audio/tts/924b5236166b.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "پختم",
+       "tr": "pokhtam"
+      },
+      {
+       "fa": "آورد",
+       "tr": "āvord"
+      },
+      {
+       "fa": "اول",
+       "tr": "avval"
+      },
+      {
+       "fa": "بعدش",
+       "tr": "ba’desh"
+      },
+      {
+       "fa": "آخرش",
+       "tr": "ākharesh"
+      },
+      {
+       "fa": "سیر شدم",
+       "tr": "sir shodam"
+      }
+     ],
+     "massNote": "Sam is learning to tell a story in order. Ask him to tell you the whole Thanksgiving dinner: avval, ba’desh, ākharesh. Then tell him your version."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": {
+    "fa": "سرما خوردم",
+    "tr": "sarmā khordam",
+    "en": "I caught a cold",
+    "audio": "audio/tts/3a003e5fd343.mp3"
+   },
+   "subtitle": "Sleep and get: a sick day, the little -e that glues words, and the last letters but two",
+   "objective": "Say how you got sick and what you forgot, conjugate sleep and get, hear the ezafe, and read ک گ: 30 letters.",
+   "newWordIds": [
+    1047,
+    1048,
+    1049,
+    1050,
+    1051
+   ],
+   "reviewWordIds": [
+    710,
+    107,
+    567
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "Retrieval first, always."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_0acbb6c69a7b.mp3",
+     "instruction": "Wednesday morning, and Sam sounds terrible. Listen twice before reading.",
+     "lines": [
+      {
+       "fa": "دیشب خوب خوابیدی؟",
+       "tr": "dishab khub khābidi?",
+       "en": "Did you sleep well last night?",
+       "audio": "audio/tts/6e807d05affd.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نه. مریضم. سرما خوردم.",
+       "tr": "na. marizam. sarmā khordam.",
+       "en": "No. I’m sick. I caught a cold.",
+       "audio": "audio/tts/56ebf9ef2fcd.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "ای وای! کی؟",
+       "tr": "ey vāy! key?",
+       "en": "Oh no! When?",
+       "audio": "audio/tts/c48333a35a57.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پریروز. تو پارک خیلی سرد بود.",
+       "tr": "pariruz. tu pārk kheyli sard bud.",
+       "en": "The day before yesterday. It was really cold in the park.",
+       "audio": "audio/tts/2c8d4e84cbd1.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "دارو گرفتی؟",
+       "tr": "dāru gerefti?",
+       "en": "Did you get medicine?",
+       "audio": "audio/tts/af79f7609deb.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نه… یادم رفت.",
+       "tr": "na… yādam raft.",
+       "en": "No… I forgot.",
+       "audio": "audio/tts/b6fdfc5b230d.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "امروز سرِ کار نرو. بخواب!",
+       "tr": "emruz sar-e kār naro. bekhāb!",
+       "en": "Don’t go to work today. Sleep!",
+       "audio": "audio/tts/129cd068d89d.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نمی‌تونم. ساعتِ ده جلسه دارم.",
+       "tr": "nemitunam. sā’at-e dah jalase dāram.",
+       "en": "I can’t. I have a meeting at ten.",
+       "audio": "audio/tts/4a108f4b5f2a.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "تو همیشه جلسه داری!",
+       "tr": "to hamishe jalase dāri!",
+       "en": "You always have a meeting!",
+       "audio": "audio/tts/9872d2f5ff1e.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 4,
+     "instruction": "Five words for a sick day. Two of them are little sentences with a story inside."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: sleep and get",
+     "minutes": 8,
+     "verbs": [
+      "khabidan",
+      "gereftan"
+     ],
+     "intro": "<b>khābidan</b> (sleep) is perfectly regular: past khābid, present khāb, with the silent vāv of khāstan. <b>gereftan</b> (get, take) is the third great Lego verb after kardan and dādan: past gereft, present <b>gir</b>. Open the tab: dush (shower) + gereftan = take a shower. And notice how Persian catches a cold: sarmā khordam, “I ate cold.” Sickness is something you swallow.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "khabidan",
+       "variant": "khabidan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "khabidan",
+       "variant": "khabidan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "gereftan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "gereftan",
+       "tense": "present",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "dush_gereftan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "khabidan",
+       "variant": "khabidan",
+       "tense": "neg_past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "gereftan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "khabidan",
+       "variant": "khabidan",
+       "tense": "present",
+       "person": 3
+      }
+     ]
+    },
+    {
+     "type": "ear",
+     "title": "Ear gym: the ezafe",
+     "minutes": 4,
+     "instruction": "The ezafe is the tiny -e that glues a noun to whatever describes it: khune-ye bozorg, a big house; pish-e māmānam, at my mom’s. It’s almost never written; here it’s marked with a small stroke under the letter (ِ). Move the same sound to the end and it means “is”: khune bozorge, the house is big. One vowel, two different sentences. Listen for where it lands.",
+     "pairs": [
+      {
+       "a": {
+        "fa": "خونه‌ی بزرگ",
+        "tr": "khune-ye bozorg",
+        "en": "a big house",
+        "audio": "audio/tts/1eb9a939f281.mp3",
+        "audio2": "audio/tts/21b6d01f3ee3.mp3"
+       },
+       "b": {
+        "fa": "خونه بزرگه",
+        "tr": "khune bozorge",
+        "en": "the house is big",
+        "audio": "audio/tts/1e11ee9bb4b3.mp3",
+        "audio2": "audio/tts/58088a22a525.mp3"
+       },
+       "contrast": "ezafe / is"
+      },
+      {
+       "a": {
+        "fa": "چایِ داغ",
+        "tr": "chāy-e dāgh",
+        "en": "hot tea",
+        "audio": "audio/tts/a168bb9c5955.mp3",
+        "audio2": "audio/tts/599d2c7141d1.mp3"
+       },
+       "b": {
+        "fa": "چای داغه",
+        "tr": "chāy dāghe",
+        "en": "the tea is hot",
+        "audio": "audio/tts/1d308e4465ed.mp3",
+        "audio2": "audio/tts/e5fb2b044100.mp3"
+       },
+       "contrast": "ezafe / is"
+      },
+      {
+       "a": {
+        "fa": "دخترِ خوب",
+        "tr": "dokhtar-e khub",
+        "en": "a good girl",
+        "audio": "audio/tts/81ec00315fa2.mp3",
+        "audio2": "audio/tts/04d829bbdfa8.mp3"
+       },
+       "b": {
+        "fa": "دختر خوبه",
+        "tr": "dokhtar khube",
+        "en": "the girl is good",
+        "audio": "audio/tts/78f538a2d05d.mp3",
+        "audio2": "audio/tts/eaf4f295835c.mp3"
+       },
+       "contrast": "ezafe / is"
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "script",
+     "title": "Reading: ک گ, and the family of twins",
+     "minutes": 7,
+     "letters": [
+      {
+       "ch": "ک",
+       "name": "kāf",
+       "sound": "k",
+       "forms": {
+        "initial": "کـ",
+        "medial": "ـکـ",
+        "final": "ـک",
+        "isolated": "ک"
+       },
+       "connects": true,
+       "tip": "A tall stroke with a slanted roof. Joined, it leans forward; at the end of a word it sits on a wide base.",
+       "examples": [
+        {
+         "fa": "کجا",
+         "tr": "kojā",
+         "en": "where",
+         "audio": "audio/tts/b0f13f812394.mp3"
+        },
+        {
+         "fa": "کار",
+         "tr": "kār",
+         "en": "work",
+         "audio": "audio/tts/475183895e26.mp3"
+        },
+        {
+         "fa": "کتاب",
+         "tr": "ketāb",
+         "en": "book",
+         "audio": "audio/tts/1118e4c56835.mp3"
+        }
+       ]
+      },
+      {
+       "ch": "گ",
+       "name": "gāf",
+       "sound": "g",
+       "forms": {
+        "initial": "گـ",
+        "medial": "ـگـ",
+        "final": "ـگ",
+        "isolated": "گ"
+       },
+       "connects": true,
+       "tip": "Kāf with a second roof. Two roofs for g, one for k. It’s Persian’s fourth homemade letter, after پ چ ژ.",
+       "examples": [
+        {
+         "fa": "بزرگ",
+         "tr": "bozorg",
+         "en": "big",
+         "audio": "audio/tts/58a1f6a8ca62.mp3"
+        },
+        {
+         "fa": "گوش",
+         "tr": "gush",
+         "en": "ear",
+         "audio": "audio/tts/8e493b0b4bdd.mp3"
+        },
+        {
+         "fa": "بگو",
+         "tr": "begu",
+         "en": "tell me!",
+         "audio": "audio/tts/0b963c33d82e.mp3"
+        }
+       ]
+      }
+     ],
+     "intro": "Kāf (ک) is a tall stroke with a slanted roof. Add a second roof and it’s gāf (گ), g. With these, here’s the whole story of Persian’s duplicate letters. s: س ص ث. z: ز ذ ض ظ. t: ت ط. gh: غ ق. h: ح, and next week ه. One sound, several spellings, because Persian kept the Arabic spelling of every word it borrowed. When you hear a word, you can’t always know how it’s spelled; when you see it, you always know how it sounds.",
+     "readIt": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "کجا رفتی؟",
+        "tr": "kojā rafti?",
+        "audio": "audio/tts/80a54ea426ec.mp3"
+       },
+       "options": [
+        "kojā rafti?",
+        "kojā miri?",
+        "chi gofti?",
+        "key bargashti?"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "چی گفتی؟",
+        "tr": "chi gofti?",
+        "audio": "audio/tts/16f33fcebd94.mp3"
+       },
+       "options": [
+        "chi gofti?",
+        "chi kharidi?",
+        "ki goft?",
+        "chi khordi?"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "بزرگ",
+        "tr": "bozorg",
+        "audio": "audio/tts/d16d1492263d.mp3"
+       },
+       "options": [
+        "bozorg",
+        "barg",
+        "berenj",
+        "zard"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خوش گذشت",
+        "tr": "khosh gozasht",
+        "audio": "audio/tts/c2a4a8ffb175.mp3"
+       },
+       "options": [
+        "khosh gozasht",
+        "khosh umadi",
+        "khoshgel",
+        "khub gozasht"
+       ],
+       "answer": 0
+      }
+     ],
+     "aside": "Count them: you know 30 of Persian’s 32 letters. Only ل and ه are left, and they come next week. Then the whole language is open."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 3,
+     "instruction": "Sam has a cold, so his lines are allowed to sound miserable. Mass’s are allowed to sound unimpressed.",
+     "lines": [
+      {
+       "fa": "دیشب خوب خوابیدی؟",
+       "tr": "dishab khub khābidi?",
+       "en": "Did you sleep well last night?",
+       "audio": "audio/tts/6e807d05affd.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نه. مریضم. سرما خوردم.",
+       "tr": "na. marizam. sarmā khordam.",
+       "en": "No. I’m sick. I caught a cold.",
+       "audio": "audio/tts/56ebf9ef2fcd.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه… یادم رفت.",
+       "tr": "na… yādam raft.",
+       "en": "No… I forgot.",
+       "audio": "audio/tts/b6fdfc5b230d.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "تو همیشه جلسه داری!",
+       "tr": "to hamishe jalase dāri!",
+       "en": "You always have a meeting!",
+       "audio": "audio/tts/9872d2f5ff1e.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 3 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "سرما خوردم",
+        "tr": "sarmā khordam",
+        "en": "I caught a cold.",
+        "audio": "audio/tts/80b26305dde4.mp3"
+       },
+       "options": [
+        "I caught a cold.",
+        "I ate dinner.",
+        "It’s cold.",
+        "I slept."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "conj",
+       "verb": "khabidan",
+       "variant": "khabidan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "gereftan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "mc",
+       "prompt": "You forgot to buy medicine. What do you say?",
+       "options": [
+        {
+         "fa": "یادم رفت.",
+         "tr": "yādam raft."
+        },
+        {
+         "fa": "یادم نرفت.",
+         "tr": "yādam naraft."
+        },
+        {
+         "fa": "دارو گرفتم.",
+         "tr": "dāru gereftam."
+        },
+        {
+         "fa": "خوابیدم.",
+         "tr": "khābidam."
+        }
+       ],
+       "answer": 0,
+       "explain": "yādam raft, literally “my memory went”: I forgot."
+      },
+      {
+       "type": "mc",
+       "prompt": "Which means “the tea is hot”?",
+       "options": [
+        {
+         "fa": "چای داغه",
+         "tr": "chāy dāghe"
+        },
+        {
+         "fa": "چایِ داغ",
+         "tr": "chāy-e dāgh"
+        },
+        {
+         "fa": "چای داغ نیست",
+         "tr": "chāy dāgh nist"
+        },
+        {
+         "fa": "چای خوردم",
+         "tr": "chāy khordam"
+        }
+       ],
+       "answer": 0,
+       "explain": "chāy-e dāgh, with the ezafe, is just “hot tea.” The -e at the end is “is.”"
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "پریروز",
+        "tr": "pariruz",
+        "en": "the day before yesterday",
+        "audio": "audio/tts/7d9dfec4cba6.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "کجا رفتی؟",
+        "tr": "kojā rafti?",
+        "audio": "audio/tts/80a54ea426ec.mp3"
+       },
+       "options": [
+        "kojā rafti?",
+        "kojā miri?",
+        "chi gofti?",
+        "key bargashti?"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "I didn’t sleep well last night.",
+       "tiles": [
+        {
+         "fa": "دیشب",
+         "tr": "dishab"
+        },
+        {
+         "fa": "خوب",
+         "tr": "khub"
+        },
+        {
+         "fa": "نخوابیدم",
+         "tr": "nakhābidam"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Write ک and گ five times each in all their shapes.",
+      "Make a table of twins: s (س ص ث), z (ز ذ ض ظ), t (ت ط), gh (غ ق), h (ح). Write one word you know for each letter.",
+      "Write three ezafe pairs in phonetics: khune-ye bozorg / khune bozorge, and two of your own.",
+      "Write a sick-day story in phonetics: when you got sick, what you did, what you forgot."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "How did you sleep?",
+     "openers": [
+      {
+       "fa": "دیشب خوب خوابیدی؟",
+       "tr": "dishab khub khābidi?",
+       "en": "Did you sleep well last night?",
+       "audio": "audio/tts/6e807d05affd.mp3"
+      },
+      {
+       "fa": "چی گرفتی؟",
+       "tr": "chi gerefti?",
+       "en": "What did you get?",
+       "audio": "audio/tts/48487a5c50c8.mp3"
+      },
+      {
+       "fa": "یادت رفت؟",
+       "tr": "yādet raft?",
+       "en": "Did you forget?",
+       "audio": "audio/tts/bda62d03806e.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "خوابیدم",
+       "tr": "khābidam"
+      },
+      {
+       "fa": "نخوابیدم",
+       "tr": "nakhābidam"
+      },
+      {
+       "fa": "گرفتم",
+       "tr": "gereftam"
+      },
+      {
+       "fa": "یادم رفت",
+       "tr": "yādam raft"
+      },
+      {
+       "fa": "سرما خوردم",
+       "tr": "sarmā khordam"
+      },
+      {
+       "fa": "پریروز",
+       "tr": "pariruz"
+      }
+     ],
+     "massNote": "Sam has learned khābidan and gereftan. Every morning this week, ask “dishab khub khābidi?” and make him answer with a full sentence."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": {
+    "fa": "شنیدی؟",
+    "tr": "shenidi?",
+    "en": "Did you hear?",
+    "audio": "audio/tts/873d99907e30.mp3"
+   },
+   "subtitle": "Story day: hear and find out, gossip kit part 3, and Rudaki on memory",
+   "objective": "Follow the third story, report what you heard and found out, and read Rudaki’s most famous couplet with a word-by-word key.",
+   "newWordIds": [
+    1052,
+    1053,
+    1054,
+    1055
+   ],
+   "reviewWordIds": [
+    378,
+    315
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 8,
+     "instruction": "Mixed: this week and older words."
+    },
+    {
+     "type": "story",
+     "title": "Story, episode 3: Did you hear?",
+     "minutes": 6,
+     "audio": "audio/tts/scene_2f18c110dc3d.mp3",
+     "instruction": "Last time, the neighbor walked in with a huge turkey, and he never has guests. Mass has done some research. Listen to the whole episode before reading.",
+     "lines": [
+      {
+       "fa": "دوشنبه‌ست. سام و معصومه سرِ میزِ صبحونه‌ان.",
+       "tr": "doshanbe-st. sām-o ma’sume sar-e miz-e sobhune-an.",
+       "en": "It’s Monday. Sam and Massoumeh are at the breakfast table.",
+       "audio": "audio/tts/f473ce61eb95.mp3"
+      },
+      {
+       "fa": "شنیدی؟",
+       "tr": "shenidi?",
+       "en": "Did you hear?",
+       "audio": "audio/tts/49675ab64e11.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "چیو؟",
+       "tr": "chiro?",
+       "en": "Hear what?",
+       "audio": "audio/tts/32188b0ad0df.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "مهمونای همسایه… فهمیدم کی بودن!",
+       "tr": "mehmunā-ye hamsāye… fahmidam ki budan!",
+       "en": "The neighbor’s guests… I found out who they were!",
+       "audio": "audio/tts/4663f662f3f6.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "خب؟ کی بودن؟",
+       "tr": "khob? ki budan?",
+       "en": "Well? Who were they?",
+       "audio": "audio/tts/fb77dc9cb5d3.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "مادرش و یه خانومِ جوون. خیلی قشنگ بود!",
+       "tr": "mādaresh-o ye khānum-e javun. kheyli ghashang bud!",
+       "en": "His mother and a young woman. She was very pretty!",
+       "audio": "audio/tts/4a4a03e0a5f4.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "از کجا فهمیدی؟",
+       "tr": "az kojā fahmidi?",
+       "en": "How did you find out?",
+       "audio": "audio/tts/f85d34610c85.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "از خانومِ طبقه‌ی پایین شنیدم.",
+       "tr": "az khānum-e tabaghe-ye pāyin shenidam.",
+       "en": "I heard it from the lady downstairs.",
+       "audio": "audio/tts/6fd21f47b569.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "شاید دروغ می‌گه.",
+       "tr": "shāyad dorugh mige.",
+       "en": "Maybe she’s lying.",
+       "audio": "audio/tts/4c2e976b5fc2.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه! خودم دیدم. جمعه با هم رفتن بیرون، همه‌ش خندیدن!",
+       "tr": "na! khodam didam. jome bā ham raftan birun, hamash khandidan!",
+       "en": "No! I saw it myself. On Friday they went out together and laughed the whole time!",
+       "audio": "audio/tts/7e199053896b.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس به همسایه خوش گذشت!",
+       "tr": "pas be hamsāye khosh gozasht!",
+       "en": "So the neighbor had a good time!",
+       "audio": "audio/tts/fa2621139d79.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره. ولی به کسی نگو!",
+       "tr": "āre. vali be kasi nagu!",
+       "en": "Yes. But don’t tell anyone!",
+       "audio": "audio/tts/b01ebb2c44f0.mp3",
+       "speaker": "Mass"
+      }
+     ],
+     "questions": [
+      {
+       "type": "mc",
+       "prompt": "Who were the neighbor’s guests?",
+       "options": [
+        "his mother and a young woman",
+        "his brother",
+        "Sam’s mom",
+        "nobody came"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "How did Mass find out?",
+       "options": [
+        "The lady downstairs told her, and she saw them herself.",
+        "The neighbor told her.",
+        "Sam told her.",
+        "She guessed."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What does Sam say when he doubts the story?",
+       "options": [
+        {
+         "fa": "شاید دروغ می‌گه.",
+         "tr": "shāyad dorugh mige."
+        },
+        {
+         "fa": "خودم دیدم.",
+         "tr": "khodam didam."
+        },
+        {
+         "fa": "به کسی نگو!",
+         "tr": "be kasi nagu!"
+        },
+        {
+         "fa": "شنیدی؟",
+         "tr": "shenidi?"
+        }
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 3,
+     "instruction": "Four words for the aftermath. Dorugh is one of the oldest words in the language."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: hear and find out",
+     "minutes": 8,
+     "verbs": [
+      "shenidan",
+      "fahmidan"
+     ],
+     "intro": "The two gossip verbs. <b>shenidan</b> (hear): past shenid, present shenav, which speech squeezes to mishnavam. <b>fahmidan</b> means both understand and find out: fahmidi? is “did you get it?” and also “did you hear the news?” Your most useful sentence with Mass may be <b>nafahmidam</b>, I didn’t understand. Then: dobāre begu.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "shenidan",
+       "variant": "shenidan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "fahmidan",
+       "variant": "fahmidan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "fahmidan",
+       "variant": "fahmidan",
+       "tense": "neg_past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "shenidan",
+       "variant": "shenidan",
+       "tense": "neg_past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "fahmidan",
+       "variant": "fahmidan",
+       "tense": "present",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "shenidan",
+       "variant": "shenidan",
+       "tense": "present",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "fahmidan",
+       "variant": "fahmidan",
+       "tense": "past",
+       "person": 5
+      },
+      {
+       "type": "conj",
+       "verb": "shenidan",
+       "variant": "shenidan",
+       "tense": "past",
+       "person": 5
+      }
+     ]
+    },
+    {
+     "type": "gossip",
+     "title": "Gossip kit, part 3",
+     "minutes": 3,
+     "intro": "Part 1 pointed. Part 2 carried the news. Part 3 is the aftermath: who heard what, who saw it, and whether to believe it.",
+     "phrases": [
+      {
+       "fa": "شنیدی؟",
+       "tr": "shenidi?",
+       "en": "Did you hear?",
+       "audio": "audio/tts/873d99907e30.mp3"
+      },
+      {
+       "fa": "فهمیدی؟",
+       "tr": "fahmidi?",
+       "en": "Did you find out? (also: did you get it?)",
+       "audio": "audio/tts/f45acf74fd39.mp3"
+      },
+      {
+       "fa": "کی بهت گفت؟",
+       "tr": "ki behet goft?",
+       "en": "Who told you?",
+       "audio": "audio/tts/69dd997916b5.mp3"
+      },
+      {
+       "fa": "خودم دیدم.",
+       "tr": "khodam didam.",
+       "en": "I saw it myself.",
+       "audio": "audio/tts/6c6d0bf344f6.mp3"
+      },
+      {
+       "fa": "باورم نشد!",
+       "tr": "bāvaram nashod!",
+       "en": "I couldn’t believe it!",
+       "audio": "audio/tts/aaf10ef1045d.mp3"
+      },
+      {
+       "fa": "بعدش چی شد؟",
+       "tr": "ba’desh chi shod?",
+       "en": "And then what happened?",
+       "audio": "audio/tts/65107244a88a.mp3"
+      },
+      {
+       "fa": "دروغ می‌گه!",
+       "tr": "dorugh mige!",
+       "en": "She’s lying!",
+       "audio": "audio/tts/947afa53e492.mp3"
+      },
+      {
+       "fa": "نگفتم؟!",
+       "tr": "nagoftam?!",
+       "en": "Didn’t I tell you?!",
+       "audio": "audio/tts/98005f2683d0.mp3"
+      }
+     ],
+     "proverb": {
+      "fa": "دروغگو کم‌حافظه است.",
+      "tr": "dorughgu kam-hāfeze ast.",
+      "en": "A liar has a short memory.",
+      "audio": "audio/tts/d9f78d5c149c.mp3"
+     },
+     "tip": "Past-tense gossip needs a source. Shenidam (I heard) protects you. Khodam didam (I saw it myself) is for when you’re sure."
+    },
+    {
+     "type": "verse",
+     "title": "Rudaki on memory",
+     "minutes": 4,
+     "poet": "Rudaki of Samarkand, 10th century",
+     "lines": [
+      {
+       "fa": "بوی جوی مولیان آید همی",
+       "tr": "bu-ye ju-ye muliyān āyad hami",
+       "en": "The scent of the Muliyan stream comes to me,",
+       "audio": "audio/tts/0d2cdb37241d.mp3"
+      },
+      {
+       "fa": "یاد یار مهربان آید همی",
+       "tr": "yād-e yār-e mehrabān āyad hami",
+       "en": "the memory of a kind friend comes to me.",
+       "audio": "audio/tts/415795aaf4be.mp3"
+      }
+     ],
+     "gloss": [
+      {
+       "fa": "بو",
+       "tr": "bu",
+       "en": "scent"
+      },
+      {
+       "fa": "ـی",
+       "tr": "-ye",
+       "en": "of"
+      },
+      {
+       "fa": "جوی",
+       "tr": "ju",
+       "en": "stream"
+      },
+      {
+       "fa": "مولیان",
+       "tr": "muliyān",
+       "en": "the Muliyan, a stream at Bukhara"
+      },
+      {
+       "fa": "آید",
+       "tr": "āyad",
+       "en": "comes (old form of miyād)"
+      },
+      {
+       "fa": "همی",
+       "tr": "hami",
+       "en": "keeps (old marker of ongoing action)"
+      },
+      {
+       "fa": "یاد",
+       "tr": "yād",
+       "en": "memory"
+      },
+      {
+       "fa": "یار",
+       "tr": "yār",
+       "en": "friend, beloved"
+      },
+      {
+       "fa": "مهربان",
+       "tr": "mehrabān",
+       "en": "kind"
+      }
+     ],
+     "note": "Rudaki is called the father of Persian poetry. The story goes that the emir of Bukhara stayed away so long, summering in Herat, that his homesick courtiers paid Rudaki to bring him home. Rudaki sang this poem, and the emir rode for Bukhara at once, without stopping to put on his boots. Look at hami: a thousand years ago it marked an action in progress, and over the centuries it wore down to mi-, the mi- in every present-tense verb you say. And yād is the same yād as in yādam raft: my memory went."
+    },
+    {
+     "type": "roots",
+     "title": "Word stories: -stān, the place of",
+     "minutes": 3,
+     "intro": "-stān means the place where something is, or where there’s a lot of it. It names seasons, buildings, gardens, and countries.",
+     "items": [
+      {
+       "word": {
+        "fa": "تابستون",
+        "tr": "tābestun",
+        "en": "summer",
+        "audio": "audio/tts/3c5731796157.mp3"
+       },
+       "parts": [
+        {
+         "fa": "تاب",
+         "tr": "tāb",
+         "en": "heat, shine"
+        },
+        {
+         "fa": "ستان",
+         "tr": "stān",
+         "en": "place of"
+        }
+       ],
+       "story": "The season of heat. Written tābestān; spoken, with ān → un, tābestun."
+      },
+      {
+       "word": {
+        "fa": "زمستون",
+        "tr": "zemestun",
+        "en": "winter",
+        "audio": "audio/tts/4f090782260f.mp3"
+       },
+       "parts": [
+        {
+         "fa": "زم",
+         "tr": "zem",
+         "en": "cold (an ancient word)"
+        },
+        {
+         "fa": "ستان",
+         "tr": "stān",
+         "en": "place of"
+        }
+       ],
+       "story": "The season of cold. Zem survives almost nowhere else."
+      },
+      {
+       "word": {
+        "fa": "بیمارستان",
+        "tr": "bimārestān",
+        "en": "hospital",
+        "audio": "audio/tts/f4ed1a9ec445.mp3"
+       },
+       "parts": [
+        {
+         "fa": "بیمار",
+         "tr": "bimār",
+         "en": "sick"
+        },
+        {
+         "fa": "ستان",
+         "tr": "stān",
+         "en": "place of"
+        }
+       ],
+       "story": "The place of the sick."
+      },
+      {
+       "word": {
+        "fa": "گلستان",
+        "tr": "golestān",
+        "en": "rose garden",
+        "audio": "audio/tts/933b69d0330d.mp3"
+       },
+       "parts": [
+        {
+         "fa": "گل",
+         "tr": "gol",
+         "en": "flower, rose"
+        },
+        {
+         "fa": "ستان",
+         "tr": "stān",
+         "en": "place of"
+        }
+       ],
+       "story": "The place of roses. Also the title of Saadi’s great book, which you’ll meet in Chapter 8."
+      },
+      {
+       "word": {
+        "fa": "کودکستان",
+        "tr": "kudakestān",
+        "en": "kindergarten",
+        "audio": "audio/tts/593ab5327d7d.mp3"
+       },
+       "parts": [
+        {
+         "fa": "کودک",
+         "tr": "kudak",
+         "en": "child"
+        },
+        {
+         "fa": "ستان",
+         "tr": "stān",
+         "en": "place of"
+        }
+       ],
+       "story": "The place of children."
+      },
+      {
+       "word": {
+        "fa": "انگلستان",
+        "tr": "engelestān",
+        "en": "England",
+        "audio": "audio/tts/4352ebdaf26a.mp3"
+       },
+       "parts": [
+        {
+         "fa": "انگلیس",
+         "tr": "engelis",
+         "en": "English"
+        },
+        {
+         "fa": "ستان",
+         "tr": "stān",
+         "en": "place of"
+        }
+       ],
+       "story": "And countries: Afghānestān, Pākestān, Kordestān, Engelestān."
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 4 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "conj",
+       "verb": "shenidan",
+       "variant": "shenidan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "fahmidan",
+       "variant": "fahmidan",
+       "tense": "neg_past",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Whisper “Who told you?”",
+       "options": [
+        {
+         "fa": "کی بهت گفت؟",
+         "tr": "ki behet goft?"
+        },
+        {
+         "fa": "کی گفتی؟",
+         "tr": "key gofti?"
+        },
+        {
+         "fa": "چی شنیدی؟",
+         "tr": "chi shenidi?"
+        },
+        {
+         "fa": "کی اومد؟",
+         "tr": "ki umad?"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "خودم دیدم",
+        "tr": "khodam didam",
+        "en": "I saw it myself.",
+        "audio": "audio/tts/a3ce36610a94.mp3"
+       },
+       "options": [
+        "I saw it myself.",
+        "I heard it.",
+        "I found out.",
+        "I didn’t see it."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "دروغ",
+        "tr": "dorugh",
+        "audio": "audio/tts/ca687c96174c.mp3"
+       },
+       "options": [
+        "dorugh",
+        "dorost",
+        "dur",
+        "dāru"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "In Rudaki’s couplet, hami is the ancestor of…",
+       "options": [
+        {
+         "fa": "می‌",
+         "tr": "mi-"
+        },
+        {
+         "fa": "هم",
+         "tr": "ham"
+        },
+        {
+         "fa": "همه",
+         "tr": "hame"
+        },
+        {
+         "fa": "همیشه",
+         "tr": "hamishe"
+        }
+       ],
+       "answer": 0,
+       "explain": "hami → mi-: the present-tense prefix in miram, mikhoram, midunam."
+      },
+      {
+       "type": "build",
+       "en": "On Friday they laughed the whole time.",
+       "tiles": [
+        {
+         "fa": "جمعه",
+         "tr": "jome"
+        },
+        {
+         "fa": "همه‌ش",
+         "tr": "hamash"
+        },
+        {
+         "fa": "خندیدن",
+         "tr": "khandidan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Copy Rudaki’s couplet in phonetics with the English under it. Circle both hami and write “→ mi-” above them.",
+      "Add the -stān family to “Word stories.”",
+      "Write gossip kit part 3 in phonetics. Mark three for this weekend.",
+      "Write the neighbor’s story so far (episodes 1 to 3) in five phonetic sentences, in the past tense.",
+      "In script: دروغ، خوش گذشت، فارسی، عاشقتم. Every letter is yours."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "The news this week",
+     "openers": [
+      {
+       "fa": "شنیدی؟",
+       "tr": "shenidi?",
+       "en": "Did you hear?",
+       "audio": "audio/tts/873d99907e30.mp3"
+      },
+      {
+       "fa": "چی شد؟",
+       "tr": "chi shod?",
+       "en": "What happened?",
+       "audio": "audio/tts/969464c972e7.mp3"
+      },
+      {
+       "fa": "کی بهت گفت؟",
+       "tr": "ki behet goft?",
+       "en": "Who told you?",
+       "audio": "audio/tts/69dd997916b5.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "شنیدم",
+       "tr": "shenidam"
+      },
+      {
+       "fa": "فهمیدم",
+       "tr": "fahmidam"
+      },
+      {
+       "fa": "نفهمیدم",
+       "tr": "nafahmidam"
+      },
+      {
+       "fa": "خودم دیدم",
+       "tr": "khodam didam"
+      },
+      {
+       "fa": "بعدش چی شد؟",
+       "tr": "ba’desh chi shod?"
+      }
+     ],
+     "massNote": "Sam has learned shenidan and fahmidan. Tell him one real piece of family news, and let him keep asking “ba’desh chi shod?” until the story runs out."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": {
+    "fa": "هفته‌ی پیش",
+    "tr": "hafte-ye pish",
+    "en": "Last week",
+    "audio": "audio/tts/7eefac91bdba.mp3"
+   },
+   "subtitle": "Review day: eight past-tense verbs, 30 letters, and the -ār family",
+   "objective": "Tell last week in order, conjugate this week’s verbs on demand, and read secret messages with 30 letters.",
+   "newWordIds": [],
+   "reviewWordIds": [
+    672,
+    601
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: the whole week",
+     "minutes": 3,
+     "count": 10,
+     "chapterOnly": true,
+     "instruction": "Ten words from this chapter, shuffled."
+    },
+    {
+     "type": "earmix",
+     "title": "Ear gym: mixed review",
+     "minutes": 4,
+     "instruction": "sh against s, past against present at speed, and the ezafe against “is,” shuffled together.",
+     "rounds": 10
+    },
+    {
+     "type": "verbgym",
+     "title": "Verb gym: this week’s eight",
+     "minutes": 8,
+     "count": 14,
+     "verbs": [
+      "kharidan",
+      "bargashtan",
+      "pokhtan",
+      "avordan",
+      "khabidan",
+      "gereftan",
+      "shenidan",
+      "fahmidan"
+     ],
+     "instruction": "Random persons, tenses, and verbs. The past should feel easy by now; the present stems are the real test."
+    },
+    {
+     "type": "secret",
+     "title": "Secret messages",
+     "minutes": 5,
+     "instruction": "Thirty letters. Every one in these is yours. Read each out loud, then tap to check. Several are worth reading to Mass.",
+     "items": [
+      {
+       "fa": "صبح بخیر!",
+       "tr": "sobh bekheyr!",
+       "en": "Good morning!",
+       "audio": "audio/tts/1f126b6c1d0d.mp3"
+      },
+      {
+       "fa": "چطوری؟",
+       "tr": "chetori?",
+       "en": "How are you?",
+       "audio": "audio/tts/d9fb514149fb.mp3"
+      },
+      {
+       "fa": "عزیزم",
+       "tr": "azizam",
+       "en": "my dear",
+       "audio": "audio/tts/67627b8c01fd.mp3"
+      },
+      {
+       "fa": "عاشقتم",
+       "tr": "āsheghetam",
+       "en": "I’m in love with you",
+       "audio": "audio/tts/8989c6d30c98.mp3"
+      },
+      {
+       "fa": "قربونت برم",
+       "tr": "ghorbunet beram",
+       "en": "my love (literally “may I be sacrificed for you”)",
+       "audio": "audio/tts/055c8567b12f.mp3"
+      },
+      {
+       "fa": "کجا رفتی؟",
+       "tr": "kojā rafti?",
+       "en": "Where did you go?",
+       "audio": "audio/tts/80a54ea426ec.mp3"
+      },
+      {
+       "fa": "خوش گذشت؟",
+       "tr": "khosh gozasht?",
+       "en": "Did you have fun?",
+       "audio": "audio/tts/5284506433f0.mp3"
+      },
+      {
+       "fa": "خداحافظ",
+       "tr": "khodāhāfez",
+       "en": "Goodbye",
+       "audio": "audio/tts/84f01d1f8b38.mp3"
+      }
+     ]
+    },
+    {
+     "type": "roots",
+     "title": "Word stories: the past stem becomes a noun",
+     "minutes": 4,
+     "intro": "Add -ār to a past stem and you get a noun: the thing that was done, or the one who does it.",
+     "items": [
+      {
+       "word": {
+        "fa": "گفتار",
+        "tr": "goftār",
+        "en": "speech, words",
+        "audio": "audio/tts/65d5cd6d6047.mp3"
+       },
+       "parts": [
+        {
+         "fa": "گفت",
+         "tr": "goft",
+         "en": "said"
+        },
+        {
+         "fa": "ار",
+         "tr": "ār",
+         "en": "-ing, the thing"
+        }
+       ],
+       "story": "What was said."
+      },
+      {
+       "word": {
+        "fa": "رفتار",
+        "tr": "raftār",
+        "en": "behavior",
+        "audio": "audio/tts/28df780726cf.mp3"
+       },
+       "parts": [
+        {
+         "fa": "رفت",
+         "tr": "raft",
+         "en": "went"
+        },
+        {
+         "fa": "ار",
+         "tr": "ār",
+         "en": "the way of"
+        }
+       ],
+       "story": "How you go is how you behave."
+      },
+      {
+       "word": {
+        "fa": "دیدار",
+        "tr": "didār",
+        "en": "a meeting, a visit",
+        "audio": "audio/tts/5578f828dc2c.mp3"
+       },
+       "parts": [
+        {
+         "fa": "دید",
+         "tr": "did",
+         "en": "saw"
+        },
+        {
+         "fa": "ار",
+         "tr": "ār",
+         "en": "the act of"
+        }
+       ],
+       "story": "Be omid-e didār, “in hope of seeing you,” is a warm goodbye."
+      },
+      {
+       "word": {
+        "fa": "کردار",
+        "tr": "kerdār",
+        "en": "deeds",
+        "audio": "audio/tts/a263338d0071.mp3"
+       },
+       "parts": [
+        {
+         "fa": "کرد",
+         "tr": "kerd",
+         "en": "did (old form of kard)"
+        },
+        {
+         "fa": "ار",
+         "tr": "ār",
+         "en": "the thing"
+        }
+       ],
+       "story": "The old Zoroastrian motto is pendār-e nik, goftār-e nik, kerdār-e nik: good thoughts, good words, good deeds."
+      },
+      {
+       "word": {
+        "fa": "خریدار",
+        "tr": "kharidār",
+        "en": "buyer, customer",
+        "audio": "audio/tts/2203a87db7b2.mp3"
+       },
+       "parts": [
+        {
+         "fa": "خرید",
+         "tr": "kharid",
+         "en": "bought"
+        },
+        {
+         "fa": "ار",
+         "tr": "ār",
+         "en": "the one who"
+        }
+       ],
+       "story": "The one who buys."
+      },
+      {
+       "word": {
+        "fa": "خواستگار",
+        "tr": "khāstgār",
+        "en": "suitor",
+        "audio": "audio/tts/227ac8b2a1bf.mp3"
+       },
+       "parts": [
+        {
+         "fa": "خواست",
+         "tr": "khāst",
+         "en": "wanted"
+        },
+        {
+         "fa": "گار",
+         "tr": "gār",
+         "en": "the one who"
+        }
+       ],
+       "story": "A cousin suffix, -gār. The one who wanted. Khāstegāri is the formal visit where a suitor’s family asks for the bride. Ask Mass how it’s done."
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Chapter 3 check",
+     "minutes": 5,
+     "questions": [
+      {
+       "type": "conj",
+       "verb": "kharidan",
+       "variant": "kharidan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "bargashtan",
+       "variant": "bargashtan",
+       "tense": "past",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "pokhtan",
+       "variant": "pokhtan",
+       "tense": "past",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "avordan",
+       "variant": "avordan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "khabidan",
+       "variant": "khabidan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "gereftan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "shenidan",
+       "variant": "shenidan",
+       "tense": "past",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "fahmidan",
+       "variant": "fahmidan",
+       "tense": "neg_past",
+       "person": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "اول رفتیم پارک، بعدش یهو برف اومد",
+        "tr": "avval raftim pārk, ba’desh yeho barf umad",
+        "en": "First we went to the park, then suddenly it snowed.",
+        "audio": "audio/tts/6381bbfac50a.mp3"
+       },
+       "options": [
+        "First we went to the park, then suddenly it snowed.",
+        "First it snowed, then we went to the park.",
+        "We’re going to the park, and it’s snowing.",
+        "We didn’t go to the park because it snowed."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خداحافظ",
+        "tr": "khodāhāfez",
+        "audio": "audio/tts/115f39a8d07c.mp3"
+       },
+       "options": [
+        "khodāhāfez",
+        "khodā",
+        "hāfez",
+        "khoshhāl"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "First I cooked, then I slept.",
+       "tiles": [
+        {
+         "fa": "اول",
+         "tr": "avval"
+        },
+        {
+         "fa": "پختم",
+         "tr": "pokhtam"
+        },
+        {
+         "fa": "بعدش",
+         "tr": "ba’desh"
+        },
+        {
+         "fa": "خوابیدم",
+         "tr": "khābidam"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 12,
+     "print": true,
+     "tasks": [
+      "From memory, write all 30 letters you know. Then check against the dashboard.",
+      "Write the eight secret messages in script, with phonetics under each.",
+      "Write last week in phonetics, one sentence a day from shanbe to jome, all in the past tense.",
+      "One page, from memory: the past of all eight verbs for “I” and “we.” Then the present for “I.” Mark the present stems that surprised you.",
+      "Add the -ār family to “Word stories.”"
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "How was your week?",
+     "openers": [
+      {
+       "fa": "هفته‌ی پیش چی کار کردی؟",
+       "tr": "hafte-ye pish chi kār kardi?",
+       "en": "What did you do last week?",
+       "audio": "audio/tts/b2243c2672ca.mp3"
+      },
+      {
+       "fa": "کجا رفتی؟",
+       "tr": "kojā rafti?",
+       "en": "Where did you go?",
+       "audio": "audio/tts/f0a827909713.mp3"
+      },
+      {
+       "fa": "خوش گذشت؟",
+       "tr": "khosh gozasht?",
+       "en": "Did you have fun?",
+       "audio": "audio/tts/0066039ac0b8.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "اول",
+       "tr": "avval"
+      },
+      {
+       "fa": "بعدش",
+       "tr": "ba’desh"
+      },
+      {
+       "fa": "یهو",
+       "tr": "yeho"
+      },
+      {
+       "fa": "آخرش",
+       "tr": "ākharesh"
+      },
+      {
+       "fa": "خوش گذشت",
+       "tr": "khosh gozasht"
+      },
+      {
+       "fa": "یادم رفت",
+       "tr": "yādam raft"
+      }
+     ],
+     "massNote": "Sam can tell a story in the past now. Ask him about last week and let him talk for two minutes without helping. Then tell him one thing he got wrong."
+    },
+    {
+     "type": "teach",
+     "title": "Teach the girls: raftam bāzār",
+     "game": "The memory game “I went to the market and bought…” Each person repeats the whole list and adds one thing: raftam bāzār, ye sib kharidam. Raftam bāzār, ye sib-o ye moz kharidam… Whoever forgets is out. Use English for things they don’t know yet; swap in Persian as you learn it.",
+     "items": [
+      {
+       "fa": "رفتم بازار…",
+       "tr": "raftam bāzār…",
+       "en": "I went to the market…",
+       "audio": "audio/tts/40d9ffa5766f.mp3"
+      },
+      {
+       "fa": "یه سیب خریدم.",
+       "tr": "ye sib kharidam.",
+       "en": "I bought an apple.",
+       "audio": "audio/tts/e68d2fa1c944.mp3"
+      },
+      {
+       "fa": "یه موز",
+       "tr": "ye moz",
+       "en": "a banana",
+       "audio": "audio/tts/0ff51866cea0.mp3"
+      },
+      {
+       "fa": "یه نون",
+       "tr": "ye nun",
+       "en": "a bread",
+       "audio": "audio/tts/ee352ef15457.mp3"
+      },
+      {
+       "fa": "یه بستنی",
+       "tr": "ye bastani",
+       "en": "an ice cream",
+       "audio": "audio/tts/06775962c2ec.mp3"
+      },
+      {
+       "fa": "یادت رفت!",
+       "tr": "yādet raft!",
+       "en": "You forgot!",
+       "audio": "audio/tts/1d7cdb69e3c4.mp3"
+      }
+     ]
+    },
+    {
+     "type": "massvoice",
+     "title": "Optional: Mass’s voice",
+     "minutes": 0,
+     "instruction": "If Mass is willing, ask her to record these on her phone at her normal speed. The past tense at her tempo is the thing to train.",
+     "items": [
+      {
+       "fa": "کجا رفتی؟",
+       "tr": "kojā rafti?",
+       "en": "Where did you go?",
+       "audio": "audio/tts/f0a827909713.mp3"
+      },
+      {
+       "fa": "چی خریدی؟",
+       "tr": "chi kharidi?",
+       "en": "What did you buy?",
+       "audio": "audio/tts/eef70b392787.mp3"
+      },
+      {
+       "fa": "دیشب خوب خوابیدی؟",
+       "tr": "dishab khub khābidi?",
+       "en": "Did you sleep well last night?",
+       "audio": "audio/tts/6e807d05affd.mp3"
+      },
+      {
+       "fa": "یادت رفت؟",
+       "tr": "yādet raft?",
+       "en": "Did you forget?",
+       "audio": "audio/tts/68ca6788a5b6.mp3"
+      },
+      {
+       "fa": "شنیدی؟",
+       "tr": "shenidi?",
+       "en": "Did you hear?",
+       "audio": "audio/tts/49675ab64e11.mp3"
+      },
+      {
+       "fa": "بعدش چی شد؟",
+       "tr": "ba’desh chi shod?",
+       "en": "And then what happened?",
+       "audio": "audio/tts/f255dd7b621c.mp3"
+      },
+      {
+       "fa": "خوش گذشت؟",
+       "tr": "khosh gozasht?",
+       "en": "Did you have fun?",
+       "audio": "audio/tts/5284506433f0.mp3"
+      },
+      {
+       "fa": "همیشه می‌گی فردا!",
+       "tr": "hamishe migi fardā!",
+       "en": "You always say tomorrow!",
+       "audio": "audio/tts/fbc234d170a9.mp3"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "weekendCards": [
+  {
+   "day": "Saturday",
+   "topic": "The best part of last week",
+   "openers": [
+    {
+     "fa": "هفته‌ی پیش چی کار کردی؟",
+     "tr": "hafte-ye pish chi kār kardi?",
+     "en": "What did you do last week?",
+     "audio": "audio/tts/5aafc0fb7286.mp3"
+    },
+    {
+     "fa": "بهترین روزت کدوم بود؟",
+     "tr": "behtarin ruzet kodum bud?",
+     "en": "Which was your best day?",
+     "audio": "audio/tts/3e3192dd77d0.mp3"
+    },
+    {
+     "fa": "چرا؟",
+     "tr": "cherā?",
+     "en": "Why?",
+     "audio": "audio/tts/0419947cdac8.mp3"
+    }
+   ],
+   "practice": [
+    {
+     "fa": "رفتیم",
+     "tr": "raftim"
+    },
+    {
+     "fa": "خریدیم",
+     "tr": "kharidim"
+    },
+    {
+     "fa": "پختیم",
+     "tr": "pokhtim"
+    },
+    {
+     "fa": "با هم",
+     "tr": "bā ham"
+    },
+    {
+     "fa": "خیلی خوش گذشت",
+     "tr": "kheyli khosh gozasht"
+    }
+   ],
+   "massNote": "Ask Sam about his best day last week, then tell him yours. Use only the past tense."
+  },
+  {
+   "day": "Sunday",
+   "topic": "Tell the family about Thanksgiving",
+   "openers": [
+    {
+     "fa": "پنج‌شنبه مهمون داشتیم.",
+     "tr": "panjshanbe mehmun dāshtim.",
+     "en": "We had guests on Thursday.",
+     "audio": "audio/tts/80fc628e1386.mp3"
+    },
+    {
+     "fa": "من بوقلمون پختم!",
+     "tr": "man bughalamun pokhtam!",
+     "en": "I cooked the turkey!",
+     "audio": "audio/tts/0aca60e14e1d.mp3"
+    },
+    {
+     "fa": "خیلی خوش گذشت.",
+     "tr": "kheyli khosh gozasht.",
+     "en": "We had a great time.",
+     "audio": "audio/tts/6c8493ac8ac3.mp3"
+    }
+   ],
+   "practice": [
+    {
+     "fa": "پختم",
+     "tr": "pokhtam"
+    },
+    {
+     "fa": "آوردن",
+     "tr": "āvordan"
+    },
+    {
+     "fa": "خوشمزه بود",
+     "tr": "khoshmaze bud"
+    },
+    {
+     "fa": "همه سیر شدن",
+     "tr": "hame sir shodan"
+    }
+   ],
+   "massNote": "If you call your family this weekend, hand Sam the phone for one minute. He can now tell them what we did for Thanksgiving."
+  }
+ ],
+ "labels": [
+  {
+   "fa": "بیار!",
+   "tr": "biyār!",
+   "en": "bring it! (fridge)",
+   "audio": "audio/tts/4970cb5c74f0.mp3"
+  },
+  {
+   "fa": "بپز!",
+   "tr": "bepaz!",
+   "en": "cook! (stove)",
+   "audio": "audio/tts/b171903bf743.mp3"
+  },
+  {
+   "fa": "خوشمزه!",
+   "tr": "khoshmaze!",
+   "en": "delicious! (stove)",
+   "audio": "audio/tts/a018b179ce92.mp3"
+  },
+  {
+   "fa": "سیر شدم.",
+   "tr": "sir shodam.",
+   "en": "I’m full. (dining table)",
+   "audio": "audio/tts/0eff0135efed.mp3"
+  },
+  {
+   "fa": "کثیف",
+   "tr": "kasif",
+   "en": "dirty (laundry basket)",
+   "audio": "audio/tts/94edb3552c23.mp3"
+  },
+  {
+   "fa": "تمیز",
+   "tr": "tamiz",
+   "en": "clean (dish rack)",
+   "audio": "audio/tts/865977d74fe2.mp3"
+  },
+  {
+   "fa": "دارو",
+   "tr": "dāru",
+   "en": "medicine (medicine cabinet)",
+   "audio": "audio/tts/a075c2a335b2.mp3"
+  },
+  {
+   "fa": "بخواب!",
+   "tr": "bekhāb!",
+   "en": "sleep! (bedroom door)",
+   "audio": "audio/tts/d366c255df74.mp3"
+  },
+  {
+   "fa": "دوش بگیر!",
+   "tr": "dush begir!",
+   "en": "take a shower! (bathroom)",
+   "audio": "audio/tts/0d7eae5b122e.mp3"
+  },
+  {
+   "fa": "یادت نره!",
+   "tr": "yādet nare!",
+   "en": "don’t forget! (front door)",
+   "audio": "audio/tts/d873f5b8f529.mp3"
+  },
+  {
+   "fa": "کاپشن",
+   "tr": "kāpshen",
+   "en": "jacket (coat hooks)",
+   "audio": "audio/tts/7dc02588114a.mp3"
+  },
+  {
+   "fa": "کجا رفتی؟",
+   "tr": "kojā rafti?",
+   "en": "where did you go? (front door)",
+   "audio": "audio/tts/80a54ea426ec.mp3"
+  },
+  {
+   "fa": "برگرد!",
+   "tr": "bargard!",
+   "en": "come back! (front door, inside)",
+   "audio": "audio/tts/b913f990560c.mp3"
+  },
+  {
+   "fa": "با هم",
+   "tr": "bā ham",
+   "en": "together (family photo)",
+   "audio": "audio/tts/8646f197fa27.mp3"
+  },
+  {
+   "fa": "خوش گذشت؟",
+   "tr": "khosh gozasht?",
+   "en": "did you have fun? (backpacks)",
+   "audio": "audio/tts/5284506433f0.mp3"
+  },
+  {
+   "fa": "شنیدی؟",
+   "tr": "shenidi?",
+   "en": "did you hear? (window)",
+   "audio": "audio/tts/873d99907e30.mp3"
+  }
+ ]
+}

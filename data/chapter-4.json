@@ -1,0 +1,3591 @@
+{
+ "number": 4,
+ "season": 1,
+ "week": "2026-12-07",
+ "title": {
+  "fa": "آخرِ هفته",
+  "tr": "ākhar-e hafte",
+  "en": "This weekend",
+  "audio": "audio/tts/aeffb4ff1dd9.mp3"
+ },
+ "description": "Making plans. The subjunctive (I want to go, I have to go, let’s go), four new verbs, and the last letters of the alphabet.",
+ "objectives": [
+  "Make plans: what you want to do, what you have to do, what you might do, and what we should do (berim!).",
+  "Build the subjunctive of any verb you know, and use it after mikhām, bāyad, nabāyad, shāyad, and bezār.",
+  "Conjugate four new verbs (drive, stay, put or let, wear) in every tense so far.",
+  "Hear mi- against be- and a final h against nothing, and follow plans at Mass’s speed.",
+  "Read and write ل, ه, and hamze: the whole alphabet, including معصومه."
+ ],
+ "letters": [
+  "ل",
+  "ه",
+  "ء",
+  "ئ"
+ ],
+ "words": [
+  {
+   "id": 1056,
+   "isNew": true,
+   "fa": "آخرِ هفته",
+   "tr": "ākhar-e hafte",
+   "en": "the weekend",
+   "audio": "audio/tts/aeffb4ff1dd9.mp3",
+   "root": "ākhar (end) + -e (of) + hafte (week): the end of the week. In Iran that’s Thursday and Friday; in your house, Saturday and Sunday.",
+   "example": {
+    "fa": "آخرِ هفته چی کار کنیم؟",
+    "tr": "ākhar-e hafte chi kār konim?",
+    "en": "What should we do this weekend?",
+    "audio": "audio/tts/009e1c6009c2.mp3"
+   }
+  },
+  {
+   "id": 1057,
+   "isNew": true,
+   "fa": "بریم!",
+   "tr": "berim!",
+   "en": "let’s go!; shall we go?",
+   "w": "برویم",
+   "wtr": "beravim",
+   "audio": "audio/tts/8f705ff1759b.mp3",
+   "root": "The subjunctive of raftan for “we,” and the most useful form in the language. Said flat, it’s “let’s go!” With a rising voice, it’s “shall we go?”",
+   "example": {
+    "fa": "بریم خونه.",
+    "tr": "berim khune.",
+    "en": "Let’s go home.",
+    "audio": "audio/tts/7550b44d1a8b.mp3"
+   }
+  },
+  {
+   "id": 1058,
+   "isNew": true,
+   "fa": "حالشو ندارم",
+   "tr": "hālesho nadāram",
+   "en": "I don’t feel like it",
+   "audio": "audio/tts/93c409d018ce.mp3",
+   "root": "hāl (state, energy) + -esh (its) + -o (object marker) + nadāram (I don’t have): I don’t have the energy for it. The same hāl as in hālet chetore.",
+   "example": {
+    "fa": "امروز حالشو ندارم.",
+    "tr": "emruz hālesho nadāram.",
+    "en": "I don’t feel like it today.",
+    "audio": "audio/tts/9a78e14b1795.mp3"
+   }
+  },
+  {
+   "id": 1059,
+   "isNew": true,
+   "fa": "منم",
+   "tr": "manam",
+   "en": "me too; I also",
+   "audio": "audio/tts/28c292e82981.mp3",
+   "root": "man (I) + ham (also), squeezed together. Manam hamintor is “me too” at full length.",
+   "example": {
+    "fa": "منم می‌خوام بیام.",
+    "tr": "manam mikhām biyām.",
+    "en": "I want to come too.",
+    "audio": "audio/tts/50a388b8c7a2.mp3"
+   }
+  },
+  {
+   "id": 1060,
+   "isNew": true,
+   "fa": "نوبت",
+   "tr": "nowbat",
+   "en": "turn (as in “your turn”)",
+   "audio": "audio/tts/ff99c5ad8fbd.mp3",
+   "root": "Nowbat-e kie? (whose turn is it?) is the question that ends every argument in the back seat.",
+   "example": {
+    "fa": "نوبتِ توئه.",
+    "tr": "nowbat-e to-e.",
+    "en": "It’s your turn.",
+    "audio": "audio/tts/2572dd01b2b5.mp3"
+   }
+  },
+  {
+   "id": 1061,
+   "isNew": true,
+   "fa": "جاده",
+   "tr": "jādde",
+   "en": "road, highway (between towns)",
+   "audio": "audio/tts/a14869ffc1ea.mp3",
+   "example": {
+    "fa": "جاده شلوغه.",
+    "tr": "jādde sholughe.",
+    "en": "The road is busy.",
+    "audio": "audio/tts/487f9f124542.mp3"
+   }
+  },
+  {
+   "id": 1062,
+   "isNew": true,
+   "fa": "بنزین",
+   "tr": "benzin",
+   "en": "gas, gasoline",
+   "audio": "audio/tts/7860043ae905.mp3",
+   "root": "From French benzine. You don’t buy gas in Persian, you strike it: benzin zadan.",
+   "example": {
+    "fa": "باید بنزین بزنیم.",
+    "tr": "bāyad benzin bezanim.",
+    "en": "We have to get gas.",
+    "audio": "audio/tts/95c42dbb9cf4.mp3"
+   }
+  },
+  {
+   "id": 1063,
+   "isNew": true,
+   "fa": "کمربند",
+   "tr": "kamarband",
+   "en": "belt; seatbelt",
+   "audio": "audio/tts/608706f6cdb7.mp3",
+   "root": "kamar (waist) + band (tie, from bastan, to tie): the waist-tie. Kamarbandet ro beband! Put on your seatbelt!",
+   "example": {
+    "fa": "کمربندتو ببند!",
+    "tr": "kamarbandeto beband!",
+    "en": "Put on your seatbelt!",
+    "audio": "audio/tts/5673000a70c4.mp3"
+   }
+  },
+  {
+   "id": 1064,
+   "isNew": true,
+   "fa": "لباس",
+   "tr": "lebās",
+   "en": "clothes; a dress",
+   "audio": "audio/tts/7df5b09c3157.mp3",
+   "root": "From Arabic. A dress is just lebās; lebās-e khāb (sleep clothes) is pajamas.",
+   "example": {
+    "fa": "لباست قشنگه.",
+    "tr": "lebāset ghashange.",
+    "en": "Your dress is pretty.",
+    "audio": "audio/tts/7304cc2321af.mp3"
+   }
+  },
+  {
+   "id": 1065,
+   "isNew": true,
+   "fa": "رسمی",
+   "tr": "rasmi",
+   "en": "formal",
+   "audio": "audio/tts/f22b16a26aea.mp3",
+   "root": "rasm (custom, tradition) + -i: by custom. The opposite of khodemuni, “among ourselves,” casual.",
+   "example": {
+    "fa": "خیلی رسمیه.",
+    "tr": "kheyli rasmie.",
+    "en": "It’s very formal.",
+    "audio": "audio/tts/6f1b22040f36.mp3"
+   }
+  },
+  {
+   "id": 1066,
+   "isNew": true,
+   "fa": "ساده",
+   "tr": "sāde",
+   "en": "simple, plain",
+   "audio": "audio/tts/20d25890f36c.mp3",
+   "example": {
+    "fa": "یه چیزِ ساده بپوش.",
+    "tr": "ye chiz-e sāde bepush.",
+    "en": "Wear something simple.",
+    "audio": "audio/tts/5edb1f8b65bc.mp3"
+   }
+  },
+  {
+   "id": 1067,
+   "isNew": true,
+   "fa": "دمِ در",
+   "tr": "dam-e dar",
+   "en": "by the door, at the door",
+   "audio": "audio/tts/72508ecf82ae.mp3",
+   "root": "dam (edge, breath) + dar (door). The same dam as in Khayyam’s dami, a moment: the very edge.",
+   "example": {
+    "fa": "کفشات دمِ دره.",
+    "tr": "kafshāt dam-e dare.",
+    "en": "Your shoes are by the door.",
+    "audio": "audio/tts/bbbcc53d14d0.mp3"
+   }
+  },
+  {
+   "id": 1068,
+   "isNew": true,
+   "fa": "همون",
+   "tr": "hamun",
+   "en": "that same one; the very",
+   "w": "همان",
+   "wtr": "hamān",
+   "audio": "audio/tts/34cbddf04fe5.mp3",
+   "root": "ham (same) + un (that): that-same. Ān → un one more time.",
+   "example": {
+    "fa": "همون رستوران",
+    "tr": "hamun resturān",
+    "en": "that same restaurant",
+    "audio": "audio/tts/338e6dae7293.mp3"
+   }
+  },
+  {
+   "id": 1069,
+   "isNew": true,
+   "fa": "هیچی",
+   "tr": "hichi",
+   "en": "nothing",
+   "audio": "audio/tts/2a96c3bd6278.mp3",
+   "root": "hich (none) + -i (a thing). Like hichvaght (never), it pairs with a negative verb: hichi nemidunam, I know nothing.",
+   "example": {
+    "fa": "هیچی نگفتم!",
+    "tr": "hichi nagoftam!",
+    "en": "I didn’t say anything!",
+    "audio": "audio/tts/2a1abdd214b0.mp3"
+   }
+  },
+  {
+   "id": 1070,
+   "isNew": true,
+   "fa": "خب که چی؟",
+   "tr": "khob ke chi?",
+   "en": "so what?",
+   "audio": "audio/tts/192e005f160c.mp3",
+   "root": "khob (well) + ke (that) + chi (what): well, that what? Shrug while you say it.",
+   "example": {
+    "fa": "دیر اومد. خب که چی؟",
+    "tr": "dir umad. khob ke chi?",
+    "en": "He came late. So what?",
+    "audio": "audio/tts/10f88733c53d.mp3"
+   }
+  },
+  {
+   "id": 1071,
+   "isNew": true,
+   "fa": "جاسوس",
+   "tr": "jāsus",
+   "en": "a spy",
+   "audio": "audio/tts/f946468679c0.mp3",
+   "example": {
+    "fa": "تو جاسوسی!",
+    "tr": "to jāsusi!",
+    "en": "You’re a spy!",
+    "audio": "audio/tts/72ba238f3f0e.mp3"
+   }
+  },
+  {
+   "id": 580,
+   "isNew": false,
+   "fa": "کوه",
+   "tr": "kuh",
+   "en": "mountain",
+   "audio": "audio/tts/123385229d09.mp3"
+  },
+  {
+   "id": 566,
+   "isNew": false,
+   "fa": "هوا",
+   "tr": "havā",
+   "en": "weather; air",
+   "audio": "audio/tts/01d724410213.mp3"
+  },
+  {
+   "id": 704,
+   "isNew": false,
+   "fa": "سینما",
+   "tr": "sinemā",
+   "en": "the movies",
+   "audio": "audio/tts/4c9672e65aef.mp3"
+  },
+  {
+   "id": 481,
+   "isNew": false,
+   "fa": "باید",
+   "tr": "bāyad",
+   "en": "must, have to",
+   "audio": "audio/tts/492ffc860a20.mp3"
+  },
+  {
+   "id": 595,
+   "isNew": false,
+   "fa": "شاید",
+   "tr": "shāyad",
+   "en": "maybe",
+   "audio": "audio/tts/6f13a23e8727.mp3"
+  },
+  {
+   "id": 434,
+   "isNew": false,
+   "fa": "شلوغ",
+   "tr": "sholugh",
+   "en": "busy, crowded",
+   "audio": "audio/tts/045873605a99.mp3"
+  },
+  {
+   "id": 755,
+   "isNew": false,
+   "fa": "راه افتادن",
+   "tr": "rāh oftādan",
+   "en": "to set off",
+   "audio": "audio/tts/b4ebc31fed24.mp3"
+  },
+  {
+   "id": 175,
+   "isNew": false,
+   "fa": "قرمز",
+   "tr": "ghermez",
+   "en": "red",
+   "audio": "audio/tts/7bdf80ee2eab.mp3"
+  },
+  {
+   "id": 611,
+   "isNew": false,
+   "fa": "شلوار",
+   "tr": "shalvār",
+   "en": "pants",
+   "audio": "audio/tts/684227052e1e.mp3"
+  },
+  {
+   "id": 357,
+   "isNew": false,
+   "fa": "کفش",
+   "tr": "kafsh",
+   "en": "shoe",
+   "audio": "audio/tts/e45fbd57e2f1.mp3"
+  },
+  {
+   "id": 327,
+   "isNew": false,
+   "fa": "امشب",
+   "tr": "emshab",
+   "en": "tonight",
+   "audio": "audio/tts/5c1fbbf6fe84.mp3"
+  },
+  {
+   "id": 79,
+   "isNew": false,
+   "fa": "رستوران",
+   "tr": "resturān",
+   "en": "restaurant",
+   "audio": "audio/tts/298598b3ab3b.mp3"
+  },
+  {
+   "id": 371,
+   "isNew": false,
+   "fa": "بالکن",
+   "tr": "bālkon",
+   "en": "balcony",
+   "audio": "audio/tts/9caaff3f4854.mp3"
+  },
+  {
+   "id": 697,
+   "isNew": false,
+   "fa": "برنامه",
+   "tr": "barnāme",
+   "en": "plan; program",
+   "audio": "audio/tts/bd977069fa8b.mp3"
+  }
+ ],
+ "days": [
+  {
+   "number": 1,
+   "title": {
+    "fa": "آخرِ هفته چی کار کنیم؟",
+    "tr": "ākhar-e hafte chi kār konim?",
+    "en": "What should we do this weekend?",
+    "audio": "audio/tts/009e1c6009c2.mp3"
+   },
+   "subtitle": "The subjunctive: I want to go, I have to go, let’s go",
+   "objective": "Make weekend plans, build the subjunctive of any verb, hear mi- against be-, and read ل, including سلام.",
+   "newWordIds": [
+    1056,
+    1057,
+    1058,
+    1059
+   ],
+   "reviewWordIds": [
+    580,
+    566,
+    704,
+    481
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "New chapter. Last week’s past tense comes back first."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_a0ade10459ee.mp3",
+     "instruction": "Thursday night. What are we doing this weekend? Play it twice before you look. The English is hidden: tap a line to reveal it.",
+     "lines": [
+      {
+       "fa": "آخرِ هفته چی کار کنیم؟",
+       "tr": "ākhar-e hafte chi kār konim?",
+       "en": "What should we do this weekend?",
+       "audio": "audio/tts/009e1c6009c2.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "می‌خوام برم کوه.",
+       "tr": "mikhām beram kuh.",
+       "en": "I want to go to the mountains.",
+       "audio": "audio/tts/54c44ef35746.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "کوه؟ هوا خیلی سرده!",
+       "tr": "kuh? havā kheyli sarde!",
+       "en": "The mountains? It’s really cold out!",
+       "audio": "audio/tts/4efe02364cc2.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس بریم سینما.",
+       "tr": "pas berim sinemā.",
+       "en": "Then let’s go to the movies.",
+       "audio": "audio/tts/72ded06a3f4c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "باشه. ولی اول باید بریم خرید.",
+       "tr": "bāshe. vali avval bāyad berim kharid.",
+       "en": "Okay. But first we have to go shopping.",
+       "audio": "audio/tts/42c7cbee72e0.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "حالشو ندارم…",
+       "tr": "hālesho nadāram…",
+       "en": "I don’t feel like it…",
+       "audio": "audio/tts/5bae341a09d4.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "باید بیای! یکشنبه می‌خوام خونه بمونم.",
+       "tr": "bāyad biyāy! yekshanbe mikhām khune bemunam.",
+       "en": "You have to come! On Sunday I want to stay home.",
+       "audio": "audio/tts/07c70520470d.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "منم!",
+       "tr": "manam!",
+       "en": "Me too!",
+       "audio": "audio/tts/5b19f288a4b9.mp3",
+       "speaker": "Sam"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 4,
+     "instruction": "Four words for making plans, and for getting out of them."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: the subjunctive",
+     "minutes": 9,
+     "verbs": [
+      "raftan",
+      "kardan"
+     ],
+     "intro": "<b>The subjunctive.</b> English hides it (“I want <i>to go</i>,” “I have <i>to go</i>”), but Persian conjugates it for every person. It’s the second verb after <b>mikhām</b> (I want), <b>bāyad</b> (must), <b>shāyad</b> (maybe), and <b>mitunam</b> (I can): <b>mikhām beram</b>, I want to go; <b>bāyad beram</b>, I have to go. To make it, swap the mi- of the present for <b>be-</b>: miram → <b>beram</b>, mikhoram → <b>bokhoram</b> (be- turns to bo- before an o, as in the commands), mikonam → <b>bokonam</b>. In fact you already know it: the command boro is just the subjunctive for “you,” and <b>berim!</b>, the subjunctive for “we,” means “let’s go!” Compounds of kardan and shodan drop the be-: sabr konam, bidār sham. The negative uses na-: naram, nakonam. It’s now the third column in every verb table.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "raftan",
+       "variant": "raftan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "raftan",
+       "variant": "raftan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "kardan",
+       "variant": "kardan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "kardan",
+       "variant": "sabr_kardan",
+       "tense": "subjunctive",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "raftan",
+       "variant": "raftan",
+       "tense": "neg_subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "khordan",
+       "variant": "khordan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "mc",
+       "prompt": "“I want to go” is…",
+       "options": [
+        {
+         "fa": "می‌خوام برم",
+         "tr": "mikhām beram"
+        },
+        {
+         "fa": "می‌خوام می‌رم",
+         "tr": "mikhām miram"
+        },
+        {
+         "fa": "می‌خوام رفتم",
+         "tr": "mikhām raftam"
+        },
+        {
+         "fa": "برم می‌خوام",
+         "tr": "beram mikhām"
+        }
+       ],
+       "answer": 0,
+       "explain": "After mikhām, the second verb goes in the subjunctive: beram."
+      },
+      {
+       "type": "mc",
+       "prompt": "“We have to go shopping” is…",
+       "options": [
+        {
+         "fa": "باید بریم خرید",
+         "tr": "bāyad berim kharid"
+        },
+        {
+         "fa": "باید می‌ریم خرید",
+         "tr": "bāyad mirim kharid"
+        },
+        {
+         "fa": "باید رفتیم خرید",
+         "tr": "bāyad raftim kharid"
+        },
+        {
+         "fa": "بریم باید خرید",
+         "tr": "berim bāyad kharid"
+        }
+       ],
+       "answer": 0,
+       "explain": "bāyad never changes. The verb after it carries the person: bāyad berim."
+      }
+     ]
+    },
+    {
+     "type": "ear",
+     "title": "Ear gym: mi- or be-?",
+     "minutes": 3,
+     "instruction": "From now on the difference between “I go” and “(that) I go” is the first syllable: mi- or be-. In fast speech it’s the whole difference between a fact and a wish. Listen for the opening.",
+     "pairs": [
+      {
+       "a": {
+        "fa": "می‌رم",
+        "tr": "miram",
+        "en": "I go",
+        "audio": "audio/tts/f9d937803ccd.mp3",
+        "audio2": "audio/tts/f3f61bb1f6f5.mp3"
+       },
+       "b": {
+        "fa": "برم",
+        "tr": "beram",
+        "en": "(that) I go",
+        "audio": "audio/tts/7d5d4b41239c.mp3",
+        "audio2": "audio/tts/6e63d9f6e5bc.mp3"
+       },
+       "contrast": "mi- / be-"
+      },
+      {
+       "a": {
+        "fa": "می‌خورم",
+        "tr": "mikhoram",
+        "en": "I eat",
+        "audio": "audio/tts/500bb0f9ab84.mp3",
+        "audio2": "audio/tts/91314c1f2d26.mp3"
+       },
+       "b": {
+        "fa": "بخورم",
+        "tr": "bokhoram",
+        "en": "(that) I eat",
+        "audio": "audio/tts/d3c96d40ff57.mp3",
+        "audio2": "audio/tts/0528c180a1c8.mp3"
+       },
+       "contrast": "mi- / bo-"
+      },
+      {
+       "a": {
+        "fa": "میام",
+        "tr": "miyām",
+        "en": "I come",
+        "audio": "audio/tts/aeb9af31106d.mp3",
+        "audio2": "audio/tts/b62cf258ed4d.mp3"
+       },
+       "b": {
+        "fa": "بیام",
+        "tr": "biyām",
+        "en": "(that) I come",
+        "audio": "audio/tts/93c11ee7c4ff.mp3",
+        "audio2": "audio/tts/6dfb177aeabe.mp3"
+       },
+       "contrast": "mi- / bi-"
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "script",
+     "title": "Reading: ل",
+     "minutes": 6,
+     "letters": [
+      {
+       "ch": "ل",
+       "name": "lām",
+       "sound": "l",
+       "forms": {
+        "initial": "لـ",
+        "medial": "ـلـ",
+        "final": "ـل",
+        "isolated": "ل"
+       },
+       "connects": true,
+       "tip": "A tall stroke with a curved tail, like a long J written backward. When lām meets alef they fuse into one shape, لا (lā), the only ligature you have to know.",
+       "examples": [
+        {
+         "fa": "سلام",
+         "tr": "salām",
+         "en": "hello",
+         "audio": "audio/tts/67bba87e09bc.mp3"
+        },
+        {
+         "fa": "خیلی",
+         "tr": "kheyli",
+         "en": "very",
+         "audio": "audio/tts/0cfb3c59bd8d.mp3"
+        },
+        {
+         "fa": "لباس",
+         "tr": "lebās",
+         "en": "clothes",
+         "audio": "audio/tts/36cc51a555eb.mp3"
+        },
+        {
+         "fa": "گل",
+         "tr": "gol",
+         "en": "flower",
+         "audio": "audio/tts/d61a02a94434.mp3"
+        }
+       ]
+      }
+     ],
+     "intro": "Two letters left, and today’s is lām (ل), the l. It’s tall like alef but curls into a tail, and it joins on both sides. Watch for one fusion: lām followed by alef is written لا, not لـا. With lām you can finally write the first word you ever learned: سلام.",
+     "readIt": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "سلام",
+        "tr": "salām",
+        "audio": "audio/tts/2b614f1964cf.mp3"
+       },
+       "options": [
+        "salām",
+        "sām",
+        "salāmat",
+        "sobh"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خیلی",
+        "tr": "kheyli",
+        "audio": "audio/tts/e5268a21219d.mp3"
+       },
+       "options": [
+        "kheyli",
+        "khali",
+        "khub",
+        "khāli"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "لباس",
+        "tr": "lebās",
+        "audio": "audio/tts/7df5b09c3157.mp3"
+       },
+       "options": [
+        "lebās",
+        "bālā",
+        "lab",
+        "labās"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "بلند شو",
+        "tr": "boland sho",
+        "audio": "audio/tts/be2194ad8bf5.mp3"
+       },
+       "options": [
+        "boland sho",
+        "bidār sho",
+        "beshin",
+        "bolandi"
+       ],
+       "answer": 0
+      }
+     ],
+     "aside": "سلام (salām) comes from the same Semitic root as Hebrew shalom: peace. Every Persian conversation opens with a wish for peace."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 3,
+     "instruction": "Plans are full of be-: beram, berim, biyāy, bemunam. Hit the be- cleanly, with the beat on it: BE-ram, BE-rim.",
+     "lines": [
+      {
+       "fa": "می‌خوام برم کوه.",
+       "tr": "mikhām beram kuh.",
+       "en": "I want to go to the mountains.",
+       "audio": "audio/tts/54c44ef35746.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "پس بریم سینما.",
+       "tr": "pas berim sinemā.",
+       "en": "Then let’s go to the movies.",
+       "audio": "audio/tts/72ded06a3f4c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "باشه. ولی اول باید بریم خرید.",
+       "tr": "bāshe. vali avval bāyad berim kharid.",
+       "en": "Okay. But first we have to go shopping.",
+       "audio": "audio/tts/42c7cbee72e0.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باید بیای! یکشنبه می‌خوام خونه بمونم.",
+       "tr": "bāyad biyāy! yekshanbe mikhām khune bemunam.",
+       "en": "You have to come! On Sunday I want to stay home.",
+       "audio": "audio/tts/07c70520470d.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 1 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "می‌خوام برم کوه",
+        "tr": "mikhām beram kuh",
+        "en": "I want to go to the mountains.",
+        "audio": "audio/tts/4d076a8da085.mp3"
+       },
+       "options": [
+        "I want to go to the mountains.",
+        "I went to the mountains.",
+        "I’m going to the mountains.",
+        "I have to go to the mountains."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "conj",
+       "verb": "raftan",
+       "variant": "raftan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "kardan",
+       "variant": "kardan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Mass wants to go shopping. You don’t feel like it. What do you say?",
+       "options": [
+        {
+         "fa": "حالشو ندارم.",
+         "tr": "hālesho nadāram."
+        },
+        {
+         "fa": "منم!",
+         "tr": "manam!"
+        },
+        {
+         "fa": "بریم!",
+         "tr": "berim!"
+        },
+        {
+         "fa": "باید بریم.",
+         "tr": "bāyad berim."
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What does this mean?",
+       "options": [
+        "Let’s go home.",
+        "We went home.",
+        "We’re going home.",
+        "We have to go home."
+       ],
+       "answer": 0,
+       "item": {
+        "fa": "بریم خونه.",
+        "tr": "berim khune.",
+        "audio": "audio/tts/7550b44d1a8b.mp3"
+       }
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "منم",
+        "tr": "manam",
+        "en": "me too",
+        "audio": "audio/tts/28c292e82981.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "سلام",
+        "tr": "salām",
+        "audio": "audio/tts/67bba87e09bc.mp3"
+       },
+       "options": [
+        "salām",
+        "sām",
+        "salāmat",
+        "sobh"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "I want to stay home.",
+       "tiles": [
+        {
+         "fa": "می‌خوام",
+         "tr": "mikhām"
+        },
+        {
+         "fa": "خونه",
+         "tr": "khune"
+        },
+        {
+         "fa": "بمونم",
+         "tr": "bemunam"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Write ل five times in all its shapes, then لا five times. Write سلام, خیلی, لباس, and گل with phonetics and meaning.",
+      "Make a page called “The subjunctive.” Write the rule (mi- → be-), then beram, bokonam, bokhoram, and biyām for all six persons.",
+      "Write five true wishes in phonetics: mikhām beram…, mikhām bokhoram…, bāyad…",
+      "Write your plan for this weekend in phonetics: shanbe bāyad…, yekshanbe mikhām…"
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Weekend plans",
+     "openers": [
+      {
+       "fa": "آخرِ هفته چی کار کنیم؟",
+       "tr": "ākhar-e hafte chi kār konim?",
+       "en": "What should we do this weekend?",
+       "audio": "audio/tts/28e3939c86d5.mp3"
+      },
+      {
+       "fa": "کجا می‌خوای بری؟",
+       "tr": "kojā mikhāy beri?",
+       "en": "Where do you want to go?",
+       "audio": "audio/tts/99122a54f754.mp3"
+      },
+      {
+       "fa": "بریم سینما؟",
+       "tr": "berim sinemā?",
+       "en": "Shall we go to the movies?",
+       "audio": "audio/tts/7ce959b5035f.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "می‌خوام برم",
+       "tr": "mikhām beram"
+      },
+      {
+       "fa": "باید برم",
+       "tr": "bāyad beram"
+      },
+      {
+       "fa": "بریم!",
+       "tr": "berim!"
+      },
+      {
+       "fa": "منم",
+       "tr": "manam"
+      },
+      {
+       "fa": "حالشو ندارم",
+       "tr": "hālesho nadāram"
+      }
+     ],
+     "massNote": "Sam is learning the subjunctive (mikhām beram, bāyad beram). Plan the weekend with him in Farsi, and say no to his first idea so he has to make another."
+    },
+    {
+     "type": "teach",
+     "title": "Teach the girls: berim!",
+     "game": "Make “let’s” the household word for transitions. Every time you move the girls somewhere, say it in Persian first: berim pārk!, berim māshin!, berim bekhābim! (that one gets a groan). Let them call the next move.",
+     "items": [
+      {
+       "fa": "بریم!",
+       "tr": "berim!",
+       "en": "Let’s go!",
+       "audio": "audio/tts/deba148a3ee5.mp3"
+      },
+      {
+       "fa": "بریم پارک!",
+       "tr": "berim pārk!",
+       "en": "Let’s go to the park!",
+       "audio": "audio/tts/0134711dec20.mp3"
+      },
+      {
+       "fa": "بازی کنیم!",
+       "tr": "bāzi konim!",
+       "en": "Let’s play!",
+       "audio": "audio/tts/1e7781e9407c.mp3"
+      },
+      {
+       "fa": "شام بخوریم!",
+       "tr": "shām bokhorim!",
+       "en": "Let’s eat dinner!",
+       "audio": "audio/tts/120f44444fcc.mp3"
+      },
+      {
+       "fa": "بریم بخوابیم!",
+       "tr": "berim bekhābim!",
+       "en": "Let’s go to sleep!",
+       "audio": "audio/tts/0e24a4fea5df.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": {
+    "fa": "کی می‌رونه؟",
+    "tr": "ki mirune?",
+    "en": "Who’s driving?",
+    "audio": "audio/tts/97330b09a4cf.mp3"
+   },
+   "subtitle": "Drive and stay, and bāyad: what has to happen",
+   "objective": "Plan a drive, use bāyad and nabāyad with the subjunctive, hear h at the end of a word, and read ه, including معصومه.",
+   "newWordIds": [
+    1060,
+    1061,
+    1062,
+    1063
+   ],
+   "reviewWordIds": [
+    434,
+    755
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "Yesterday’s plans and some old friends."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_85afec7257c4.mp3",
+     "instruction": "Friday night, planning a Saturday drive. Listen twice, then tap lines for the English.",
+     "lines": [
+      {
+       "fa": "فردا نوبتِ کیه برونه؟",
+       "tr": "fardā nowbat-e kie berune?",
+       "en": "Whose turn is it to drive tomorrow?",
+       "audio": "audio/tts/ba2e66a1755c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نوبتِ توئه. من خسته‌ام.",
+       "tr": "nowbat-e to-e. man khaste-am.",
+       "en": "It’s your turn. I’m tired.",
+       "audio": "audio/tts/d2cd1b73a16a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باشه. ساعت چند باید راه بیفتیم؟",
+       "tr": "bāshe. sā’at chand bāyad rāh biyoftim?",
+       "en": "Okay. What time do we have to leave?",
+       "audio": "audio/tts/d2821aacfe6a.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "ساعتِ نه. جاده شلوغه.",
+       "tr": "sā’at-e noh. jādde sholughe.",
+       "en": "At nine. The road is busy.",
+       "audio": "audio/tts/a47e8efb9105.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بنزین داریم؟",
+       "tr": "benzin dārim?",
+       "en": "Do we have gas?",
+       "audio": "audio/tts/9b9bb645d15f.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه. باید بنزین بزنیم.",
+       "tr": "na. bāyad benzin bezanim.",
+       "en": "No. We have to get gas.",
+       "audio": "audio/tts/be0e39eb57d1.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بچه‌ها، کمربندتونو ببندین!",
+       "tr": "bachchehā, kamarbandetuno bebandin!",
+       "en": "Kids, put on your seatbelts!",
+       "audio": "audio/tts/bd7e65de44de.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هنوز تو خونه‌ایم!",
+       "tr": "hanuz tu khune-im!",
+       "en": "We’re still in the house!",
+       "audio": "audio/tts/1e32cb6ae663.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 3,
+     "instruction": "Four words for the car. Kamarband is a little machine of a word."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: drive and stay",
+     "minutes": 8,
+     "verbs": [
+      "rundan",
+      "mundan"
+     ],
+     "intro": "Two verbs that run on the ān → un rule: written rāndan and māndan, spoken <b>rundan</b> (drive) and <b>mundan</b> (stay). Both are regular apart from that. Today’s helper is <b>bāyad</b>, must. It never changes for the person; the subjunctive after it does: <b>bāyad berunam</b> (I have to drive), <b>bāyad berune</b> (he has to drive). Its negative, <b>nabāyad</b>, means “must not”: nabāyad bemunim, we mustn’t stay. For “don’t have to,” Persian says lāzem nist: it isn’t necessary.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "rundan",
+       "variant": "rundan",
+       "tense": "present",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "rundan",
+       "variant": "rundan",
+       "tense": "subjunctive",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "mundan",
+       "variant": "mundan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "mundan",
+       "variant": "mundan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "rundan",
+       "variant": "rundan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "mundan",
+       "variant": "mundan",
+       "tense": "neg_subjunctive",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "“You have to drive” (to Mass) is…",
+       "options": [
+        {
+         "fa": "باید برونی",
+         "tr": "bāyad beruni"
+        },
+        {
+         "fa": "باید می‌رونی",
+         "tr": "bāyad miruni"
+        },
+        {
+         "fa": "بایدی برونی",
+         "tr": "bāyadi beruni"
+        },
+        {
+         "fa": "باید روندی",
+         "tr": "bāyad rundi"
+        }
+       ],
+       "answer": 0,
+       "explain": "bāyad stays the same; the subjunctive carries “you”: beruni."
+      },
+      {
+       "type": "mc",
+       "prompt": "“We mustn’t stay” is…",
+       "options": [
+        {
+         "fa": "نباید بمونیم",
+         "tr": "nabāyad bemunim"
+        },
+        {
+         "fa": "باید نمونیم",
+         "tr": "bāyad namunim"
+        },
+        {
+         "fa": "نمی‌مونیم",
+         "tr": "nemimunim"
+        },
+        {
+         "fa": "نباید موندیم",
+         "tr": "nabāyad mundim"
+        }
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "ear",
+     "title": "Ear gym: h, or nothing?",
+     "minutes": 3,
+     "instruction": "With ه arriving today, train your ear for it. At the start of a word h is easy (hast, hafte). At the end it’s a light breath that’s easy to lose: māh (month) against mā (we), rāh (road) against rā. Listen for the breath.",
+     "pairs": [
+      {
+       "a": {
+        "fa": "هست",
+        "tr": "hast",
+        "en": "there is",
+        "audio": "audio/tts/8eb1b1e19f25.mp3",
+        "audio2": "audio/tts/f6a0548bd401.mp3"
+       },
+       "b": {
+        "fa": "است",
+        "tr": "ast",
+        "en": "is (written)",
+        "audio": "audio/tts/9bf474a88889.mp3",
+        "audio2": "audio/tts/c77a52760141.mp3"
+       },
+       "contrast": "h / none"
+      },
+      {
+       "a": {
+        "fa": "ماه",
+        "tr": "māh",
+        "en": "month; moon",
+        "audio": "audio/tts/29d03328a955.mp3",
+        "audio2": "audio/tts/736eef25f5f1.mp3"
+       },
+       "b": {
+        "fa": "ما",
+        "tr": "mā",
+        "en": "we",
+        "audio": "audio/tts/f822a7a817a3.mp3",
+        "audio2": "audio/tts/1517e29efc07.mp3"
+       },
+       "contrast": "h / none"
+      },
+      {
+       "a": {
+        "fa": "راه",
+        "tr": "rāh",
+        "en": "road, way",
+        "audio": "audio/tts/16e513f9f97b.mp3",
+        "audio2": "audio/tts/db18e658b789.mp3"
+       },
+       "b": {
+        "fa": "را",
+        "tr": "rā",
+        "en": "the object marker (written)",
+        "audio": "audio/tts/da054726b589.mp3",
+        "audio2": "audio/tts/4807b443323a.mp3"
+       },
+       "contrast": "h / none"
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "script",
+     "title": "Reading: ه",
+     "minutes": 7,
+     "letters": [
+      {
+       "ch": "ه",
+       "name": "he (he-ye do-cheshm)",
+       "sound": "h; at the end of a word, often the vowel e",
+       "forms": {
+        "initial": "هـ",
+        "medial": "ـهـ",
+        "final": "ـه",
+        "isolated": "ه"
+       },
+       "connects": true,
+       "tip": "The shape-shifter. Alone it’s a small round loop; at the start of a word it’s a loop with a hook; in the middle it opens into two eyes, which is why Iranians call it he-ye do-cheshm, “two-eyed he.” At the end of a word it usually isn’t h at all but the vowel e: خونه is khune, خسته is khaste.",
+       "examples": [
+        {
+         "fa": "هفته",
+         "tr": "hafte",
+         "en": "week",
+         "audio": "audio/tts/2c1bfa1d2259.mp3"
+        },
+        {
+         "fa": "خونه",
+         "tr": "khune",
+         "en": "home",
+         "audio": "audio/tts/61921de82bc4.mp3"
+        },
+        {
+         "fa": "معصومه",
+         "tr": "ma’sume",
+         "en": "Massoumeh",
+         "audio": "audio/tts/309f44b148f0.mp3"
+        },
+        {
+         "fa": "ماه",
+         "tr": "māh",
+         "en": "month; moon",
+         "audio": "audio/tts/29d03328a955.mp3"
+        }
+       ]
+      }
+     ],
+     "intro": "The second h, and the last letter of the alphabet. It changes shape more than any other letter, so learn its four faces. More important, learn its double life: at the end of a word, ه is usually not h but the vowel e. That’s how Persian writes khune (خونه), khaste (خسته), and hafte (هفته). And it’s how you finally get to write your wife’s name.",
+     "readIt": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "معصومه",
+        "tr": "ma’sume",
+        "audio": "audio/tts/309f44b148f0.mp3"
+       },
+       "options": [
+        "ma’sume",
+        "ma’sum",
+        "mahsā",
+        "māsume"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خونه",
+        "tr": "khune",
+        "audio": "audio/tts/61921de82bc4.mp3"
+       },
+       "options": [
+        "khune",
+        "khun",
+        "khub",
+        "khāne"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "هفته",
+        "tr": "hafte",
+        "audio": "audio/tts/2c1bfa1d2259.mp3"
+       },
+       "options": [
+        "hafte",
+        "haft",
+        "hamishe",
+        "hastam"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خسته نباشی",
+        "tr": "khaste nabāshi",
+        "audio": "audio/tts/e7e4ccdc8f26.mp3"
+       },
+       "options": [
+        "khaste nabāshi",
+        "khaste-am",
+        "khosh bāshi",
+        "khaste nisti"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "حالت چطوره؟",
+        "tr": "hālet chetore?",
+        "audio": "audio/tts/4e5c5423d21b.mp3"
+       },
+       "options": [
+        "hālet chetore?",
+        "chetori?",
+        "hālam khube",
+        "kojāyi?"
+       ],
+       "answer": 0
+      }
+     ],
+     "aside": "Write معصومه for Mass in your best hand. The name means innocent, protected. The ع in the middle is a catch you’ll hear if you listen closely when she says it."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 3,
+     "instruction": "Mass’s last line is pure exasperation. Give it everything.",
+     "lines": [
+      {
+       "fa": "فردا نوبتِ کیه برونه؟",
+       "tr": "fardā nowbat-e kie berune?",
+       "en": "Whose turn is it to drive tomorrow?",
+       "audio": "audio/tts/ba2e66a1755c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "باشه. ساعت چند باید راه بیفتیم؟",
+       "tr": "bāshe. sā’at chand bāyad rāh biyoftim?",
+       "en": "Okay. What time do we have to leave?",
+       "audio": "audio/tts/d2821aacfe6a.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه. باید بنزین بزنیم.",
+       "tr": "na. bāyad benzin bezanim.",
+       "en": "No. We have to get gas.",
+       "audio": "audio/tts/be0e39eb57d1.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "هنوز تو خونه‌ایم!",
+       "tr": "hanuz tu khune-im!",
+       "en": "We’re still in the house!",
+       "audio": "audio/tts/1e32cb6ae663.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 2 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "باید بنزین بزنیم",
+        "tr": "bāyad benzin bezanim",
+        "en": "We have to get gas.",
+        "audio": "audio/tts/eaa3843cca1b.mp3"
+       },
+       "options": [
+        "We have to get gas.",
+        "We got gas.",
+        "We don’t have gas.",
+        "Let’s get gas."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "conj",
+       "verb": "rundan",
+       "variant": "rundan",
+       "tense": "subjunctive",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "mundan",
+       "variant": "mundan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "mc",
+       "prompt": "Whose turn is it? Ask.",
+       "options": [
+        {
+         "fa": "نوبتِ کیه؟",
+         "tr": "nowbat-e kie?"
+        },
+        {
+         "fa": "کی می‌رونه؟",
+         "tr": "ki mirune?"
+        },
+        {
+         "fa": "کیه؟",
+         "tr": "kie?"
+        },
+        {
+         "fa": "نوبت داری؟",
+         "tr": "nowbat dāri?"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What does Sam tell the kids?",
+       "options": [
+        "Put on your seatbelts!",
+        "Get in the car!",
+        "We have to get gas!",
+        "The road is busy!"
+       ],
+       "answer": 0,
+       "item": {
+        "fa": "کمربندتونو ببندین!",
+        "tr": "kamarbandetuno bebandin!",
+        "audio": "audio/tts/7609b19f30f0.mp3"
+       }
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "جاده",
+        "tr": "jādde",
+        "en": "road",
+        "audio": "audio/tts/a14869ffc1ea.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "معصومه",
+        "tr": "ma’sume",
+        "audio": "audio/tts/309f44b148f0.mp3"
+       },
+       "options": [
+        "ma’sume",
+        "ma’sum",
+        "mahsā",
+        "māsume"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "You have to drive.",
+       "tiles": [
+        {
+         "fa": "تو",
+         "tr": "to"
+        },
+        {
+         "fa": "باید",
+         "tr": "bāyad"
+        },
+        {
+         "fa": "برونی",
+         "tr": "beruni"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Write ه in all four shapes, five times each. Under the final shape, write: “usually e.”",
+      "Write معصومه slowly, three times. Then write خونه, هفته, and خسته نباشی with phonetics and meaning.",
+      "Write a car-trip list in phonetics: bāyad benzin bezanim, bāyad zud rāh biyoftim… Add two nabāyad sentences.",
+      "Add rundan and mundan to “Verbs I own,” with the written forms (rāndan, māndan) beside them."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Who’s driving?",
+     "openers": [
+      {
+       "fa": "فردا کی می‌رونه؟",
+       "tr": "fardā ki mirune?",
+       "en": "Who’s driving tomorrow?",
+       "audio": "audio/tts/e975b52efab7.mp3"
+      },
+      {
+       "fa": "ساعت چند باید راه بیفتیم؟",
+       "tr": "sā’at chand bāyad rāh biyoftim?",
+       "en": "What time do we have to leave?",
+       "audio": "audio/tts/8569f701df61.mp3"
+      },
+      {
+       "fa": "چی باید بخریم؟",
+       "tr": "chi bāyad bekharim?",
+       "en": "What do we have to buy?",
+       "audio": "audio/tts/46a1d4c71cf1.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "باید",
+       "tr": "bāyad"
+      },
+      {
+       "fa": "نباید",
+       "tr": "nabāyad"
+      },
+      {
+       "fa": "برونم",
+       "tr": "berunam"
+      },
+      {
+       "fa": "بمونیم",
+       "tr": "bemunim"
+      },
+      {
+       "fa": "نوبتِ توئه",
+       "tr": "nowbat-e to-e"
+      }
+     ],
+     "massNote": "Sam has learned bāyad and nabāyad. Make a list of what has to happen this weekend, in Farsi, and argue about whose turn it is."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": {
+    "fa": "چی بپوشم؟",
+    "tr": "chi bepusham?",
+    "en": "What should I wear?",
+    "audio": "audio/tts/aae2e6d5dd4e.mp3"
+   },
+   "subtitle": "Wear and put: should I…?, let me…, maybe…",
+   "objective": "Ask “what should I…?”, say “let me…” and “maybe…”, hear the plans contract in speech, and read hamze: all 32 letters.",
+   "newWordIds": [
+    1064,
+    1065,
+    1066,
+    1067
+   ],
+   "reviewWordIds": [
+    175,
+    611,
+    357,
+    327
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "Retrieval first, always."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_982ed0b971f0.mp3",
+     "instruction": "Saturday night, getting ready to go out. Listen twice before reading.",
+     "lines": [
+      {
+       "fa": "امشب چی بپوشم؟",
+       "tr": "emshab chi bepusham?",
+       "en": "What should I wear tonight?",
+       "audio": "audio/tts/ba2123d46525.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "اون لباسِ قرمزه رو بپوش.",
+       "tr": "un lebās-e ghermeze ro bepush.",
+       "en": "Wear the red dress.",
+       "audio": "audio/tts/2c198e149a68.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه، اون خیلی رسمیه.",
+       "tr": "na, un kheyli rasmie.",
+       "en": "No, that’s too formal.",
+       "audio": "audio/tts/5c814954fa0f.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس یه چیزِ ساده بپوش. شاید شلوار جین؟",
+       "tr": "pas ye chiz-e sāde bepush. shāyad shalvār jin?",
+       "en": "Then wear something simple. Maybe jeans?",
+       "audio": "audio/tts/5c9e362c331c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "بذار فکر کنم… کفشامو کجا گذاشتم؟",
+       "tr": "bezār fekr konam… kafshāmo kojā gozāshtam?",
+       "en": "Let me think… where did I put my shoes?",
+       "audio": "audio/tts/a238ad6cfcb3.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "دمِ در. زود باش، دیر می‌شه!",
+       "tr": "dam-e dar. zud bāsh, dir mishe!",
+       "en": "By the door. Hurry up, we’ll be late!",
+       "audio": "audio/tts/16969ef11ed4.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "تو همیشه عجله داری!",
+       "tr": "to hamishe ajale dāri!",
+       "en": "You’re always in a hurry!",
+       "audio": "audio/tts/3d3e9d5799d8.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 3,
+     "instruction": "Four words for getting dressed and out the door."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: wear and put (or let)",
+     "minutes": 8,
+     "verbs": [
+      "pushidan",
+      "gozashtan"
+     ],
+     "intro": "The subjunctive on its own, with a rising voice, asks “should I?”: <b>chi bepusham?</b> what should I wear? <b>kojā beram?</b> where should I go? After <b>shāyad</b> (maybe) it’s the same form: shāyad biyād, maybe he’ll come. <b>pushidan</b> (wear) is regular. <b>gozāshtan</b> means put, and in its command, let: <b>bezār ru miz</b> (put it on the table), <b>bezār bebinam</b> (let me see). Spoken Tehrani drops the go- of the present stem: written migozāram, Mass says mizāram.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "pushidan",
+       "variant": "pushidan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "pushidan",
+       "variant": "pushidan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "gozashtan",
+       "variant": "gozashtan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "gozashtan",
+       "variant": "gozashtan",
+       "tense": "present",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "gozashtan",
+       "variant": "gozashtan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "pushidan",
+       "variant": "pushidan",
+       "tense": "past",
+       "person": 2
+      },
+      {
+       "type": "mc",
+       "prompt": "“Maybe he’ll come” is…",
+       "options": [
+        {
+         "fa": "شاید بیاد",
+         "tr": "shāyad biyād"
+        },
+        {
+         "fa": "شاید میاد",
+         "tr": "shāyad miyād"
+        },
+        {
+         "fa": "شاید اومد",
+         "tr": "shāyad umad"
+        },
+        {
+         "fa": "بیاد شاید",
+         "tr": "biyād shāyad"
+        }
+       ],
+       "answer": 0,
+       "explain": "After shāyad, the subjunctive: biyād. (Shāyad umad is “maybe he came.”)"
+      },
+      {
+       "type": "mc",
+       "prompt": "“Let me see” is…",
+       "options": [
+        {
+         "fa": "بذار ببینم",
+         "tr": "bezār bebinam"
+        },
+        {
+         "fa": "بذار می‌بینم",
+         "tr": "bezār mibinam"
+        },
+        {
+         "fa": "ببین بذارم",
+         "tr": "bebin bezāram"
+        },
+        {
+         "fa": "بذارم ببینم",
+         "tr": "bezāram bebinam"
+        }
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Ear gym: plans, contracted",
+     "minutes": 4,
+     "instruction": "Plans come out fast, and the textbook forms you might read are a mouthful longer than what Mass says. Train your ear on both.",
+     "rules": [
+      {
+       "name": "the subjunctive shrinks too",
+       "text": "Everything you learned about spoken verbs carries over: -avam drops to -am, h drops out, ān turns to un.",
+       "examples": [
+        [
+         {
+          "fa": "می‌خواهم بروم",
+          "tr": "mikhāham beravam",
+          "en": "I want to go (written)",
+          "audio": "audio/tts/62aeeafa90c4.mp3"
+         },
+         {
+          "fa": "می‌خوام برم",
+          "tr": "mikhām beram",
+          "en": "I want to go (spoken)",
+          "audio": "audio/tts/4d044b51a652.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "باید بیایی",
+          "tr": "bāyad biyāyi",
+          "en": "you have to come (written)",
+          "audio": "audio/tts/9ef59f52fb55.mp3"
+         },
+         {
+          "fa": "باید بیای",
+          "tr": "bāyad biyāy",
+          "en": "you have to come (spoken)",
+          "audio": "audio/tts/345e122bf420.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "برویم",
+          "tr": "beravim",
+          "en": "let’s go (written)",
+          "audio": "audio/tts/a2d8440c3f1c.mp3"
+         },
+         {
+          "fa": "بریم",
+          "tr": "berim",
+          "en": "let’s go (spoken)",
+          "audio": "audio/tts/4eab076ea4eb.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "نمی‌توانم بمانم",
+          "tr": "nemitavānam bemānam",
+          "en": "I can’t stay (written)",
+          "audio": "audio/tts/254fa034ca8d.mp3"
+         },
+         {
+          "fa": "نمی‌تونم بمونم",
+          "tr": "nemitunam bemunam",
+          "en": "I can’t stay (spoken)",
+          "audio": "audio/tts/6119f4c27125.mp3"
+         }
+        ]
+       ]
+      },
+      {
+       "name": "bezār: let me",
+       "text": "The command of gozāshtan loses its middle: begozār becomes bezār. Followed by a subjunctive, it means “let me…”",
+       "examples": [
+        [
+         {
+          "fa": "بگذار ببینم",
+          "tr": "begozār bebinam",
+          "en": "let me see (written)",
+          "audio": "audio/tts/f962cd33088c.mp3"
+         },
+         {
+          "fa": "بذار ببینم",
+          "tr": "bezār bebinam",
+          "en": "let me see (spoken)",
+          "audio": "audio/tts/97ca10b0f27c.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "بگذار فکر کنم",
+          "tr": "begozār fekr konam",
+          "en": "let me think (written)",
+          "audio": "audio/tts/64c999157e3f.mp3"
+         },
+         {
+          "fa": "بذار فکر کنم",
+          "tr": "bezār fekr konam",
+          "en": "let me think (spoken)",
+          "audio": "audio/tts/6c27626c7427.mp3"
+         }
+        ]
+       ]
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "script",
+     "title": "Reading: hamze (ء ئ): the alphabet is done",
+     "minutes": 6,
+     "letters": [
+      {
+       "ch": "ء",
+       "name": "hamze",
+       "sound": "the glottal stop (’), like ع",
+       "forms": {
+        "isolated": "ء"
+       },
+       "connects": false,
+       "tip": "A small hook, written alone at the end of a few Arabic words. It’s the same catch as ع. Most of the time it doesn’t stand on the line but sits on a seat, the next card.",
+       "examples": [
+        {
+         "fa": "شیء",
+         "tr": "shey’",
+         "en": "a thing (formal)",
+         "audio": "audio/tts/d0938efaa944.mp3"
+        },
+        {
+         "fa": "جزء",
+         "tr": "joz’",
+         "en": "a part",
+         "audio": "audio/tts/7fb6c6f8f680.mp3"
+        }
+       ]
+      },
+      {
+       "ch": "ئ",
+       "name": "hamze on a seat",
+       "sound": "the glottal stop (’) in the middle of a word",
+       "forms": {
+        "initial": "ئـ",
+        "medial": "ـئـ",
+        "final": "ـئ",
+        "isolated": "ئ"
+       },
+       "connects": true,
+       "tip": "Hamze sitting on a ye with no dots. It marks a catch between two vowels, mostly in Arabic loans. In quick speech the catch often disappears: mas’ale is said masale.",
+       "examples": [
+        {
+         "fa": "رئیس",
+         "tr": "ra’is",
+         "en": "boss",
+         "audio": "audio/tts/d806a0f88b0b.mp3"
+        },
+        {
+         "fa": "مسئله",
+         "tr": "mas’ale",
+         "en": "a problem, an issue",
+         "audio": "audio/tts/bdbe65f79a4c.mp3"
+        }
+       ]
+      }
+     ],
+     "intro": "Hamze isn’t usually counted as one of the 32 letters; it’s a mark for the glottal stop, the same catch as ع. It stands alone at the end of a few words (ء), or sits on a seat: most often a ye without dots (ئ). You’ll see it in Arabic loans like رئیس (boss) and مسئله (problem). One more sighting: on a final ه it writes the ezafe, خانهٔ ما (khāne-ye mā, our house). With this card, you have every letter. Count them on the dashboard.",
+     "readIt": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "رئیس",
+        "tr": "ra’is",
+        "audio": "audio/tts/72f0e88d640e.mp3"
+       },
+       "options": [
+        "ra’is",
+        "rāz",
+        "rāhat",
+        "ris"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "مسئله",
+        "tr": "mas’ale",
+        "audio": "audio/tts/261a3294ccb7.mp3"
+       },
+       "options": [
+        "mas’ale",
+        "masal",
+        "mesl-e",
+        "mas’ul"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "دوستت دارم معصومه",
+        "tr": "duset dāram ma’sume",
+        "audio": "audio/tts/ea03670b0077.mp3"
+       },
+       "options": [
+        "duset dāram ma’sume",
+        "dust dāram ma’sume",
+        "duset nadāram",
+        "dustam ma’sume"
+       ],
+       "answer": 0,
+       "explain": "The script spells dust-et, friend + you; in speech the first t melts away: duset dāram. Every letter in it is yours now. Say it out loud, then go say it to her."
+      }
+     ],
+     "aside": "You started this course on November 16 unable to read a word. You now know every letter of the Persian alphabet. What’s left is speed, which comes from reading every day, and the short vowels, which come from knowing the words."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 3,
+     "instruction": "“Chi bepusham?” is a real question with a real tune: up on the last syllable. Copy Mass.",
+     "lines": [
+      {
+       "fa": "امشب چی بپوشم؟",
+       "tr": "emshab chi bepusham?",
+       "en": "What should I wear tonight?",
+       "audio": "audio/tts/ba2123d46525.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس یه چیزِ ساده بپوش. شاید شلوار جین؟",
+       "tr": "pas ye chiz-e sāde bepush. shāyad shalvār jin?",
+       "en": "Then wear something simple. Maybe jeans?",
+       "audio": "audio/tts/5c9e362c331c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "بذار فکر کنم… کفشامو کجا گذاشتم؟",
+       "tr": "bezār fekr konam… kafshāmo kojā gozāshtam?",
+       "en": "Let me think… where did I put my shoes?",
+       "audio": "audio/tts/a238ad6cfcb3.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "تو همیشه عجله داری!",
+       "tr": "to hamishe ajale dāri!",
+       "en": "You’re always in a hurry!",
+       "audio": "audio/tts/3d3e9d5799d8.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 3 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "امشب چی بپوشم؟",
+        "tr": "emshab chi bepusham?",
+        "en": "What should I wear tonight?",
+        "audio": "audio/tts/ba2123d46525.mp3"
+       },
+       "options": [
+        "What should I wear tonight?",
+        "What did you wear tonight?",
+        "What are you wearing tonight?",
+        "Where should I go tonight?"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "conj",
+       "verb": "pushidan",
+       "variant": "pushidan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "gozashtan",
+       "variant": "gozashtan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Mass is deciding. She says:",
+       "options": [
+        "Let me think…",
+        "Let me see…",
+        "I don’t feel like it…",
+        "Maybe…"
+       ],
+       "answer": 0,
+       "item": {
+        "fa": "بذار فکر کنم…",
+        "tr": "bezār fekr konam…",
+        "audio": "audio/tts/8a52c132f656.mp3"
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "“Wear something simple” is…",
+       "options": [
+        {
+         "fa": "یه چیزِ ساده بپوش",
+         "tr": "ye chiz-e sāde bepush"
+        },
+        {
+         "fa": "یه چیزِ رسمی بپوش",
+         "tr": "ye chiz-e rasmi bepush"
+        },
+        {
+         "fa": "یه چیزِ ساده پوشیدم",
+         "tr": "ye chiz-e sāde pushidam"
+        },
+        {
+         "fa": "ساده نپوش",
+         "tr": "sāde napush"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "رسمی",
+        "tr": "rasmi",
+        "en": "formal",
+        "audio": "audio/tts/0e44b5f3ece3.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "رئیس",
+        "tr": "ra’is",
+        "audio": "audio/tts/72f0e88d640e.mp3"
+       },
+       "options": [
+        "ra’is",
+        "rāz",
+        "rāhat",
+        "ris"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "Maybe we’ll go to the movies.",
+       "tiles": [
+        {
+         "fa": "شاید",
+         "tr": "shāyad"
+        },
+        {
+         "fa": "سینما",
+         "tr": "sinemā"
+        },
+        {
+         "fa": "بریم",
+         "tr": "berim"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Write ء and ئ five times each. Write رئیس and مسئله with phonetics and meaning.",
+      "Write the whole alphabet from memory, in order, on one page. Date the page. It’s a milestone.",
+      "Write five “should I…?” questions in phonetics: chi bepusham?, kojā beram?, chi bokhoram?…",
+      "Write three “let me…” sentences and three “maybe…” sentences in phonetics."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Getting ready",
+     "openers": [
+      {
+       "fa": "چی بپوشم؟",
+       "tr": "chi bepusham?",
+       "en": "What should I wear?",
+       "audio": "audio/tts/aae2e6d5dd4e.mp3"
+      },
+      {
+       "fa": "کلیدا رو کجا گذاشتی؟",
+       "tr": "kelidā ro kojā gozāshti?",
+       "en": "Where did you put the keys?",
+       "audio": "audio/tts/185266e2eae3.mp3"
+      },
+      {
+       "fa": "شاید دیر برسیم.",
+       "tr": "shāyad dir beresim.",
+       "en": "Maybe we’ll be late.",
+       "audio": "audio/tts/ddaf1fa46de5.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "بپوشم",
+       "tr": "bepusham"
+      },
+      {
+       "fa": "بذار ببینم",
+       "tr": "bezār bebinam"
+      },
+      {
+       "fa": "بذار فکر کنم",
+       "tr": "bezār fekr konam"
+      },
+      {
+       "fa": "شاید",
+       "tr": "shāyad"
+      },
+      {
+       "fa": "دمِ در",
+       "tr": "dam-e dar"
+      }
+     ],
+     "massNote": "Sam has learned “should I…?” and “let me…”. Next time you’re getting ready to go out, make him help you choose in Farsi."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": {
+    "fa": "جاسوس",
+    "tr": "jāsus",
+    "en": "The spy",
+    "audio": "audio/tts/f946468679c0.mp3"
+   },
+   "subtitle": "Story day: come and be in the subjunctive, gossip kit part 4, and Sepehri in the rain",
+   "objective": "Follow the fourth story, plot in the subjunctive, and read two modern lines of Sepehri built on bāyad.",
+   "newWordIds": [
+    1068,
+    1069,
+    1070,
+    1071
+   ],
+   "reviewWordIds": [
+    79,
+    371,
+    595
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 8,
+     "instruction": "Mixed: this week and older words."
+    },
+    {
+     "type": "story",
+     "title": "Story, episode 4: The spy",
+     "minutes": 6,
+     "audio": "audio/tts/scene_b3f6a44337b1.mp3",
+     "instruction": "The neighbor, his mother, and the pretty young woman from episode 3. Now they’re going out, and Mass has plans of her own. Listen to the whole episode before reading.",
+     "lines": [
+      {
+       "fa": "پنج‌شنبه عصره. سام و معصومه تو بالکن‌ان.",
+       "tr": "panjshanbe asre. sām-o ma’sume tu bālkon-an.",
+       "en": "It’s Thursday afternoon. Sam and Massoumeh are on the balcony.",
+       "audio": "audio/tts/0853bce254d9.mp3"
+      },
+      {
+       "fa": "ببین! همسایه و اون خانومه دارن می‌رن.",
+       "tr": "bebin! hamsāye-o un khānume dāran miran.",
+       "en": "Look! The neighbor and that woman are leaving.",
+       "audio": "audio/tts/ef8d79023830.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "کجا می‌خوان برن؟",
+       "tr": "kojā mikhān beran?",
+       "en": "Where do they want to go?",
+       "audio": "audio/tts/9e0b04ae0fe2.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نمی‌دونم. ولی می‌خوام بدونم!",
+       "tr": "nemidunam. vali mikhām bedunam!",
+       "en": "I don’t know. But I want to know!",
+       "audio": "audio/tts/8a4864d17d5a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "معصومه، تو جاسوسی!",
+       "tr": "ma’sume, to jāsusi!",
+       "en": "Massoumeh, you’re a spy!",
+       "audio": "audio/tts/8c6c60891e33.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "بذار ببینم… کی می‌رونه؟ خانومه!",
+       "tr": "bezār bebinam… ki mirune? khānume!",
+       "en": "Let me see… who’s driving? The woman!",
+       "audio": "audio/tts/7b7c1a419d9c.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "خب که چی؟",
+       "tr": "khob ke chi?",
+       "en": "So what?",
+       "audio": "audio/tts/192e005f160c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هیچی. شاید برن همون رستورانِ ما.",
+       "tr": "hichi. shāyad beran hamun resturān-e mā.",
+       "en": "Nothing. Maybe they’re going to our restaurant, the same one.",
+       "audio": "audio/tts/a1126594e9ad.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نباید دنبالشون بریم!",
+       "tr": "nabāyad donbāleshun berim!",
+       "en": "We must not follow them!",
+       "audio": "audio/tts/0e4af8885892.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "باشه، باشه. ولی باید به مامانش بگم.",
+       "tr": "bāshe, bāshe. vali bāyad be māmānesh begam.",
+       "en": "Okay, okay. But I have to tell his mother.",
+       "audio": "audio/tts/f60011f6021f.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نه! بیا بریم تو. شام بخوریم.",
+       "tr": "na! biyā berim tu. shām bokhorim.",
+       "en": "No! Come on, let’s go inside. Let’s eat dinner.",
+       "audio": "audio/tts/9e3d50f6c2e1.mp3",
+       "speaker": "Sam"
+      }
+     ],
+     "questions": [
+      {
+       "type": "mc",
+       "prompt": "Who is driving the neighbor’s car?",
+       "options": [
+        "the young woman",
+        "the neighbor",
+        "his mother",
+        "Sam"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What does Mass want?",
+       "options": [
+        "to know where they’re going",
+        "to go to the movies",
+        "to drive",
+        "to stay home"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What does Sam suggest instead?",
+       "options": [
+        {
+         "fa": "بیا بریم تو. شام بخوریم.",
+         "tr": "biyā berim tu. shām bokhorim."
+        },
+        {
+         "fa": "بریم ببینیم!",
+         "tr": "berim bebinim!"
+        },
+        {
+         "fa": "باید به مامانش بگم.",
+         "tr": "bāyad be māmānesh begam."
+        },
+        {
+         "fa": "بذار ببینم.",
+         "tr": "bezār bebinam."
+        }
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 2,
+     "instruction": "Four words for a spy and her skeptical husband."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: come and be, in the subjunctive",
+     "minutes": 8,
+     "verbs": [
+      "amadan",
+      "budan"
+     ],
+     "intro": "The two subjunctives that don’t follow the be- rule. <b>āmadan</b> (come) takes bi-, like its command biyā: <b>biyām</b>, biyāy, <b>biyād</b>. You heard it on Day 1: bāyad biyāy, you have to come. <b>budan</b> (be) switches to its command stem, <b>bāsh</b>, with no prefix at all: <b>khub bāsham</b>, (that) I be well. Now you can decode the greeting from Chapter 2: <b>khaste nabāshi</b> is the negative subjunctive, “may you not be tired.” Persian blessings are wishes, and wishes take the subjunctive: <b>khosh bāshi</b>, be happy; <b>salāmat bāshi</b>, be well.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "amadan",
+       "variant": "amadan",
+       "tense": "subjunctive",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "amadan",
+       "variant": "amadan",
+       "tense": "subjunctive",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "amadan",
+       "variant": "amadan",
+       "tense": "neg_subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "budan",
+       "variant": "budan_khub",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "budan",
+       "variant": "budan_khaste",
+       "tense": "neg_subjunctive",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "budan",
+       "variant": "budan_khoshhal",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "mc",
+       "prompt": "“Khaste nabāshi” literally means…",
+       "options": [
+        "may you not be tired",
+        "you’re not tired",
+        "don’t get tired",
+        "I’m not tired"
+       ],
+       "answer": 0,
+       "explain": "na- + bāsh + -i: the negative subjunctive, for “you.” A wish."
+      },
+      {
+       "type": "mc",
+       "prompt": "“Maybe they’ll come” is…",
+       "options": [
+        {
+         "fa": "شاید بیان",
+         "tr": "shāyad biyān"
+        },
+        {
+         "fa": "شاید میان",
+         "tr": "shāyad miyān"
+        },
+        {
+         "fa": "شاید برن",
+         "tr": "shāyad beran"
+        },
+        {
+         "fa": "شاید باشن",
+         "tr": "shāyad bāshan"
+        }
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "gossip",
+     "title": "Gossip kit, part 4",
+     "minutes": 3,
+     "intro": "Parts 1 to 3 were about what happened. Part 4 is about what you’re going to do about it, so it runs on the subjunctive.",
+     "phrases": [
+      {
+       "fa": "بذار ببینم!",
+       "tr": "bezār bebinam!",
+       "en": "Let me see!",
+       "audio": "audio/tts/f792830de1e3.mp3"
+      },
+      {
+       "fa": "می‌خوای بدونی؟",
+       "tr": "mikhāy beduni?",
+       "en": "Do you want to know?",
+       "audio": "audio/tts/651868b37c16.mp3"
+      },
+      {
+       "fa": "باید بهت بگم…",
+       "tr": "bāyad behet begam…",
+       "en": "I have to tell you…",
+       "audio": "audio/tts/4d6e9055a52c.mp3"
+      },
+      {
+       "fa": "نمی‌خوام بگم، ولی…",
+       "tr": "nemikhām begam, vali…",
+       "en": "I don’t want to say, but…",
+       "audio": "audio/tts/5b29ac35e5c2.mp3"
+      },
+      {
+       "fa": "شاید بدونه.",
+       "tr": "shāyad bedune.",
+       "en": "Maybe she knows.",
+       "audio": "audio/tts/46342dab95d5.mp3"
+      },
+      {
+       "fa": "نباید بفهمه!",
+       "tr": "nabāyad befahme!",
+       "en": "He mustn’t find out!",
+       "audio": "audio/tts/1bb0ffe8e26e.mp3"
+      },
+      {
+       "fa": "بریم ببینیم!",
+       "tr": "berim bebinim!",
+       "en": "Let’s go see!",
+       "audio": "audio/tts/2eeda358b3e5.mp3"
+      },
+      {
+       "fa": "به کسی نگی!",
+       "tr": "be kasi nagi!",
+       "en": "Don’t you tell anyone!",
+       "audio": "audio/tts/21c0450e323f.mp3"
+      }
+     ],
+     "proverb": {
+      "fa": "تا نباشد چیزکی، مردم نگویند چیزها",
+      "tr": "tā nabāshad chizaki, mardom naguyand chizhā",
+      "en": "Unless there’s a little something, people don’t say big things. (Where there’s smoke, there’s fire.)",
+      "audio": "audio/tts/afca93eb9774.mp3"
+     },
+     "tip": "The proverb is in the written subjunctive: nabāshad, naguyand. Mass would quote it that way too; proverbs keep their old clothes."
+    },
+    {
+     "type": "verse",
+     "title": "Sepehri in the rain",
+     "minutes": 4,
+     "poet": "Sohrab Sepehri of Kashan, 20th century",
+     "lines": [
+      {
+       "fa": "چترها را باید بست",
+       "tr": "chatrhā rā bāyad bast",
+       "en": "We should close the umbrellas,",
+       "audio": "audio/tts/5168cf130fca.mp3"
+      },
+      {
+       "fa": "زیر باران باید رفت",
+       "tr": "zir-e bārān bāyad raft",
+       "en": "we should go out under the rain.",
+       "audio": "audio/tts/7a1bd475dcbf.mp3"
+      }
+     ],
+     "gloss": [
+      {
+       "fa": "چتر",
+       "tr": "chatr",
+       "en": "umbrella"
+      },
+      {
+       "fa": "ها",
+       "tr": "-hā",
+       "en": "plural"
+      },
+      {
+       "fa": "را",
+       "tr": "rā",
+       "en": "object marker (Mass says ro)"
+      },
+      {
+       "fa": "باید",
+       "tr": "bāyad",
+       "en": "must, should"
+      },
+      {
+       "fa": "بست",
+       "tr": "bast",
+       "en": "close (short form of bastan)"
+      },
+      {
+       "fa": "زیرِ",
+       "tr": "zir-e",
+       "en": "under"
+      },
+      {
+       "fa": "باران",
+       "tr": "bārān",
+       "en": "rain (Mass says bārun)"
+      },
+      {
+       "fa": "رفت",
+       "tr": "raft",
+       "en": "go (short form of raftan)"
+      }
+     ],
+     "note": "Sohrab Sepehri (1928–1980) was a painter as well as a poet, and these lines come from his long poem “The Sound of Water’s Footsteps.” Look at the grammar. After bāyad, Mass uses the subjunctive with a person: bāyad berim, we have to go. Written Persian can instead use a short form, the bare past stem, for “one must”: bāyad raft, one must go. Same bāyad, two grammars. Sepehri’s version belongs to no one in particular, which is why it sounds like advice to everyone."
+    },
+    {
+     "type": "roots",
+     "title": "Word stories: -dān, the holder",
+     "minutes": 3,
+     "intro": "-dān means a container: the thing that holds something. In speech, ān → un as always, so the kitchen is full of -duns. (It’s unrelated to dān-, know, from dunestan: two words that happen to look alike.)",
+     "items": [
+      {
+       "word": {
+        "fa": "نمکدون",
+        "tr": "namakdun",
+        "en": "saltshaker",
+        "audio": "audio/tts/9e67dfe80708.mp3"
+       },
+       "parts": [
+        {
+         "fa": "نمک",
+         "tr": "namak",
+         "en": "salt"
+        },
+        {
+         "fa": "دون",
+         "tr": "dun",
+         "en": "holder"
+        }
+       ],
+       "story": "The salt holder. Written namakdān."
+      },
+      {
+       "word": {
+        "fa": "قندون",
+        "tr": "ghandun",
+        "en": "sugar bowl",
+        "audio": "audio/tts/cfa4d5213bd1.mp3"
+       },
+       "parts": [
+        {
+         "fa": "قند",
+         "tr": "ghand",
+         "en": "sugar cube"
+        },
+        {
+         "fa": "دون",
+         "tr": "dun",
+         "en": "holder"
+        }
+       ],
+       "story": "The sugar-cube holder, on every Iranian tea tray."
+      },
+      {
+       "word": {
+        "fa": "گلدون",
+        "tr": "goldun",
+        "en": "vase",
+        "audio": "audio/tts/0bdf1d6d0fd5.mp3"
+       },
+       "parts": [
+        {
+         "fa": "گل",
+         "tr": "gol",
+         "en": "flower"
+        },
+        {
+         "fa": "دون",
+         "tr": "dun",
+         "en": "holder"
+        }
+       ],
+       "story": "The flower holder. You knew this one from Mango."
+      },
+      {
+       "word": {
+        "fa": "آشغالدونی",
+        "tr": "āshghālduni",
+        "en": "trash can",
+        "audio": "audio/tts/4ea745788ad0.mp3"
+       },
+       "parts": [
+        {
+         "fa": "آشغال",
+         "tr": "āshghāl",
+         "en": "trash"
+        },
+        {
+         "fa": "دون",
+         "tr": "dun",
+         "en": "holder"
+        },
+        {
+         "fa": "ی",
+         "tr": "-i"
+        }
+       ],
+       "story": "The trash holder."
+      },
+      {
+       "word": {
+        "fa": "چمدون",
+        "tr": "chamedun",
+        "en": "suitcase",
+        "audio": "audio/tts/16acae35f78a.mp3"
+       },
+       "parts": [
+        {
+         "fa": "جامه",
+         "tr": "jāme",
+         "en": "clothes (old word)"
+        },
+        {
+         "fa": "دون",
+         "tr": "dun",
+         "en": "holder"
+        }
+       ],
+       "story": "The clothes holder, worn down from jāme-dān over centuries. Russian borrowed it as chemodan."
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 4 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "conj",
+       "verb": "amadan",
+       "variant": "amadan",
+       "tense": "subjunctive",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "budan",
+       "variant": "budan_khaste",
+       "tense": "neg_subjunctive",
+       "person": 1
+      },
+      {
+       "type": "mc",
+       "prompt": "Whisper “He mustn’t find out!”",
+       "options": [
+        {
+         "fa": "نباید بفهمه!",
+         "tr": "nabāyad befahme!"
+        },
+        {
+         "fa": "نفهمید!",
+         "tr": "nafahmid!"
+        },
+        {
+         "fa": "باید بفهمه!",
+         "tr": "bāyad befahme!"
+        },
+        {
+         "fa": "نمی‌فهمه!",
+         "tr": "nemifahme!"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "می‌خوای بدونی؟",
+        "tr": "mikhāy beduni?",
+        "en": "Do you want to know?",
+        "audio": "audio/tts/651868b37c16.mp3"
+       },
+       "options": [
+        "Do you want to know?",
+        "Do you know?",
+        "Did you know?",
+        "Do you want to go?"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خسته نباشی",
+        "tr": "khaste nabāshi",
+        "audio": "audio/tts/e7e4ccdc8f26.mp3"
+       },
+       "options": [
+        "khaste nabāshi",
+        "khaste-am",
+        "khosh bāshi",
+        "khaste nisti"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "In Sepehri’s line, Mass would say “bāyad bārun…”",
+       "options": [
+        {
+         "fa": "بریم",
+         "tr": "berim"
+        },
+        {
+         "fa": "رفتیم",
+         "tr": "raftim"
+        },
+        {
+         "fa": "می‌ریم",
+         "tr": "mirim"
+        },
+        {
+         "fa": "رفت",
+         "tr": "raft"
+        }
+       ],
+       "answer": 0,
+       "explain": "In speech, bāyad + subjunctive with a person: bāyad berim."
+      },
+      {
+       "type": "build",
+       "en": "Maybe they’re going to the same restaurant.",
+       "tiles": [
+        {
+         "fa": "شاید",
+         "tr": "shāyad"
+        },
+        {
+         "fa": "همون رستوران",
+         "tr": "hamun resturān"
+        },
+        {
+         "fa": "برن",
+         "tr": "beran"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Copy Sepehri’s two lines in script and phonetics. You can read every letter now. Under them, write Mass’s version: bāyad chatrā ro bebandim, bāyad berim zir-e bārun.",
+      "Add the -dān family to “Word stories,” with the spoken -dun beside each.",
+      "Write gossip kit part 4 in phonetics. Mark three for this weekend.",
+      "Write three blessings in phonetics with what they literally mean: khaste nabāshi, khosh bāshi, salāmat bāshi."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "What should we do about it?",
+     "openers": [
+      {
+       "fa": "می‌خوای بدونی؟",
+       "tr": "mikhāy beduni?",
+       "en": "Do you want to know?",
+       "audio": "audio/tts/651868b37c16.mp3"
+      },
+      {
+       "fa": "چی کار کنیم؟",
+       "tr": "chi kār konim?",
+       "en": "What should we do?",
+       "audio": "audio/tts/76334e80b7ab.mp3"
+      },
+      {
+       "fa": "نباید بفهمه!",
+       "tr": "nabāyad befahme!",
+       "en": "He mustn’t find out!",
+       "audio": "audio/tts/1bb0ffe8e26e.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "بذار ببینم",
+       "tr": "bezār bebinam"
+      },
+      {
+       "fa": "باید بهت بگم",
+       "tr": "bāyad behet begam"
+      },
+      {
+       "fa": "شاید",
+       "tr": "shāyad"
+      },
+      {
+       "fa": "خب که چی؟",
+       "tr": "khob ke chi?"
+      },
+      {
+       "fa": "هیچی",
+       "tr": "hichi"
+      }
+     ],
+     "massNote": "Sam has learned to plot in the subjunctive. Invent a harmless secret plan together, a surprise for the girls or a gift for someone, entirely in Farsi."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": {
+    "fa": "الفبا",
+    "tr": "alefbā",
+    "en": "The whole alphabet",
+    "audio": "audio/tts/d9fbf8ecd589.mp3"
+   },
+   "subtitle": "Review day: every letter, the subjunctive everywhere, and the -ande family",
+   "objective": "Read secret messages with all 32 letters, conjugate the subjunctive on demand, and plan next weekend with Mass.",
+   "newWordIds": [],
+   "reviewWordIds": [
+    697,
+    481
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: the whole week",
+     "minutes": 3,
+     "count": 10,
+     "chapterOnly": true,
+     "instruction": "Ten words from this chapter, shuffled."
+    },
+    {
+     "type": "earmix",
+     "title": "Ear gym: mixed review",
+     "minutes": 4,
+     "instruction": "mi- against be-, and h against nothing, shuffled together.",
+     "rounds": 10
+    },
+    {
+     "type": "verbgym",
+     "title": "Verb gym: the subjunctive, everywhere",
+     "minutes": 8,
+     "count": 16,
+     "verbs": [
+      "rundan",
+      "mundan",
+      "pushidan",
+      "gozashtan",
+      "raftan",
+      "kardan",
+      "amadan",
+      "budan",
+      "khordan",
+      "goftan",
+      "kharidan"
+     ],
+     "instruction": "This week’s verbs plus old friends, with the subjunctive in the mix now. Watch for bi- on biyām and bāsh- on budan."
+    },
+    {
+     "type": "secret",
+     "title": "Secret messages: all 32 letters",
+     "minutes": 5,
+     "instruction": "There’s no letter left that you haven’t learned. Read each one out loud, then tap to check. Read the second one to Mass tonight, from the screen or from your notebook.",
+     "items": [
+      {
+       "fa": "سلام عزیزم!",
+       "tr": "salām azizam!",
+       "en": "Hello, my dear!",
+       "audio": "audio/tts/be73e4cefd62.mp3"
+      },
+      {
+       "fa": "دوستت دارم، معصومه",
+       "tr": "duset dāram, ma’sume",
+       "en": "I love you, Massoumeh",
+       "audio": "audio/tts/8d877cc37b18.mp3"
+      },
+      {
+       "fa": "حالت چطوره؟",
+       "tr": "hālet chetore?",
+       "en": "How are you?",
+       "audio": "audio/tts/c7017fdc3a8d.mp3"
+      },
+      {
+       "fa": "خسته نباشی!",
+       "tr": "khaste nabāshi!",
+       "en": "Welcome home! (may you not be tired)",
+       "audio": "audio/tts/d2cc01e05853.mp3"
+      },
+      {
+       "fa": "آخرِ هفته چی کار کنیم؟",
+       "tr": "ākhar-e hafte chi kār konim?",
+       "en": "What should we do this weekend?",
+       "audio": "audio/tts/28e3939c86d5.mp3"
+      },
+      {
+       "fa": "بریم سینما؟",
+       "tr": "berim sinemā?",
+       "en": "Shall we go to the movies?",
+       "audio": "audio/tts/ba1c275e909f.mp3"
+      },
+      {
+       "fa": "خیلی خوش گذشت!",
+       "tr": "kheyli khosh gozasht!",
+       "en": "We had a great time!",
+       "audio": "audio/tts/0a6eba8823ff.mp3"
+      },
+      {
+       "fa": "شب یلدا مبارک!",
+       "tr": "shab-e yaldā mobārak!",
+       "en": "Happy Yalda night!",
+       "audio": "audio/tts/2dd3524ac836.mp3"
+      }
+     ]
+    },
+    {
+     "type": "roots",
+     "title": "Word stories: -ande, the one who does",
+     "minutes": 4,
+     "intro": "Present stem + -ande = the person (or thing) that does it. You can make one from almost any verb you know.",
+     "items": [
+      {
+       "word": {
+        "fa": "نویسنده",
+        "tr": "nevisande",
+        "en": "writer",
+        "audio": "audio/tts/4f5aa9a4e474.mp3"
+       },
+       "parts": [
+        {
+         "fa": "نویس",
+         "tr": "nevis",
+         "en": "write (present stem of neveshtan)"
+        },
+        {
+         "fa": "ـنده",
+         "tr": "-ande",
+         "en": "one who"
+        }
+       ],
+       "story": "The one who writes. That’s you."
+      },
+      {
+       "word": {
+        "fa": "راننده",
+        "tr": "rānande",
+        "en": "driver",
+        "audio": "audio/tts/6467a953f156.mp3"
+       },
+       "parts": [
+        {
+         "fa": "ران",
+         "tr": "rān",
+         "en": "drive (written stem of rundan)"
+        },
+        {
+         "fa": "ـنده",
+         "tr": "-ande",
+         "en": "one who"
+        }
+       ],
+       "story": "The one who drives. Note it keeps the written ā: nobody says runande."
+      },
+      {
+       "word": {
+        "fa": "خواننده",
+        "tr": "khānande",
+        "en": "singer; reader",
+        "audio": "audio/tts/3e8e71dc16f7.mp3"
+       },
+       "parts": [
+        {
+         "fa": "خوان",
+         "tr": "khān",
+         "en": "read, sing (stem of khundan)"
+        },
+        {
+         "fa": "ـنده",
+         "tr": "-ande",
+         "en": "one who"
+        }
+       ],
+       "story": "Reading aloud and singing were once the same act, so one word covers both."
+      },
+      {
+       "word": {
+        "fa": "بیننده",
+        "tr": "binande",
+        "en": "viewer",
+        "audio": "audio/tts/239bade24ee2.mp3"
+       },
+       "parts": [
+        {
+         "fa": "بین",
+         "tr": "bin",
+         "en": "see"
+        },
+        {
+         "fa": "ـنده",
+         "tr": "-ande",
+         "en": "one who"
+        }
+       ],
+       "story": "The one who sees: a TV viewer. The bin of durbin again."
+      },
+      {
+       "word": {
+        "fa": "آینده",
+        "tr": "āyande",
+        "en": "the future",
+        "audio": "audio/tts/561ddb8b3b9f.mp3"
+       },
+       "parts": [
+        {
+         "fa": "آی",
+         "tr": "āy",
+         "en": "come (written stem of āmadan)"
+        },
+        {
+         "fa": "ـنده",
+         "tr": "-ande",
+         "en": "that which"
+        }
+       ],
+       "story": "That which is coming. Persian’s word for the future is “the coming one.”"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Chapter 4 check",
+     "minutes": 5,
+     "questions": [
+      {
+       "type": "conj",
+       "verb": "raftan",
+       "variant": "raftan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "kardan",
+       "variant": "kardan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "rundan",
+       "variant": "rundan",
+       "tense": "subjunctive",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "mundan",
+       "variant": "mundan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "pushidan",
+       "variant": "pushidan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "gozashtan",
+       "variant": "gozashtan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "amadan",
+       "variant": "amadan",
+       "tense": "subjunctive",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "budan",
+       "variant": "budan_khaste",
+       "tense": "neg_subjunctive",
+       "person": 1
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "شنبه باید بریم خرید، یکشنبه می‌خوام بمونم خونه",
+        "tr": "shanbe bāyad berim kharid, yekshanbe mikhām bemunam khune",
+        "en": "Saturday we have to go shopping; Sunday I want to stay home.",
+        "audio": "audio/tts/98e93856b1d2.mp3"
+       },
+       "options": [
+        "Saturday we have to go shopping; Sunday I want to stay home.",
+        "Saturday we went shopping; Sunday I stayed home.",
+        "Saturday I want to go shopping; Sunday we have to stay home.",
+        "We don’t have to go shopping on Saturday."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "دوستت دارم، معصومه",
+        "tr": "duset dāram, ma’sume",
+        "audio": "audio/tts/8d877cc37b18.mp3"
+       },
+       "options": [
+        "duset dāram, ma’sume",
+        "dust dāram, ma’sume",
+        "duset nadāram",
+        "dustam, ma’sume"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "We have to leave at nine.",
+       "tiles": [
+        {
+         "fa": "ساعتِ نه",
+         "tr": "sā’at-e noh"
+        },
+        {
+         "fa": "باید",
+         "tr": "bāyad"
+        },
+        {
+         "fa": "راه بیفتیم",
+         "tr": "rāh biyoftim"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 12,
+     "print": true,
+     "tasks": [
+      "Write the whole alphabet from memory, then the eight secret messages in script with phonetics under each.",
+      "Write a note to Mass in script, three short lines, using only words you know: سلام عزیزم… Leave it where she’ll find it. She can’t read it either, so read it to her.",
+      "One page: the subjunctive of raftan, kardan, āmadan, and budan (khub bāsham), all six persons, from memory.",
+      "Add the -ande family to “Word stories.” Make two of your own from verbs you know (hint: kharidan, didan)."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Next weekend",
+     "openers": [
+      {
+       "fa": "آخرِ هفته‌ی بعد چی کار کنیم؟",
+       "tr": "ākhar-e hafte-ye ba’d chi kār konim?",
+       "en": "What should we do next weekend?",
+       "audio": "audio/tts/1c17d1c23efa.mp3"
+      },
+      {
+       "fa": "یلدا کجا بریم؟",
+       "tr": "yaldā kojā berim?",
+       "en": "Where should we go for Yalda?",
+       "audio": "audio/tts/5765c214f5a0.mp3"
+      },
+      {
+       "fa": "کی باید بیاد؟",
+       "tr": "ki bāyad biyād?",
+       "en": "Who has to come?",
+       "audio": "audio/tts/26848bb1e48e.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "باید",
+       "tr": "bāyad"
+      },
+      {
+       "fa": "شاید",
+       "tr": "shāyad"
+      },
+      {
+       "fa": "می‌خوام",
+       "tr": "mikhām"
+      },
+      {
+       "fa": "بریم!",
+       "tr": "berim!"
+      },
+      {
+       "fa": "بذار ببینم",
+       "tr": "bezār bebinam"
+      }
+     ],
+     "massNote": "Yalda is December 21, the longest night of the year. Plan it with Sam in Farsi: who’s coming, what to eat, and which poems to read. Next week’s chapter is about Yalda."
+    },
+    {
+     "type": "teach",
+     "title": "Teach the girls: what do you want to do?",
+     "game": "Give them a choice of two, every time, in Persian: “pārk yā khune?” They answer with a whole sentence: “mikhām beram pārk!” Accept English nouns at first, but hold out for mikhām.",
+     "items": [
+      {
+       "fa": "چی کار می‌خوای بکنی؟",
+       "tr": "chi kār mikhāy bokoni?",
+       "en": "What do you want to do?",
+       "audio": "audio/tts/d18614199568.mp3"
+      },
+      {
+       "fa": "پارک یا خونه؟",
+       "tr": "pārk yā khune?",
+       "en": "The park or home?",
+       "audio": "audio/tts/caa6533bf3d0.mp3"
+      },
+      {
+       "fa": "می‌خوام برم پارک!",
+       "tr": "mikhām beram pārk!",
+       "en": "I want to go to the park!",
+       "audio": "audio/tts/da21613c0289.mp3"
+      },
+      {
+       "fa": "می‌خوام بازی کنم!",
+       "tr": "mikhām bāzi konam!",
+       "en": "I want to play!",
+       "audio": "audio/tts/0d10526f15fe.mp3"
+      },
+      {
+       "fa": "باید بخوابی!",
+       "tr": "bāyad bekhābi!",
+       "en": "You have to sleep!",
+       "audio": "audio/tts/d144031ec5ab.mp3"
+      }
+     ]
+    },
+    {
+     "type": "massvoice",
+     "title": "Optional: Mass’s voice",
+     "minutes": 0,
+     "instruction": "If Mass is willing, ask her to record these on her phone at her normal speed. Plans at her tempo are the thing to train.",
+     "items": [
+      {
+       "fa": "آخرِ هفته چی کار کنیم؟",
+       "tr": "ākhar-e hafte chi kār konim?",
+       "en": "What should we do this weekend?",
+       "audio": "audio/tts/28e3939c86d5.mp3"
+      },
+      {
+       "fa": "باید بیای!",
+       "tr": "bāyad biyāy!",
+       "en": "You have to come!",
+       "audio": "audio/tts/8efbd9e473b2.mp3"
+      },
+      {
+       "fa": "حالشو ندارم.",
+       "tr": "hālesho nadāram.",
+       "en": "I don’t feel like it.",
+       "audio": "audio/tts/6344efff903c.mp3"
+      },
+      {
+       "fa": "نوبتِ توئه.",
+       "tr": "nowbat-e to-e.",
+       "en": "It’s your turn.",
+       "audio": "audio/tts/2572dd01b2b5.mp3"
+      },
+      {
+       "fa": "چی بپوشم؟",
+       "tr": "chi bepusham?",
+       "en": "What should I wear?",
+       "audio": "audio/tts/4154190a28ab.mp3"
+      },
+      {
+       "fa": "بذار فکر کنم…",
+       "tr": "bezār fekr konam…",
+       "en": "Let me think…",
+       "audio": "audio/tts/4fa8f9d1595d.mp3"
+      },
+      {
+       "fa": "نباید بفهمه!",
+       "tr": "nabāyad befahme!",
+       "en": "He mustn’t find out!",
+       "audio": "audio/tts/583f202bde6c.mp3"
+      },
+      {
+       "fa": "بیا بریم!",
+       "tr": "biyā berim!",
+       "en": "Come on, let’s go!",
+       "audio": "audio/tts/b6a012107714.mp3"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "weekendCards": [
+  {
+   "day": "Saturday",
+   "topic": "Plan Sunday together",
+   "openers": [
+    {
+     "fa": "فردا چی کار کنیم؟",
+     "tr": "fardā chi kār konim?",
+     "en": "What should we do tomorrow?",
+     "audio": "audio/tts/7a03d2c4fa6e.mp3"
+    },
+    {
+     "fa": "کجا بریم؟",
+     "tr": "kojā berim?",
+     "en": "Where should we go?",
+     "audio": "audio/tts/c0e4a1b7ca25.mp3"
+    },
+    {
+     "fa": "کی برونه؟",
+     "tr": "ki berune?",
+     "en": "Who should drive?",
+     "audio": "audio/tts/9c1bd3406089.mp3"
+    }
+   ],
+   "practice": [
+    {
+     "fa": "بریم",
+     "tr": "berim"
+    },
+    {
+     "fa": "بمونیم",
+     "tr": "bemunim"
+    },
+    {
+     "fa": "باید",
+     "tr": "bāyad"
+    },
+    {
+     "fa": "شاید",
+     "tr": "shāyad"
+    },
+    {
+     "fa": "منم",
+     "tr": "manam"
+    }
+   ],
+   "massNote": "Plan tomorrow entirely in Farsi, and let Sam make the final call with a sentence that starts “berim…”."
+  },
+  {
+   "day": "Sunday",
+   "topic": "Gossip walk 4: the plot",
+   "openers": [
+    {
+     "fa": "بذار ببینم!",
+     "tr": "bezār bebinam!",
+     "en": "Let me see!",
+     "audio": "audio/tts/50c3806b24d7.mp3"
+    },
+    {
+     "fa": "می‌خوای بدونی؟",
+     "tr": "mikhāy beduni?",
+     "en": "Do you want to know?",
+     "audio": "audio/tts/843fab5a23e3.mp3"
+    },
+    {
+     "fa": "نباید بفهمه!",
+     "tr": "nabāyad befahme!",
+     "en": "He mustn’t find out!",
+     "audio": "audio/tts/1bb0ffe8e26e.mp3"
+    }
+   ],
+   "practice": [
+    {
+     "fa": "باید بهت بگم",
+     "tr": "bāyad behet begam"
+    },
+    {
+     "fa": "شاید بدونه",
+     "tr": "shāyad bedune"
+    },
+    {
+     "fa": "بریم ببینیم",
+     "tr": "berim bebinim"
+    },
+    {
+     "fa": "خب که چی؟",
+     "tr": "khob ke chi?"
+    }
+   ],
+   "massNote": "Somewhere public, pick a stranger and invent their weekend plans in Farsi, in the subjunctive: “shāyad bekhād bere…” Sam adds one detail each time."
+  }
+ ],
+ "labels": [
+  {
+   "fa": "نمکدون",
+   "tr": "namakdun",
+   "en": "saltshaker",
+   "audio": "audio/tts/9e67dfe80708.mp3"
+  },
+  {
+   "fa": "قندون",
+   "tr": "ghandun",
+   "en": "sugar bowl",
+   "audio": "audio/tts/cfa4d5213bd1.mp3"
+  },
+  {
+   "fa": "گلدون",
+   "tr": "goldun",
+   "en": "vase",
+   "audio": "audio/tts/0bdf1d6d0fd5.mp3"
+  },
+  {
+   "fa": "آشغالدونی",
+   "tr": "āshghālduni",
+   "en": "trash can",
+   "audio": "audio/tts/4ea745788ad0.mp3"
+  },
+  {
+   "fa": "لباس",
+   "tr": "lebās",
+   "en": "clothes (closet)",
+   "audio": "audio/tts/7df5b09c3157.mp3"
+  },
+  {
+   "fa": "چی بپوشم؟",
+   "tr": "chi bepusham?",
+   "en": "what should I wear? (closet mirror)",
+   "audio": "audio/tts/aae2e6d5dd4e.mp3"
+  },
+  {
+   "fa": "کفش",
+   "tr": "kafsh",
+   "en": "shoes (shoe rack)",
+   "audio": "audio/tts/e45fbd57e2f1.mp3"
+  },
+  {
+   "fa": "دمِ در",
+   "tr": "dam-e dar",
+   "en": "by the door (shoe rack)",
+   "audio": "audio/tts/c5a71874864e.mp3"
+  },
+  {
+   "fa": "کمربند!",
+   "tr": "kamarband!",
+   "en": "seatbelt! (car keys)",
+   "audio": "audio/tts/49211cdea107.mp3"
+  },
+  {
+   "fa": "بریم!",
+   "tr": "berim!",
+   "en": "let’s go! (front door)",
+   "audio": "audio/tts/deba148a3ee5.mp3"
+  },
+  {
+   "fa": "باید برم!",
+   "tr": "bāyad beram!",
+   "en": "I have to go! (front door)",
+   "audio": "audio/tts/4ac0509349e1.mp3"
+  },
+  {
+   "fa": "بمون!",
+   "tr": "bemun!",
+   "en": "stay! (guest chair)",
+   "audio": "audio/tts/727c5cbac93b.mp3"
+  },
+  {
+   "fa": "بذار ببینم…",
+   "tr": "bezār bebinam…",
+   "en": "let me see… (window)",
+   "audio": "audio/tts/fc42334c9b74.mp3"
+  },
+  {
+   "fa": "خسته نباشی!",
+   "tr": "khaste nabāshi!",
+   "en": "welcome home! (front door, inside)",
+   "audio": "audio/tts/d2cc01e05853.mp3"
+  },
+  {
+   "fa": "سلام",
+   "tr": "salām",
+   "en": "hello (front door, outside)",
+   "audio": "audio/tts/2b614f1964cf.mp3"
+  },
+  {
+   "fa": "آخرِ هفته",
+   "tr": "ākhar-e hafte",
+   "en": "the weekend (calendar, Sat–Sun)",
+   "audio": "audio/tts/e5353648c4b8.mp3"
+  }
+ ]
+}

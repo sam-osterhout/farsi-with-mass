@@ -1718,6 +1718,8 @@ p.sheet-key[lang="fa"] { font-family: var(--font-persian); font-size: 1.3rem; }
   .cp-tr, .cp-en { display: inline; }
   table.conj tr .conj-cell:nth-child(2)::before { content: 'present'; }
   table.conj tr .conj-cell:nth-child(3)::before { content: 'past'; }
+  table.conj tr .conj-cell:nth-child(4) { grid-column: 1 / -1; }
+  table.conj tr .conj-cell:nth-child(4)::before { content: 'subjunctive'; }
   .conj-imp tr .conj-cell:nth-child(2)::before { content: 'do'; }
   .conj-imp tr .conj-cell:nth-child(3)::before { content: 'don’t'; }
   .conj-cell::before { display: block; font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-light); }

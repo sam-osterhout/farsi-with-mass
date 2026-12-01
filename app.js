@@ -537,11 +537,14 @@
     h += '<div class="verb-switch"><button class="seg' + (!ui.neg ? ' active' : '') + '" data-act="neg" data-key="' + key + '" data-verb="' + vid + '" data-neg="0">Positive</button><button class="seg' + (ui.neg ? ' active' : '') + '" data-act="neg" data-key="' + key + '" data-verb="' + vid + '" data-neg="1">Negative</button></div>';
     const P = state.verbs.persons;
     const pres = ui.neg ? variant.neg_present : variant.present, past = ui.neg ? variant.neg_past : variant.past;
-    h += '<table class="conj"><thead><tr><th></th><th>Present<small>I go · I’m going · I’ll go</small></th><th>Past<small>I went</small></th></tr></thead><tbody>';
+    // The subjunctive column appears once the course reaches it (Chapter 4)
+    const subj = state.chapters[4] && variant.subjunctive && variant.subjunctive.length ? (ui.neg ? variant.neg_subjunctive : variant.subjunctive) : null;
+    h += '<table class="conj' + (subj ? ' conj-3' : '') + '"><thead><tr><th></th><th>Present<small>I go · I’m going · I’ll go</small></th><th>Past<small>I went</small></th>' + (subj ? '<th>Subjunctive<small>(that) I go: mikhām beram</small></th>' : '') + '</tr></thead><tbody>';
     P.forEach((p, i) => {
-      h += '<tr><th class="conj-person"><span lang="fa" dir="rtl">' + esc(p.fa) + '</span><span class="cp-tr">' + esc(p.tr) + '</span><span class="cp-en">' + esc(p.en) + '</span></th>' + conjCell(pres[i]) + conjCell(past[i]) + '</tr>';
+      h += '<tr><th class="conj-person"><span lang="fa" dir="rtl">' + esc(p.fa) + '</span><span class="cp-tr">' + esc(p.tr) + '</span><span class="cp-en">' + esc(p.en) + '</span></th>' + conjCell(pres[i]) + conjCell(past[i]) + (subj ? conjCell(subj[i]) : '') + '</tr>';
     });
     h += '</tbody></table>';
+    if (state.chapters[4] && v.noSubj) h += '<p class="imp-none">' + esc(v.noSubj) + '</p>';
     const imp = variant.imperative;
     if (!imp || !imp.length) return h + '<div class="imp-head">Commands</div><p class="imp-none">' + esc(v.noImp || 'No command form.') + '</p>';
     h += '<div class="imp-head">Commands</div><table class="conj conj-imp"><tbody>';
@@ -559,10 +562,10 @@
     const v = state.verbs.verbs[q.verb], variant = v.variants.find((x) => x.id === q.variant) || v.variants[0];
     const forms = variant[q.tense], target = forms[q.person];
     const pool = forms.filter((f) => f.tr !== target.tr && f.en !== target.en);
-    const other = { present: 'past', past: 'present', neg_present: 'present', neg_past: 'past', imperative: 'present' }[q.tense];
+    const other = { present: 'past', past: 'present', neg_present: 'present', neg_past: 'past', imperative: 'present', subjunctive: 'present', neg_subjunctive: 'neg_present' }[q.tense];
     const swap = other && variant[other] && variant[other][q.person] && variant[other][q.person].tr !== target.tr ? [variant[other][q.person]] : [];
     const distract = shuffle(swap.concat(shuffle(pool).slice(0, 3))).filter((f, i, a) => a.findIndex((x) => x.tr === f.tr) === i).slice(0, 3);
-    const tenseName = { present: 'present', past: 'past', imperative: 'command', neg_present: 'present, negative', neg_past: 'past, negative' }[q.tense];
+    const tenseName = { present: 'present', past: 'past', imperative: 'command', neg_present: 'present, negative', neg_past: 'past, negative', subjunctive: 'subjunctive', neg_subjunctive: 'subjunctive, negative' }[q.tense];
     return { type: 'mc', prompt: 'How do you say <b>“' + esc(target.en) + '”</b>?', promptHtml: true, sub: variant.label.tr + ' (' + variant.label.en + ') · ' + tenseName, options: [target].concat(distract), answer: 0, after: target };
   }
 
@@ -845,7 +848,8 @@
       const vids = (s.verbs || verbsTaught(ctx.ch)).filter((id) => state.verbs.verbs[id]);
       for (let k = 0; k < (s.count || 12); k++) {
         const vid = pick(vids), v = state.verbs.verbs[vid], variant = pick(v.variants);
-        const tense = pick(['present', 'past', 'neg_present', 'neg_past'].concat(variant.imperative.length ? ['imperative'] : []));
+        const subj = ctx.ch >= 4 && variant.subjunctive && variant.subjunctive.length ? ['subjunctive', 'subjunctive', 'neg_subjunctive'] : [];
+        const tense = pick(['present', 'past', 'neg_present', 'neg_past'].concat(variant.imperative.length ? ['imperative'] : [], subj));
         qs.push({ type: 'conj', verb: vid, variant: variant.id, tense, person: Math.floor(Math.random() * (tense === 'imperative' ? 4 : 6)) });
       }
       GEN[ctx.key] = qs;

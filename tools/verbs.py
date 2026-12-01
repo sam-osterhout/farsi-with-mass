@@ -4,7 +4,7 @@ Row format: spoken script | spoken phonetics | written script | written phonetic
 Phonetics markup: {prefix} stem [ending]. Spoken forms were written by Claude
 and haven't been checked by a native speaker; correct them here if Mass says otherwise.
 """
-from content import table, P, SUBJ, voice_scope
+from content import table, P, SUBJ, voice_scope, form, _rows
 
 CH1_VERB_START_VOICE = 'f'
 
@@ -178,6 +178,112 @@ KHORDAN = dict(
 نخور | {na}khor | نخور | {na}khor
 نخورین | {na}khor[in] | نخورید | {na}khor[id]''',
 )
+
+
+# ── Chapter 3: the past in depth ──────────────────────────
+
+def regular(past_fa, past_tr, pres_fa, pres_tr, imp_prefix='be', pres_w=None, pres_wtr=None):
+    """A verb whose spoken and written forms differ only in the 3rd-person endings.
+    past_fa/past_tr: past stem (خرید, kharid). pres_fa/pres_tr: present stem (خر, khar).
+    pres_w/pres_wtr: written present stem when it differs from the spoken one."""
+    pw, pwt = pres_w or pres_fa, pres_wtr or pres_tr
+    ends = [('م', 'am', 'م', 'am'), ('ی', 'i', 'ی', 'i'), ('ه', 'e', 'د', 'ad'),
+            ('یم', 'im', 'یم', 'im'), ('ین', 'in', 'ید', 'id'), ('ن', 'an', 'ند', 'and')]
+    present = '\n'.join(f'می‌{pres_fa}{s} | {{mi}}{pres_tr}[{st}] | می‌{pw}{w} | {{mi}}{pwt}[{wt}]' for s, st, w, wt in ends)
+    past = '\n'.join([
+        f'{past_fa}م | {past_tr}[am] | {past_fa}م | {past_tr}[am]',
+        f'{past_fa}ی | {past_tr}[i] | {past_fa}ی | {past_tr}[i]',
+        f'{past_fa} | {past_tr} | {past_fa} | {past_tr}',
+        f'{past_fa}یم | {past_tr}[im] | {past_fa}یم | {past_tr}[im]',
+        f'{past_fa}ین | {past_tr}[in] | {past_fa}ید | {past_tr}[id]',
+        f'{past_fa}ن | {past_tr}[an] | {past_fa}ند | {past_tr}[and]',
+    ])
+    b = {'be': 'ب', 'bo': 'ب'}[imp_prefix]
+    imp = '\n'.join([
+        f'{b}{pres_fa} | {{{imp_prefix}}}{pres_tr} | {b}{pw} | {{{imp_prefix}}}{pwt}',
+        f'{b}{pres_fa}ین | {{{imp_prefix}}}{pres_tr}[in] | {b}{pw}ید | {{{imp_prefix}}}{pwt}[id]',
+        f'ن{pres_fa} | {{na}}{pres_tr} | ن{pw} | {{na}}{pwt}',
+        f'ن{pres_fa}ین | {{na}}{pres_tr}[in] | ن{pw}ید | {{na}}{pwt}[id]',
+    ])
+    return dict(present=present, past=past, imp=imp)
+
+
+KHARIDAN = regular('خرید', 'kharid', 'خر', 'khar')
+KHABIDAN = regular('خوابید', 'khābid', 'خواب', 'khāb')
+POKHTAN = regular('پخت', 'pokht', 'پز', 'paz')
+GEREFTAN = regular('گرفت', 'gereft', 'گیر', 'gir')
+FAHMIDAN = regular('فهمید', 'fahmid', 'فهم', 'fahm')
+SHENIDAN = regular('شنید', 'shenid', 'شنو', 'shnav', pres_w='شنو', pres_wtr='shenav')
+SHENIDAN['imp'] = '''
+بشنو | {be}shno | بشنو | {be}shenav
+بشنوین | {be}shnav[in] | بشنوید | {be}shenav[id]
+نشنو | {na}shno | نشنو | {na}shenav
+نشنوین | {na}shnav[in] | نشنوید | {na}shenav[id]'''
+
+BARGASHTAN = dict(
+    present='''
+برمی‌گردم | {bar}{mi}gard[am] | برمی‌گردم | {bar}{mi}gard[am]
+برمی‌گردی | {bar}{mi}gard[i] | برمی‌گردی | {bar}{mi}gard[i]
+برمی‌گرده | {bar}{mi}gard[e] | برمی‌گردد | {bar}{mi}gard[ad]
+برمی‌گردیم | {bar}{mi}gard[im] | برمی‌گردیم | {bar}{mi}gard[im]
+برمی‌گردین | {bar}{mi}gard[in] | برمی‌گردید | {bar}{mi}gard[id]
+برمی‌گردن | {bar}{mi}gard[an] | برمی‌گردند | {bar}{mi}gard[and]''',
+    past='''
+برگشتم | {bar}gasht[am] | برگشتم | {bar}gasht[am]
+برگشتی | {bar}gasht[i] | برگشتی | {bar}gasht[i]
+برگشت | {bar}gasht | برگشت | {bar}gasht
+برگشتیم | {bar}gasht[im] | برگشتیم | {bar}gasht[im]
+برگشتین | {bar}gasht[in] | برگشتید | {bar}gasht[id]
+برگشتن | {bar}gasht[an] | برگشتند | {bar}gasht[and]''',
+    imp='''
+برگرد | {bar}gard | برگرد | {bar}gard
+برگردین | {bar}gard[in] | برگردید | {bar}gard[id]
+برنگرد | {bar}{na}gard | برنگرد | {bar}{na}gard
+برنگردین | {bar}{na}gard[in] | برنگردید | {bar}{na}gard[id]''',
+)
+BARGASHTAN_NEG_PRESENT = '''
+برنمی‌گردم | {bar}{nemi}gard[am] | برنمی‌گردم | {bar}{nemi}gard[am]
+برنمی‌گردی | {bar}{nemi}gard[i] | برنمی‌گردی | {bar}{nemi}gard[i]
+برنمی‌گرده | {bar}{nemi}gard[e] | برنمی‌گردد | {bar}{nemi}gard[ad]
+برنمی‌گردیم | {bar}{nemi}gard[im] | برنمی‌گردیم | {bar}{nemi}gard[im]
+برنمی‌گردین | {bar}{nemi}gard[in] | برنمی‌گردید | {bar}{nemi}gard[id]
+برنمی‌گردن | {bar}{nemi}gard[an] | برنمی‌گردند | {bar}{nemi}gard[and]'''
+BARGASHTAN_NEG_PAST = '''
+برنگشتم | {bar}{na}gasht[am] | برنگشتم | {bar}{na}gasht[am]
+برنگشتی | {bar}{na}gasht[i] | برنگشتی | {bar}{na}gasht[i]
+برنگشت | {bar}{na}gasht | برنگشت | {bar}{na}gasht
+برنگشتیم | {bar}{na}gasht[im] | برنگشتیم | {bar}{na}gasht[im]
+برنگشتین | {bar}{na}gasht[in] | برنگشتید | {bar}{na}gasht[id]
+برنگشتن | {bar}{na}gasht[an] | برنگشتند | {bar}{na}gasht[and]'''
+
+AVORDAN = dict(
+    present='''
+میارم | {mi}yār[am] | می‌آورم | {mi}āvar[am]
+میاری | {mi}yār[i] | می‌آوری | {mi}āvar[i]
+میاره | {mi}yār[e] | می‌آورد | {mi}āvar[ad]
+میاریم | {mi}yār[im] | می‌آوریم | {mi}āvar[im]
+میارین | {mi}yār[in] | می‌آورید | {mi}āvar[id]
+میارن | {mi}yār[an] | می‌آورند | {mi}āvar[and]''',
+    past='''
+آوردم | āvord[am] | آوردم | āvard[am]
+آوردی | āvord[i] | آوردی | āvard[i]
+آورد | āvord | آورد | āvard
+آوردیم | āvord[im] | آوردیم | āvard[im]
+آوردین | āvord[in] | آوردید | āvard[id]
+آوردن | āvord[an] | آوردند | āvard[and]''',
+    imp='''
+بیار | {bi}yār | بیاور | {bi}yāvar
+بیارین | {bi}yār[in] | بیاورید | {bi}yāvar[id]
+نیار | {na}yār | نیاور | {na}yāvar
+نیارین | {na}yār[in] | نیاورید | {na}yāvar[id]''',
+)
+AVORDAN_NEG_PAST = '''
+نیاوردم | {na}yāvord[am] | نیاوردم | {na}yāvard[am]
+نیاوردی | {na}yāvord[i] | نیاوردی | {na}yāvard[i]
+نیاورد | {na}yāvord | نیاورد | {na}yāvard
+نیاوردیم | {na}yāvord[im] | نیاوردیم | {na}yāvard[im]
+نیاوردین | {na}yāvord[in] | نیاوردید | {na}yāvard[id]
+نیاوردن | {na}yāvord[an] | نیاوردند | {na}yāvard[and]'''
 
 
 def budan(adj_fa, adj_tr, vowel_final=False):
@@ -430,6 +536,14 @@ def build_verbs():
         verbs = chapter1_verbs()
     with voice_scope():
         verbs.update(chapter2_verbs())
+    with voice_scope():
+        verbs.update(chapter3_verbs())
+    with voice_scope():
+        verbs.update(chapter4_verbs())
+    # Chapter 4 adds the subjunctive to every table, in its own scope after everything else,
+    # so no form that already exists gets a new voice or a new audio name.
+    with voice_scope():
+        add_subjunctives(verbs)
     return verbs
 
 
@@ -522,3 +636,337 @@ def chapter1_verbs():
         },
     }
     return verbs
+
+
+def chapter3_verbs():
+    return {
+        'kharidan': {
+            'inf': P('خریدن', 'kharidan', 'to buy'),
+            'stems': {'past': 'kharid-', 'present': 'khar-'},
+            'irregular': False,
+            'story': 'Buy. A regular verb: cut -an off the infinitive and you have the past stem, kharid. Cut -id and you have the present stem, khar. The past stem is also a noun: kharid is shopping (kharid raftan, to go shopping), and kharidār is a buyer.',
+            'variants': [
+                {'id': 'kharidan', 'label': P('خریدن', 'kharidan', 'to buy'), **table(KHARIDAN, ('buy', 'buys', 'bought'))},
+            ],
+        },
+        'bargashtan': {
+            'inf': P('برگشتن', 'bargashtan', 'to come back, to return'),
+            'stems': {'past': 'bargasht-', 'present': 'bargard-'},
+            'irregular': True,
+            'story': 'Come back. Bar (back, up) + gashtan (to turn): to turn back. The bar stays in front of everything: the mi- and the negative go after it, inside the verb (barmigardam, barnagashtam). Gasht means a stroll or a patrol, and gardesh is an outing. The command drops be-: bargard! (come back!)',
+            'variants': [
+                {'id': 'bargashtan', 'label': P('برگشتن', 'bargashtan', 'to come back'), **table(BARGASHTAN, ('come back', 'comes back', 'came back'), neg_present_spec=BARGASHTAN_NEG_PRESENT, neg_past_spec=BARGASHTAN_NEG_PAST)},
+            ],
+        },
+        'pokhtan': {
+            'inf': P('پختن', 'pokhtan', 'to cook'),
+            'stems': {'past': 'pokht-', 'present': 'paz-'},
+            'irregular': True,
+            'story': 'Cook. Past pokht-, present paz-. The present stem gives you the kitchen: āsh (soup) + paz (cook) is āshpaz, a cook, “a soup-cooker,” and āshpazkhune is “the soup-cooker’s house,” the kitchen. Pokhte (cooked) also means mature, a person who has been through the fire.',
+            'variants': [
+                {'id': 'pokhtan', 'label': P('پختن', 'pokhtan', 'to cook'), **table(POKHTAN, ('cook', 'cooks', 'cooked'))},
+            ],
+        },
+        'avordan': {
+            'inf': P('آوردن', 'āvordan', 'to bring', w='آوردن', wtr='āvardan'),
+            'stems': {'past': 'āvord- (written āvard-)', 'present': 'yār- after mi- and bi- (written āvar-)'},
+            'irregular': True,
+            'story': 'Bring. Ā (toward) + the old root bar (carry): to carry here. Bordan, its twin, is to carry away. Spoken Tehrani squeezes the present hard: written miāvaram becomes miyāram, and the command bi-āvar becomes biyār! (bring it!), which you’ll hear all day in the kitchen. The script stays the same in the past; only the vowel changes: written āvardam, spoken āvordam.',
+            'variants': [
+                {'id': 'avordan', 'label': P('آوردن', 'āvordan', 'to bring'), **table(AVORDAN, ('bring', 'brings', 'brought'), neg_past_spec=AVORDAN_NEG_PAST)},
+            ],
+        },
+        'khabidan': {
+            'inf': P('خوابیدن', 'khābidan', 'to sleep'),
+            'stems': {'past': 'khābid-', 'present': 'khāb-'},
+            'irregular': False,
+            'story': 'Sleep. Regular, with the silent و of khāstan: write khwāb, say khāb. Khāb is both sleep and a dream, so khāb didam (I saw a sleep) means “I had a dream.” The bedroom is otāgh-e khāb, the sleep room, and a sleepyhead is khābālu, “full of sleep.”',
+            'variants': [
+                {'id': 'khabidan', 'label': P('خوابیدن', 'khābidan', 'to sleep'), **table(KHABIDAN, ('sleep', 'sleeps', 'slept'))},
+            ],
+        },
+        'gereftan': {
+            'inf': P('گرفتن', 'gereftan', 'to get, to take'),
+            'stems': {'past': 'gereft-', 'present': 'gir-'},
+            'irregular': True,
+            'story': 'Get, take, catch. The third great Lego verb, after kardan and dādan. Dush gereftan (to take a shower) is everyday; in Chapter 9 you’ll meet a dozen more. Sickness grabs you in Persian: sarmā khordam (I ate cold) is “I caught a cold,” but delam gereft (my heart got caught) is “I got sad.”',
+            'variants': [
+                {'id': 'gereftan', 'label': P('گرفتن', 'gereftan', 'to get'), **table(GEREFTAN, ('get', 'gets', 'got'))},
+                {'id': 'dush_gereftan', 'label': P('دوش گرفتن', 'dush gereftan', 'to take a shower'), **table(GEREFTAN, ('shower', 'showers', 'showered'), prefix=('دوش', 'dush'))},
+            ],
+        },
+        'shenidan': {
+            'inf': P('شنیدن', 'shenidan', 'to hear'),
+            'stems': {'past': 'shenid-', 'present': 'shenav- (spoken: shnav-)'},
+            'irregular': True,
+            'story': 'Hear. Shenidi? (did you hear?) opens half of all gossip. Speech swallows the first vowel of the present stem: written mishenavam, spoken mishnavam. To ask someone to listen, Persians usually say gush kon or gush bede rather than the command of this verb.',
+            'variants': [
+                {'id': 'shenidan', 'label': P('شنیدن', 'shenidan', 'to hear'), **table(SHENIDAN, ('hear', 'hears', 'heard'))},
+            ],
+        },
+        'fahmidan': {
+            'inf': P('فهمیدن', 'fahmidan', 'to understand, to find out'),
+            'stems': {'past': 'fahmid-', 'present': 'fahm-'},
+            'irregular': False,
+            'story': 'Understand, and also find out. Fahmidi? is both “did you get it?” and “did you hear the news?” Nafahmidam (I didn’t understand) is your best friend in conversation with Mass. Careful with the bare negative command: nafahm also means “an idiot,” literally “one who doesn’t understand.”',
+            'variants': [
+                {'id': 'fahmidan', 'label': P('فهمیدن', 'fahmidan', 'to understand'), **table(FAHMIDAN, ('understand', 'understands', 'understood'))},
+            ],
+        },
+    }
+
+
+# ── Chapter 4: drive, stay, put/let, wear ─────────────────
+
+RUNDAN = dict(
+    present='''
+می‌رونم | {mi}run[am] | می‌رانم | {mi}rān[am]
+می‌رونی | {mi}run[i] | می‌رانی | {mi}rān[i]
+می‌رونه | {mi}run[e] | می‌راند | {mi}rān[ad]
+می‌رونیم | {mi}run[im] | می‌رانیم | {mi}rān[im]
+می‌رونین | {mi}run[in] | می‌رانید | {mi}rān[id]
+می‌رونن | {mi}run[an] | می‌رانند | {mi}rān[and]''',
+    past='''
+روندم | rund[am] | راندم | rānd[am]
+روندی | rund[i] | راندی | rānd[i]
+روند | rund | راند | rānd
+روندیم | rund[im] | راندیم | rānd[im]
+روندین | rund[in] | راندید | rānd[id]
+روندن | rund[an] | راندند | rānd[and]''',
+    imp='''
+برون | {be}run | بران | {be}rān
+برونین | {be}run[in] | برانید | {be}rān[id]
+نرون | {na}run | نران | {na}rān
+نرونین | {na}run[in] | نرانید | {na}rān[id]''',
+)
+
+MUNDAN = dict(
+    present='''
+می‌مونم | {mi}mun[am] | می‌مانم | {mi}mān[am]
+می‌مونی | {mi}mun[i] | می‌مانی | {mi}mān[i]
+می‌مونه | {mi}mun[e] | می‌ماند | {mi}mān[ad]
+می‌مونیم | {mi}mun[im] | می‌مانیم | {mi}mān[im]
+می‌مونین | {mi}mun[in] | می‌مانید | {mi}mān[id]
+می‌مونن | {mi}mun[an] | می‌مانند | {mi}mān[and]''',
+    past='''
+موندم | mund[am] | ماندم | mānd[am]
+موندی | mund[i] | ماندی | mānd[i]
+موند | mund | ماند | mānd
+موندیم | mund[im] | ماندیم | mānd[im]
+موندین | mund[in] | ماندید | mānd[id]
+موندن | mund[an] | ماندند | mānd[and]''',
+    imp='''
+بمون | {be}mun | بمان | {be}mān
+بمونین | {be}mun[in] | بمانید | {be}mān[id]
+نمون | {na}mun | نمان | {na}mān
+نمونین | {na}mun[in] | نمانید | {na}mān[id]''',
+)
+
+GOZASHTAN = dict(
+    present='''
+می‌ذارم | {mi}zār[am] | می‌گذارم | {mi}gozār[am]
+می‌ذاری | {mi}zār[i] | می‌گذاری | {mi}gozār[i]
+می‌ذاره | {mi}zār[e] | می‌گذارد | {mi}gozār[ad]
+می‌ذاریم | {mi}zār[im] | می‌گذاریم | {mi}gozār[im]
+می‌ذارین | {mi}zār[in] | می‌گذارید | {mi}gozār[id]
+می‌ذارن | {mi}zār[an] | می‌گذارند | {mi}gozār[and]''',
+    past='''
+گذاشتم | gozāsht[am] | گذاشتم | gozāsht[am]
+گذاشتی | gozāsht[i] | گذاشتی | gozāsht[i]
+گذاشت | gozāsht | گذاشت | gozāsht
+گذاشتیم | gozāsht[im] | گذاشتیم | gozāsht[im]
+گذاشتین | gozāsht[in] | گذاشتید | gozāsht[id]
+گذاشتن | gozāsht[an] | گذاشتند | gozāsht[and]''',
+    imp='''
+بذار | {be}zār | بگذار | {be}gozār
+بذارین | {be}zār[in] | بگذارید | {be}gozār[id]
+نذار | {na}zār | نگذار | {na}gozār
+نذارین | {na}zār[in] | نگذارید | {na}gozār[id]''',
+)
+
+PUSHIDAN = regular('پوشید', 'pushid', 'پوش', 'push')
+
+
+def chapter4_verbs():
+    return {
+        'rundan': {
+            'inf': P('روندن', 'rundan', 'to drive', w='راندن', wtr='rāndan'),
+            'stems': {'past': 'rund- (written rānd-)', 'present': 'run- (written rān-)'},
+            'irregular': False,
+            'story': 'Drive. The ān → un rule one more time: written rāndan, spoken rundan. The old meaning is to drive something before you, a herd or a horse; now it’s the car. Ki mirune? is “who’s driving?”, and a driver is a rānande, “one who drives.”',
+            'variants': [
+                {'id': 'rundan', 'label': P('روندن', 'rundan', 'to drive'), **table(RUNDAN, ('drive', 'drives', 'drove'))},
+            ],
+        },
+        'mundan': {
+            'inf': P('موندن', 'mundan', 'to stay', w='ماندن', wtr='māndan'),
+            'stems': {'past': 'mund- (written mānd-)', 'present': 'mun- (written mān-)'},
+            'irregular': False,
+            'story': 'Stay, remain. Written māndan, spoken mundan. Bemun! (stay!) is what you say to a guest who stands up to leave, two or three times, as tarof requires. Khaste mundam (I stayed tired) is “I’m worn out,” and jā mundam (I stayed in place) is “I got left behind.”',
+            'variants': [
+                {'id': 'mundan', 'label': P('موندن', 'mundan', 'to stay'), **table(MUNDAN, ('stay', 'stays', 'stayed'))},
+            ],
+        },
+        'gozashtan': {
+            'inf': P('گذاشتن', 'gozāshtan', 'to put; to let'),
+            'stems': {'past': 'gozāsht-', 'present': 'zār- (written gozār-)'},
+            'irregular': True,
+            'story': 'Put, and let. Spoken Tehrani drops the go- of the present stem: written bogozār becomes bezār. That one word does two jobs: bezār ru miz! (put it on the table!) and bezār bebinam (let me see). Don’t mix it up with gozashtan, to pass, from khosh gozasht: that one is spelled with ذ and ش, this one with ذ, ا, and ش. Persian keeps them apart by one letter.',
+            'variants': [
+                {'id': 'gozashtan', 'label': P('گذاشتن', 'gozāshtan', 'to put, to let'), **table(GOZASHTAN, ('put', 'puts', 'put'))},
+            ],
+        },
+        'pushidan': {
+            'inf': P('پوشیدن', 'pushidan', 'to wear, to put on'),
+            'stems': {'past': 'pushid-', 'present': 'push-'},
+            'irregular': False,
+            'story': 'Wear, put on. Regular. Push also means cover: pushe is a folder, “a covering,” and pushāk is clothing. Chi bepusham? (what should I wear?) is this week’s most useful question.',
+            'variants': [
+                {'id': 'pushidan', 'label': P('پوشیدن', 'pushidan', 'to wear'), **table(PUSHIDAN, ('wear', 'wears', 'wore'))},
+            ],
+        },
+    }
+
+
+# ── Chapter 4: the subjunctive, for every verb ────────────
+# Present subjunctive = be- (bo-, bi-) + present stem + the present endings, no mi-.
+# Most verbs get it by swapping mi- for be-; a few need their own rows.
+
+AMADAN_SUBJ = '''
+بیام | {bi}yā[m] | بیایم | {bi}yāy[am]
+بیای | {bi}yā[y] | بیایی | {bi}yāy[i]
+بیاد | {bi}yā[d] | بیاید | {bi}yāy[ad]
+بیایم | {bi}yā[ym] | بیاییم | {bi}yāy[im]
+بیاین | {bi}yā[yn] | بیایید | {bi}yāy[id]
+بیان | {bi}yā[n] | بیایند | {bi}yāy[and]'''
+AMADAN_NEG_SUBJ = '''
+نیام | {na}yā[m] | نیایم | {na}yāy[am]
+نیای | {na}yā[y] | نیایی | {na}yāy[i]
+نیاد | {na}yā[d] | نیاید | {na}yāy[ad]
+نیایم | {na}yā[ym] | نیاییم | {na}yāy[im]
+نیاین | {na}yā[yn] | نیایید | {na}yāy[id]
+نیان | {na}yā[n] | نیایند | {na}yāy[and]'''
+AVORDAN_SUBJ = '''
+بیارم | {bi}yār[am] | بیاورم | {bi}yāvar[am]
+بیاری | {bi}yār[i] | بیاوری | {bi}yāvar[i]
+بیاره | {bi}yār[e] | بیاورد | {bi}yāvar[ad]
+بیاریم | {bi}yār[im] | بیاوریم | {bi}yāvar[im]
+بیارین | {bi}yār[in] | بیاورید | {bi}yāvar[id]
+بیارن | {bi}yār[an] | بیاورند | {bi}yāvar[and]'''
+AVORDAN_NEG_SUBJ = '''
+نیارم | {na}yār[am] | نیاورم | {na}yāvar[am]
+نیاری | {na}yār[i] | نیاوری | {na}yāvar[i]
+نیاره | {na}yār[e] | نیاورد | {na}yāvar[ad]
+نیاریم | {na}yār[im] | نیاوریم | {na}yāvar[im]
+نیارین | {na}yār[in] | نیاورید | {na}yāvar[id]
+نیارن | {na}yār[an] | نیاورند | {na}yāvar[and]'''
+BARGASHTAN_SUBJ = '''
+برگردم | {bar}gard[am] | برگردم | {bar}gard[am]
+برگردی | {bar}gard[i] | برگردی | {bar}gard[i]
+برگرده | {bar}gard[e] | برگردد | {bar}gard[ad]
+برگردیم | {bar}gard[im] | برگردیم | {bar}gard[im]
+برگردین | {bar}gard[in] | برگردید | {bar}gard[id]
+برگردن | {bar}gard[an] | برگردند | {bar}gard[and]'''
+BARGASHTAN_NEG_SUBJ = '''
+برنگردم | {bar}{na}gard[am] | برنگردم | {bar}{na}gard[am]
+برنگردی | {bar}{na}gard[i] | برنگردی | {bar}{na}gard[i]
+برنگرده | {bar}{na}gard[e] | برنگردد | {bar}{na}gard[ad]
+برنگردیم | {bar}{na}gard[im] | برنگردیم | {bar}{na}gard[im]
+برنگردین | {bar}{na}gard[in] | برنگردید | {bar}{na}gard[id]
+برنگردن | {bar}{na}gard[an] | برنگردند | {bar}{na}gard[and]'''
+BUDAN_SUBJ = '''
+باشم | bāsh[am] | باشم | bāsh[am]
+باشی | bāsh[i] | باشی | bāsh[i]
+باشه | bāsh[e] | باشد | bāsh[ad]
+باشیم | bāsh[im] | باشیم | bāsh[im]
+باشین | bāsh[in] | باشید | bāsh[id]
+باشن | bāsh[an] | باشند | bāsh[and]'''
+BUDAN_NEG_SUBJ = '''
+نباشم | {na}bāsh[am] | نباشم | {na}bāsh[am]
+نباشی | {na}bāsh[i] | نباشی | {na}bāsh[i]
+نباشه | {na}bāsh[e] | نباشد | {na}bāsh[ad]
+نباشیم | {na}bāsh[im] | نباشیم | {na}bāsh[im]
+نباشین | {na}bāsh[in] | نباشید | {na}bāsh[id]
+نباشن | {na}bāsh[an] | نباشند | {na}bāsh[and]'''
+
+
+def _from_present(present, pre):
+    """Swap the mi- of a present spec for a subjunctive prefix ('be', 'bo') or for nothing (pre=None),
+    and also build the negative (na-)."""
+    pos, neg = [], []
+    for fa, trm, w, wtrm in _rows(present):
+        def cut(script):
+            assert script.startswith('می‌'), script
+            return script[len('می‌'):]
+
+        def tr_cut(marked):
+            assert marked.startswith('{mi}'), marked
+            return marked[len('{mi}'):]
+        b = 'ب' if pre else ''
+        btr = '{%s}' % pre if pre else ''
+        pos.append(f'{b}{cut(fa)} | {btr}{tr_cut(trm)} | {b}{cut(w)} | {btr}{tr_cut(wtrm)}')
+        neg.append(f'ن{cut(fa)} | {{na}}{tr_cut(trm)} | ن{cut(w)} | {{na}}{tr_cut(wtrm)}')
+    return '\n'.join(pos), '\n'.join(neg)
+
+
+SUBJ_SPECS = {
+    'amadan': (AMADAN_SUBJ, AMADAN_NEG_SUBJ),
+    'avordan': (AVORDAN_SUBJ, AVORDAN_NEG_SUBJ),
+    'bargashtan': (BARGASHTAN_SUBJ, BARGASHTAN_NEG_SUBJ),
+    'budan': (BUDAN_SUBJ, BUDAN_NEG_SUBJ),
+}
+SUBJ_FROM_PRESENT = {
+    'raftan': (RAFTAN, 'be'), 'shodan': (SHODAN, 'be'), 'neshastan': (NESHASTAN, 'be'), 'kardan': (KARDAN, 'bo'),
+    'didan': (DIDAN, 'be'), 'khordan': (KHORDAN, 'bo'), 'khastan': (KHASTAN, 'be'), 'dunestan': (DUNESTAN, 'be'),
+    'tunestan': (TUNESTAN, 'be'), 'goftan': (GOFTAN, 'be'), 'dadan': (DADAN, 'be'), 'kharidan': (KHARIDAN, 'be'),
+    'pokhtan': (POKHTAN, 'be'), 'khabidan': (KHABIDAN, 'be'), 'gereftan': (GEREFTAN, 'be'), 'shenidan': (SHENIDAN, 'be'),
+    'fahmidan': (FAHMIDAN, 'be'), 'rundan': (RUNDAN, 'be'), 'mundan': (MUNDAN, 'be'), 'gozashtan': (GOZASHTAN, 'be'),
+    'pushidan': (PUSHIDAN, 'be'),
+}
+# In compounds of kardan and shodan, the subjunctive drops be-: sabr konam, bidār sham.
+BARE_IN_COMPOUNDS = {'kardan', 'shodan'}
+NO_SUBJ = {'dashtan': 'The subjunctive of dāshtan is dāshte bāsham, and it’s rare. You won’t need it yet.'}
+EN_BASE = {'tunestan': 'be able to'}
+
+
+def _prefix_of(variant):
+    """(fa, tr, written fa, written tr) of a compound's first word, read back off its first form."""
+    f = variant['present'][0]
+    if f['trp'][0][0] != 'w':
+        return None
+    ptr = f['trp'][0][1].strip()
+    n = len(ptr.split())
+    pfa = ' '.join(f['fa'].split(' ')[:n])
+    pw = ' '.join(f.get('w', f['fa']).split(' ')[:n])
+    pwtr = ' '.join((f.get('wtr') or f['tr']).split(' ')[:n])
+    return (pfa, ptr, pw, pwtr)
+
+
+def add_subjunctives(verbs):
+    for vid, v in verbs.items():
+        if vid in NO_SUBJ:
+            v['noSubj'] = NO_SUBJ[vid]
+            for var in v['variants']:
+                var['subjunctive'], var['neg_subjunctive'] = [], []
+            continue
+        for var in v['variants']:
+            prefix = _prefix_of(var)
+            if vid == 'budan':  # the adjective is written into budan's rows: خسته بودم
+                adj = var['past'][0]
+                prefix = (adj['fa'].split(' ')[0], adj['tr'].split(' ')[0])
+            if vid in SUBJ_SPECS:
+                pos, neg = SUBJ_SPECS[vid]
+            else:
+                spec, pre = SUBJ_FROM_PRESENT[vid]
+                pos, neg = _from_present(spec['present'], None if (prefix and vid in BARE_IN_COMPOUNDS) else pre)
+            en0 = var['present'][0]['en']
+            be = en0[len('I am '):] if en0.startswith('I am ') else None
+            base = EN_BASE.get(vid) or (None if be else en0[len('I '):])
+            if be:
+                en_pos = [f'(that) {s} be {be}' for s in SUBJ]
+                en_neg = [f'(that) {s} not be {be}' for s in SUBJ]
+            else:
+                en_pos = [f'(that) {s} {base}' for s in SUBJ]
+                en_neg = [f'(that) {s} don’t {base}' if i != 2 else f'(that) {s} not {base}' for i, s in enumerate(SUBJ)]
+            var['subjunctive'] = [form(fa, trm, w or None, wtrm or None, en_pos[i], prefix) for i, (fa, trm, w, wtrm) in enumerate(_rows(pos))]
+            var['neg_subjunctive'] = [form(fa, trm, w or None, wtrm or None, en_neg[i], prefix) for i, (fa, trm, w, wtrm) in enumerate(_rows(neg))]
