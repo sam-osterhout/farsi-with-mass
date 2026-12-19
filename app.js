@@ -35,7 +35,7 @@
 
   // ─── State ──────────────────────────────────
   const state = {
-    words: [], chapters: {}, verbs: null, course: null,
+    words: [], chapters: {}, verbs: null, course: null, yalda: null, fal: { deck: [], current: null },
     srs: {}, wordLog: [], progress: {}, settings: {},
     view: 'dashboard', ch: null, day: null, printCh: null, printDay: null,
     flash: { filter: 'due', mode: 'fa2en', index: 0, flipped: false, deck: [] },
@@ -210,12 +210,13 @@
   function handleHash() {
     const parts = (location.hash.slice(1) || 'dashboard').split('/');
     const view = parts[0];
-    document.body.classList.toggle('print-mode', view === 'print' || view === 'labels');
+    document.body.classList.toggle('print-mode', view === 'print' || view === 'labels' || (view === 'yalda' && parts[1] === 'print'));
     if (view === 'chapter' && parts[1]) {
       state.ch = +parts[1];
       if (parts[2] === 'day' && parts[3]) { state.day = +parts[3]; state.view = 'day'; } else { state.day = null; state.view = 'chapter'; }
     } else if (view === 'print') { state.printCh = +parts[1]; state.printDay = +parts[2]; state.view = 'print'; }
     else if (view === 'labels') { state.printCh = +parts[1]; state.view = 'labels'; }
+    else if (view === 'yalda' && state.yalda) state.view = parts[1] === 'print' ? 'yaldaprint' : 'yalda';
     else if (['flashcards', 'wordlog', 'map'].includes(view)) state.view = view;
     else state.view = 'dashboard';
     render();
@@ -225,7 +226,7 @@
 
   function render() {
     LEARNED = learnedLetters();
-    const views = { dashboard: renderDashboard, map: renderMap, chapter: renderChapter, day: renderDay, flashcards: renderFlashcards, wordlog: renderWordLog, print: renderPrint, labels: renderLabels };
+    const views = { dashboard: renderDashboard, map: renderMap, chapter: renderChapter, day: renderDay, flashcards: renderFlashcards, wordlog: renderWordLog, print: renderPrint, labels: renderLabels, yalda: renderYalda, yaldaprint: renderYaldaPrint };
     let html;
     try {
       html = (views[state.view] || renderDashboard)();
@@ -235,7 +236,7 @@
       html = '<div class="main"><div class="empty-state"><h3>This page didn’t load properly.</h3><p>Usually the browser is holding on to an old copy of the app. Refresh the page (on a laptop, Cmd+Shift+R; on an iPhone, close the tab and open it again).</p>' +
         '<p class="text-xs text-muted">' + esc(err && err.message) + '</p><p><a href="#dashboard" class="btn btn-primary">Home</a></p></div></div>';
     }
-    if (state.view !== 'print' && state.view !== 'labels') html += renderNav();
+    if (!['print', 'labels', 'yaldaprint'].includes(state.view)) html += renderNav();
     $('#app').innerHTML = html;
     afterRender();
   }
@@ -272,6 +273,7 @@
     h += '<header class="dash-head"><div class="dash-fa" lang="fa" dir="rtl">فارسی با معصومه</div><h1>Farsi with Mass</h1>';
     h += '<p class="dash-goal">' + esc(state.course ? state.course.goal : '') + '</p></header>';
 
+    h += yaldaCard();
     if (nd) {
       const ch = state.chapters[nd.ch];
       h += '<a class="today-card" href="#chapter/' + nd.ch + '/day/' + nd.day.number + '">';
@@ -324,7 +326,7 @@
     let h = '<div class="main"><header class="map-head"><h1>The course</h1><p>' + esc(c.goal) + '</p></header>';
     h += '<div class="week-shape">' + ['screen', 'paper', 'kitchen'].map((k) => '<div><b>' + k[0].toUpperCase() + k.slice(1) + '</b><p>' + esc(c.week[k]) + '</p></div>').join('') + '</div>';
     h += '<h2>Six tracks, every chapter</h2><div class="tracks">' + c.tracks.map((t) => '<div class="track track-' + t.id + '"><b>' + esc(t.name) + '</b><p>' + esc(t.desc) + '</p></div>').join('') + '</div>';
-    h += '<h2>Milestones</h2><ol class="milestones">' + c.milestones.map((m) => '<li><span class="ms-date">' + fmtDate(m.date) + '</span>' + esc(m.text) + '</li>').join('') + '</ol>';
+    h += '<h2>Milestones</h2><ol class="milestones">' + c.milestones.map((m) => '<li><span class="ms-date">' + fmtDate(m.date) + '</span>' + (m.href ? '<a href="' + esc(m.href) + '">' + esc(m.text) + '</a>' : esc(m.text)) + '</li>').join('') + '</ol>';
     c.seasons.forEach((s) => {
       h += '<section class="season"><div class="season-head"><span class="season-n">Season ' + s.n + '</span><h2>' + esc(s.name) + '</h2><span class="text-muted">' + esc(s.dates) + '</span></div>';
       s.chapters.forEach((ch) => {
@@ -956,6 +958,69 @@
     return h;
   }
 
+  // ─── Yalda night ────────────────────────────
+  function yaldaCard() {
+    const y = state.yalda;
+    if (!y) return '';
+    const now = new Date(), today = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+    if (today < y.show.from || today > y.show.to) return '';
+    return '<a class="yalda-card" href="#yalda"><div class="today-kicker">' + esc(y.when) + '</div><div class="today-title">' + esc(y.title.en) + '</div>' +
+      '<div class="today-fa"><span lang="fa" dir="rtl">' + esc(y.title.fa) + '</span> <span class="today-tr">' + esc(y.title.tr) + '</span></div>' +
+      '<div class="today-sub">A poem to read aloud, six fortunes to draw, and riddles for the girls</div></a>';
+  }
+  function phraseList(items) {
+    return '<div class="gossip-list yalda-list">' + items.map((p) => '<div class="gossip">' + fa(p) + slowBtn(p.audio) + '</div>').join('') + '</div>';
+  }
+  function glossChips(gloss) {
+    return '<div class="conv-label">Word by word, right to left</div><div class="chip-row" dir="rtl">' + gloss.map((x) => faChip(x, true)).join('') + '</div>';
+  }
+  function falHtml() {
+    const f = state.fal.current;
+    const btn = '<button class="btn btn-coral" data-act="fal">' + (f ? 'Draw another' : 'Draw a fāl') + '</button>';
+    if (!f) return '<div class="fal-closed"><p>Wish made?</p>' + btn + '</div>';
+    return '<div class="verse"><div class="verse-poet">' + esc(f.name) + ' · Hafez, ghazal ' + f.number + '</div>' + f.lines.map((l) => fa(l, { size: 'lg', cls: 'verse-line', keepTr: true })).join('') +
+      '<div class="fal-all">' + audioBtn(f.audio) + '<span>Hear it all</span>' + slowBtn(f.audio) + '</div></div>' +
+      '<p class="aside">' + esc(f.answer) + '</p>' + glossChips(f.gloss) + btn;
+  }
+  // Deal from a shuffled deck, so nobody gets a repeat until all six have been drawn.
+  function drawFal() {
+    if (!state.fal.deck.length) {
+      state.fal.deck = shuffle(state.yalda.fals);
+      if (state.fal.deck[0] === state.fal.current) state.fal.deck.push(state.fal.deck.shift());
+    }
+    state.fal.current = state.fal.deck.shift();
+    $('#fal').innerHTML = falHtml();
+    $('#fal').scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+  function renderYalda() {
+    const y = state.yalda, poem = y.fals[0];
+    const printBtn = '<a class="btn btn-secondary" href="#yalda/print" target="_blank">' + ICONS.print + ' Print the table page and fāl cards</a>';
+    const part = (title, body) => '<section class="panel"><h2>' + title + '</h2>' + body + '</section>';
+    let h = '<div class="main"><a href="#dashboard" class="back-link">' + ICONS.left + ' Home</a>';
+    h += '<header class="chapter-head"><div class="chapter-number">' + esc(y.when) + '</div><h1>' + esc(y.title.en) + '</h1>' + fa(y.title, { noEn: true }) + '<p class="chapter-theme">' + esc(y.intro) + '</p></header>';
+    h += part('Get ready', '<ol class="tasks">' + y.prep.map((t, i) => '<li><label><input type="checkbox" data-act="task" data-k="yalda_' + i + '"' + (state.progress['yalda_' + i] ? ' checked' : '') + '><span>' + esc(t) + '</span></label></li>').join('') + '</ol><div class="print-row">' + printBtn + '</div>');
+    h += part('1. The poem to learn', '<p class="step-instruction">' + esc(poem.name) + ', by Hafez (ghazal ' + poem.number + '). Play each line, read it along with the voice, then record yourself and compare.</p>' +
+      '<div class="fal-all">' + audioBtn(poem.audio) + '<span>Hear the whole poem</span>' + slowBtn(poem.audio) + '</div>' + stepShadow({ lines: poem.lines }, { key: 'yalda' }) + glossChips(poem.gloss) + '<p class="aside">' + esc(y.poemNote) + '</p>');
+    h += part('2. Fāl-e Hafez: ask him something', '<ol class="fal-steps">' + y.steps.map((t) => '<li>' + esc(t) + '</li>').join('') + '</ol><p class="text-sm text-muted">' + esc(y.limit) + '</p><div id="fal">' + falHtml() + '</div>');
+    h += part('3. Things to say', '<div class="conv-label">At the table</div>' + phraseList(y.table) + '<div class="conv-label">For the fāl</div>' + phraseList(y.asking));
+    h += part('4. Riddles for the girls', '<p class="step-instruction">' + esc(y.riddleIntro) + '</p>' + phraseList(y.riddleAsk) +
+      y.riddles.map((r) => '<div class="riddle">' + r.lines.map((l) => fa(l)).join('') + '<details><summary>Answer</summary>' + fa(r.answer) + '</details></div>').join(''));
+    h += part('5. Talk with Mass', talkCard(y.talk));
+    return h + '</div>';
+  }
+  function renderYaldaPrint() {
+    const y = state.yalda, poem = y.fals[0];
+    const line = (l) => '<div class="yp-line"><div class="yp-fa" lang="fa" dir="rtl">' + esc(l.fa) + '</div><div class="yp-tr">' + esc(l.tr) + '</div><div class="yp-en">' + esc(l.en) + '</div></div>';
+    const rows = (items) => items.map((p) => '<div class="yp-row"><b>' + esc(p.tr) + '</b><span>' + esc(p.en) + '</span></div>').join('');
+    let h = '<div class="sheet-bar"><button class="btn btn-primary" onclick="window.print()">' + ICONS.print + ' Print</button><a href="#yalda" class="btn btn-ghost">Back</a><span class="text-sm text-muted">Two pages: one for the table, one to cut into fāl cards.</span></div>';
+    h += '<div class="sheet yp-page"><div class="sheet-head"><div><b>' + esc(y.title.tr) + '</b> · ' + esc(y.title.en) + '</div><div>' + esc(y.when) + '</div></div>';
+    h += '<h2>The poem: ' + esc(poem.name) + '</h2>' + poem.lines.map(line).join('');
+    h += '<div class="yp-cols"><div><h2>At the table</h2>' + rows(y.table) + '</div><div><h2>For the fāl</h2>' + rows(y.asking) + '</div></div>';
+    h += '<h2>Riddles</h2>' + y.riddles.map((r) => '<div class="yp-row"><b>' + r.lines.map((l) => esc(l.tr)).join(' ') + ' chiye?</b><span>' + r.lines.map((l) => esc(l.en)).join(' ') + ' <i>(' + esc(r.answer.tr) + ', ' + esc(r.answer.en) + ')</i></span></div>').join('') + '</div>';
+    h += '<div class="sheet yp-page yp-cards">' + y.fals.map((f) => '<div class="yp-card"><div class="yp-name">' + esc(f.name) + '</div>' + f.lines.slice(0, 2).map(line).join('') + '<div class="yp-answer">' + esc(f.answer) + '</div></div>').join('') + '</div>';
+    return h;
+  }
+
   // ─── Flashcards ─────────────────────────────
   function flashItem(w) {
     const chw = chapterWord(w.id);
@@ -1040,6 +1105,7 @@
       case 'variant': VUI[key + el.dataset.verb].v = +el.dataset.i; $('#verb_' + key + '_' + el.dataset.verb).innerHTML = verbCard(el.dataset.verb, key); break;
       case 'neg': VUI[key + el.dataset.verb].neg = el.dataset.neg === '1'; $('#verb_' + key + '_' + el.dataset.verb).innerHTML = verbCard(el.dataset.verb, key); break;
       case 'setting': state.settings[el.dataset.key] = el.checked; save('settings', state.settings); render(); break;
+      case 'fal': drawFal(); break;
       case 'round-start': roundStart(key); break;
       case 'round-next': roundNext(key); break;
       case 'round-answer': roundAnswer(key, el.dataset.v); break;
@@ -1068,6 +1134,7 @@
     state.wordLog = load('wordLog', []);
     const [words, verbs, course] = await Promise.all([getJSON('data/words.json'), getJSON('data/verbs.json'), getJSON('data/course.json')]);
     state.words = words; state.verbs = verbs; state.course = course;
+    try { state.yalda = await getJSON('data/yalda.json'); } catch (e) { /* the Yalda page is optional */ }
     for (let i = 1; i <= 40; i++) { try { state.chapters[i] = await getJSON('data/chapter-' + i + '.json'); } catch (e) { break; } }
     // Chapter words carry the authoritative phonetics and audio for their ids
     Object.values(state.chapters).forEach((c) => c.words.forEach((cw) => {

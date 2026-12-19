@@ -1731,3 +1731,38 @@ p.sheet-key[lang="fa"] { font-family: var(--font-persian); font-size: 1.3rem; }
   .sheet { padding: 16px; }
   .labels { grid-template-columns: 1fr 1fr; }
 }
+
+/* ── Yalda night ─────────────────────────────── */
+.yalda-card { display: block; background: #7A1F2B; color: #fff; border-radius: var(--radius-lg); padding: var(--space-lg); margin-bottom: var(--space-lg); box-shadow: var(--shadow-lg); text-decoration: none; }
+.yalda-card:hover { background: #8F2A37; text-decoration: none; }
+.yalda-card .today-sub { margin-bottom: 0; }
+.yalda-list .gossip { border: 1px solid var(--sand-dark); }
+.panel .shadow-line, .panel .tasks li { border: 1px solid var(--sand-dark); }
+.fal-steps { padding-left: 1.2em; margin-bottom: var(--space-sm); line-height: 1.7; }
+#fal { scroll-margin-top: var(--space-md); margin-top: var(--space-md); }
+.fal-closed { background: #7A1F2B; color: #fff; border-radius: var(--radius-lg); padding: var(--space-xl); text-align: center; }
+.fal-closed p { font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: var(--space-md); }
+#fal .verse { background: #7A1F2B; }
+#fal .verse .fa-tr { color: #F6D9C9; }
+#fal .verse .audio-btn-slow { margin: 0; }
+.fal-all { display: flex; align-items: center; gap: var(--space-sm); margin: var(--space-sm) 0 var(--space-md); }
+#fal .btn-coral { margin-top: var(--space-sm); }
+.riddle { border: 1px solid var(--sand-dark); border-radius: var(--radius-md); padding: var(--space-md); margin-top: var(--space-sm); }
+.riddle summary { cursor: pointer; color: var(--turquoise); font-weight: 600; font-size: 0.9rem; margin-top: var(--space-sm); }
+
+.yp-line { text-align: center; margin: 6px 0; line-height: 1.4; break-inside: avoid; }
+.yp-fa { font-family: var(--font-persian); font-size: 1.25rem; line-height: 1.5; }
+.yp-tr { font-weight: 700; font-size: 1rem; }
+.yp-en { font-family: var(--font-heading); font-style: italic; color: #555; }
+.yp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.yp-row { padding: 3px 0; line-height: 1.4; border-bottom: 1px solid #eee; font-size: 0.9rem; break-inside: avoid; }
+.yp-row span { display: block; color: #666; font-size: 0.85rem; }
+.yp-cards { display: grid; grid-template-columns: 1fr 1fr; }
+.yp-card { border: 1.5px dashed #bbb; padding: 14px; text-align: center; break-inside: avoid; display: flex; flex-direction: column; justify-content: center; }
+.yp-name { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: #7A1F2B; font-weight: 700; }
+.yp-card .yp-fa { font-size: 1.05rem; }
+.yp-card .yp-tr { font-size: 0.8rem; }
+.yp-card .yp-en { font-size: 0.9rem; }
+.yp-answer { font-size: 0.8rem; border-top: 1px solid #ddd; padding-top: 8px; margin-top: 6px; }
+@media print { @page { margin: 0.4in; } .yp-page { break-after: page; } .yp-page:last-child { break-after: auto; } }
+@media (max-width: 600px) { .yp-cols, .yp-cards { grid-template-columns: 1fr; } }

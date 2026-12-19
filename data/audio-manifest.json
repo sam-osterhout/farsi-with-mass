@@ -9491,5 +9491,197 @@
  "audio/tts/843fab5a23e3.mp3": {
   "text": "می‌خوای بدونی؟",
   "voice": "f"
+ },
+ "audio/tts/f65a6116466e.mp3": {
+  "text": "یوسفِ گم‌گشته بازآید به کنعان، غم مخور",
+  "voice": "f"
+ },
+ "audio/tts/6e826860dc8d.mp3": {
+  "text": "کلبه‌ی احزان شود روزی گلستان، غم مخور",
+  "voice": "f"
+ },
+ "audio/tts/264b1d65141d.mp3": {
+  "text": "ای دلِ غمدیده، حالت بِه شود، دل بد مکن",
+  "voice": "f"
+ },
+ "audio/tts/81a7f47ae763.mp3": {
+  "text": "وین سرِ شوریده باز آید به سامان، غم مخور",
+  "voice": "f"
+ },
+ "audio/tts/scene_ba0528b5ebfc.mp3": {
+  "concat": [
+   "audio/tts/f65a6116466e.mp3",
+   "audio/tts/6e826860dc8d.mp3",
+   "audio/tts/264b1d65141d.mp3",
+   "audio/tts/81a7f47ae763.mp3"
+  ],
+  "gap": 0.4
+ },
+ "audio/tts/0d37ee88d3b2.mp3": {
+  "text": "دوش وقتِ سحر از غصه نجاتم دادند",
+  "voice": "f"
+ },
+ "audio/tts/0fda7e0d04de.mp3": {
+  "text": "واندر آن ظلمتِ شب آبِ حیاتم دادند",
+  "voice": "f"
+ },
+ "audio/tts/scene_62c42bc221b0.mp3": {
+  "concat": [
+   "audio/tts/0d37ee88d3b2.mp3",
+   "audio/tts/0fda7e0d04de.mp3"
+  ],
+  "gap": 0.4
+ },
+ "audio/tts/1e16b566a74d.mp3": {
+  "text": "درختِ دوستی بنشان که کامِ دل به بار آرد",
+  "voice": "f"
+ },
+ "audio/tts/07e7d4cf1719.mp3": {
+  "text": "نهالِ دشمنی برکن که رنجِ بی‌شمار آرد",
+  "voice": "f"
+ },
+ "audio/tts/scene_d7bd54aa40df.mp3": {
+  "concat": [
+   "audio/tts/1e16b566a74d.mp3",
+   "audio/tts/07e7d4cf1719.mp3"
+  ],
+  "gap": 0.4
+ },
+ "audio/tts/4722f83b8f5a.mp3": {
+  "text": "رسید مژده که ایامِ غم نخواهد ماند",
+  "voice": "f"
+ },
+ "audio/tts/ac8494f62cdb.mp3": {
+  "text": "چنان نماند، چنین نیز هم نخواهد ماند",
+  "voice": "f"
+ },
+ "audio/tts/scene_5ed16abd713c.mp3": {
+  "concat": [
+   "audio/tts/4722f83b8f5a.mp3",
+   "audio/tts/ac8494f62cdb.mp3"
+  ],
+  "gap": 0.4
+ },
+ "audio/tts/53940836a637.mp3": {
+  "text": "بیا تا گل برافشانیم و می در ساغر اندازیم",
+  "voice": "f"
+ },
+ "audio/tts/fb767e36afb5.mp3": {
+  "text": "فلک را سقف بشکافیم و طرحی نو دراندازیم",
+  "voice": "f"
+ },
+ "audio/tts/scene_474e2d254133.mp3": {
+  "concat": [
+   "audio/tts/53940836a637.mp3",
+   "audio/tts/fb767e36afb5.mp3"
+  ],
+  "gap": 0.4
+ },
+ "audio/tts/3311ec0a8596.mp3": {
+  "text": "روزِ هجران و شبِ فُرقتِ یار آخر شد",
+  "voice": "f"
+ },
+ "audio/tts/04add4040eb6.mp3": {
+  "text": "زدم این فال و گذشت اختر و کار آخر شد",
+  "voice": "f"
+ },
+ "audio/tts/scene_0aa2d11f989b.mp3": {
+  "concat": [
+   "audio/tts/3311ec0a8596.mp3",
+   "audio/tts/04add4040eb6.mp3"
+  ],
+  "gap": 0.4
+ },
+ "audio/tts/ecabafca1f4d.mp3": {
+  "text": "یلدا مبارک!",
+  "voice": "d"
+ },
+ "audio/tts/f392a66a5b55.mp3": {
+  "text": "امشب بلندترین شبِ ساله.",
+  "voice": "f"
+ },
+ "audio/tts/191b88e7f03b.mp3": {
+  "text": "انار می‌خوای؟",
+  "voice": "d"
+ },
+ "audio/tts/525548b8e815.mp3": {
+  "text": "هندونه بیار!",
+  "voice": "f"
+ },
+ "audio/tts/80526fcc50cb.mp3": {
+  "text": "امشب نخوابیم!",
+  "voice": "d"
+ },
+ "audio/tts/e8c9d980168a.mp3": {
+  "text": "یه فال بگیریم!",
+  "voice": "f"
+ },
+ "audio/tts/8a820b624154.mp3": {
+  "text": "نیت کن!",
+  "voice": "d"
+ },
+ "audio/tts/0745f8807091.mp3": {
+  "text": "نوبتِ توئه.",
+  "voice": "f"
+ },
+ "audio/tts/47c8fceb21c2.mp3": {
+  "text": "تو بخون!",
+  "voice": "d"
+ },
+ "audio/tts/15a6f541e19e.mp3": {
+  "text": "یعنی چی؟",
+  "voice": "f"
+ },
+ "audio/tts/c65b06a37888.mp3": {
+  "text": "فالت خوبه!",
+  "voice": "d"
+ },
+ "audio/tts/5e1bb6b1a217.mp3": {
+  "text": "قرمزه، گرده، تاج داره.",
+  "voice": "f"
+ },
+ "audio/tts/c96a46ac8091.mp3": {
+  "text": "انار",
+  "voice": "d"
+ },
+ "audio/tts/c375c287aee9.mp3": {
+  "text": "بیرونش سبزه، توش قرمزه.",
+  "voice": "f"
+ },
+ "audio/tts/ac6da4ac63c7.mp3": {
+  "text": "هندونه",
+  "voice": "d"
+ },
+ "audio/tts/710b40798363.mp3": {
+  "text": "سیاهه، بلنده، فردا تموم می‌شه.",
+  "voice": "f"
+ },
+ "audio/tts/1ee060579530.mp3": {
+  "text": "شبِ یلدا",
+  "voice": "d"
+ },
+ "audio/tts/8b8eda826609.mp3": {
+  "text": "شبِ یلدا",
+  "voice": "f"
+ },
+ "audio/tts/1d8e5a1529e8.mp3": {
+  "text": "چیه؟",
+  "voice": "d"
+ },
+ "audio/tts/f173d1dd11ba.mp3": {
+  "text": "حالا تو بگو!",
+  "voice": "f"
+ },
+ "audio/tts/e7114353b978.mp3": {
+  "text": "امشب چی بخوریم؟",
+  "voice": "d"
+ },
+ "audio/tts/384293f5364b.mp3": {
+  "text": "پارسال یلدا چی کار کردیم؟",
+  "voice": "f"
+ },
+ "audio/tts/a9ae6c511895.mp3": {
+  "text": "اول کی نیت کنه؟",
+  "voice": "d"
  }
 }

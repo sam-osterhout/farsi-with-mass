@@ -58,6 +58,8 @@ Each day also has **In your notebook**: 10 minutes of paper tasks, with a printa
 - Verbs with no everyday command (dāshtan, tunestan…) leave out `imp` and set `noImp` to a one-line note. `table(..., en_forms=)` overrides English that doesn't conjugate regularly (can / could).
 - The subjunctive (`subjunctive`, `neg_subjunctive`) is added to every variant by `add_subjunctives()` in its own voice scope at the end of `build_verbs()`, mostly by swapping mi- for be-/bo- (`SUBJ_FROM_PRESENT`). A new verb needs an entry there, or explicit rows in `SUBJ_SPECS` if it's irregular. Compounds of kardan and shodan drop the be- (sabr konam). The app shows the column and drills it only once Chapter 4 exists.
 
+- The Yalda page is a one-off kit, not a chapter: `tools/build_yalda.py` writes `data/yalda.json`. Its Home page card appears only between the `show` dates; the December 21 milestone on the course map always links to it. The app deals its six fāls at random because neither Sam nor Mass can read the Divan. Chapter 5 should build on this page (its poem is ghazal 255) instead of repeating it. Its new words (anār, hendune, ājil, fāl, niyyat) aren't in the word list yet; add them with Chapter 5.
+
 ## Audio
 
 - Generate every clip with `.venv/bin/python tools/gen_audio.py`, which reads the manifest, makes only missing files, normalizes to -16 LUFS, and stitches scene files. It uses Microsoft's Persian neural voices through `edge-tts`: `fa-IR-DilaraNeural` (d) and `fa-IR-FaridNeural` (f). Mass's lines use Dilara and Sam's use Farid; everything else alternates. Ear-training pairs record both voices.
@@ -67,7 +69,7 @@ Each day also has **In your notebook**: 10 minutes of paper tasks, with a printa
 
 ## The app
 
-- One static web app (`index.html`, `app.js`, `style.css`), no build step, serving every chapter from the data files. Routes: `#dashboard`, `#map`, `#chapter/N`, `#chapter/N/day/D`, `#flashcards`, `#wordlog`, `#print/N/D` (tracing sheet), `#labels/N` (kitchen labels).
+- One static web app (`index.html`, `app.js`, `style.css`), no build step, serving every chapter from the data files. Routes: `#dashboard`, `#map`, `#chapter/N`, `#chapter/N/day/D`, `#flashcards`, `#wordlog`, `#print/N/D` (tracing sheet), `#labels/N` (kitchen labels), `#yalda` and `#yalda/print` (Yalda night).
 - All Persian is drawn through `fa()` / `faChip()` in `app.js`, which attach phonetics and audio. Don't render Persian any other way.
 - Works on a laptop and on an iPhone. Progress, spaced-repetition state, and settings live in localStorage (prefix `farsi_`). Hosted on GitHub Pages at https://sam-osterhout.github.io/farsi-with-mass/.
 - Design: Persian blue, turquoise, coral, and sand; Vazirmatn for Persian; Crimson Pro and DM Sans for English.

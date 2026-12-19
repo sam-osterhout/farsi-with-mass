@@ -1,0 +1,709 @@
+{
+ "date": "2026-12-21",
+ "show": {
+  "from": "2026-12-14",
+  "to": "2026-12-22"
+ },
+ "title": {
+  "fa": "شبِ یلدا",
+  "tr": "shab-e yaldā",
+  "en": "Yalda night",
+  "audio": "audio/tts/8b8eda826609.mp3"
+ },
+ "when": "Monday night, December 21",
+ "intro": "The last night of autumn and the longest of the year. Iranians stay up late together with red fruit, nuts, and Hafez, and see the dark out. Yaldā is an old Syriac word for birth: from tomorrow, the sun comes back.",
+ "prep": [
+  "Before Monday: listen to the poem in part 1 three times, then read it aloud along with the voice.",
+  "In your notebook: copy its first two lines in script, with the phonetics underneath.",
+  "Shopping: anār (pomegranates), hendune (watermelon), and ājil (mixed nuts and dried fruit).",
+  "Print the table page and the six fāl cards. Cut the cards out, fold them, and put them in a bowl."
+ ],
+ "poemNote": "Look at gham makhor: “don’t eat grief.” It’s khordan, to eat, with ma-, the old way to say don’t, where Mass would say na-. Makon is nakon in the same old clothes. Golestān is gol (flower) + -estān, the “place of” ending from Chapter 3. And the Joseph here is the one with the brothers and the well.",
+ "steps": [
+  "Niyyat kon: hold one wish in your head. Don’t say it aloud.",
+  "Draw a card from the bowl, or press the button below.",
+  "Read it aloud, slowly. The others listen.",
+  "Ya’ni chi? Everyone argues about what it means for you."
+ ],
+ "limit": "Custom says not to ask Hafez more than three times in one night. He gets annoyed.",
+ "fals": [
+  {
+   "number": 255,
+   "name": "Lost Joseph",
+   "lines": [
+    {
+     "fa": "یوسفِ گم‌گشته بازآید به کنعان، غم مخور",
+     "tr": "yusof-e gomgashte bāz āyad be kan’ān, gham makhor",
+     "en": "Lost Joseph will come home to Canaan. Don’t grieve.",
+     "audio": "audio/tts/f65a6116466e.mp3"
+    },
+    {
+     "fa": "کلبه‌ی احزان شود روزی گلستان، غم مخور",
+     "tr": "kolbe-ye ahzān shavad ruzi golestān, gham makhor",
+     "en": "The hut of sorrows will one day be a rose garden. Don’t grieve.",
+     "audio": "audio/tts/6e826860dc8d.mp3"
+    },
+    {
+     "fa": "ای دلِ غمدیده، حالت بِه شود، دل بد مکن",
+     "tr": "ey del-e ghamdide, hālat beh shavad, del bad makon",
+     "en": "O grieving heart, you’ll be well again. Don’t lose hope.",
+     "audio": "audio/tts/264b1d65141d.mp3"
+    },
+    {
+     "fa": "وین سرِ شوریده باز آید به سامان، غم مخور",
+     "tr": "vin sar-e shuride bāz āyad be sāmān, gham makhor",
+     "en": "And this frantic head will find its calm. Don’t grieve.",
+     "audio": "audio/tts/81a7f47ae763.mp3"
+    }
+   ],
+   "audio": "audio/tts/scene_ba0528b5ebfc.mp3",
+   "gloss": [
+    {
+     "fa": "یوسف",
+     "tr": "yusof",
+     "en": "Joseph"
+    },
+    {
+     "fa": "گم‌گشته",
+     "tr": "gomgashte",
+     "en": "lost"
+    },
+    {
+     "fa": "باز آید",
+     "tr": "bāz āyad",
+     "en": "comes back (Mass: barmigarde)"
+    },
+    {
+     "fa": "به",
+     "tr": "be",
+     "en": "to"
+    },
+    {
+     "fa": "کنعان",
+     "tr": "kan’ān",
+     "en": "Canaan"
+    },
+    {
+     "fa": "غم",
+     "tr": "gham",
+     "en": "grief"
+    },
+    {
+     "fa": "مخور",
+     "tr": "makhor",
+     "en": "don’t eat! (Mass: nakhor)"
+    },
+    {
+     "fa": "کلبه‌ی احزان",
+     "tr": "kolbe-ye ahzān",
+     "en": "hut of sorrows"
+    },
+    {
+     "fa": "شود",
+     "tr": "shavad",
+     "en": "becomes (Mass: mishe)"
+    },
+    {
+     "fa": "روزی",
+     "tr": "ruzi",
+     "en": "one day"
+    },
+    {
+     "fa": "گلستان",
+     "tr": "golestān",
+     "en": "rose garden"
+    },
+    {
+     "fa": "ای دل",
+     "tr": "ey del",
+     "en": "O heart"
+    },
+    {
+     "fa": "غمدیده",
+     "tr": "ghamdide",
+     "en": "that has seen grief"
+    },
+    {
+     "fa": "حالت",
+     "tr": "hālat",
+     "en": "your state (Mass: hālet)"
+    },
+    {
+     "fa": "به",
+     "tr": "beh",
+     "en": "better, well"
+    },
+    {
+     "fa": "دل بد مکن",
+     "tr": "del bad makon",
+     "en": "don’t lose hope (“don’t make your heart bad”)"
+    },
+    {
+     "fa": "وین",
+     "tr": "vin",
+     "en": "and this"
+    },
+    {
+     "fa": "سر",
+     "tr": "sar",
+     "en": "head"
+    },
+    {
+     "fa": "شوریده",
+     "tr": "shuride",
+     "en": "frantic, wild"
+    },
+    {
+     "fa": "به سامان",
+     "tr": "be sāmān",
+     "en": "into order"
+    }
+   ],
+   "answer": "What’s missing comes back, and the sad house blooms. The kindest fāl in the book."
+  },
+  {
+   "number": 183,
+   "name": "Rescue before dawn",
+   "lines": [
+    {
+     "fa": "دوش وقتِ سحر از غصه نجاتم دادند",
+     "tr": "dush vaght-e sahar az ghosse nejātam dādand",
+     "en": "Last night, just before dawn, they set me free from sorrow,",
+     "audio": "audio/tts/0d37ee88d3b2.mp3"
+    },
+    {
+     "fa": "واندر آن ظلمتِ شب آبِ حیاتم دادند",
+     "tr": "vandar ān zolmat-e shab āb-e hayātam dādand",
+     "en": "and in that darkness of night they gave me the water of life.",
+     "audio": "audio/tts/0fda7e0d04de.mp3"
+    }
+   ],
+   "audio": "audio/tts/scene_62c42bc221b0.mp3",
+   "gloss": [
+    {
+     "fa": "دوش",
+     "tr": "dush",
+     "en": "last night (Mass: dishab)"
+    },
+    {
+     "fa": "وقتِ سحر",
+     "tr": "vaght-e sahar",
+     "en": "the time before dawn"
+    },
+    {
+     "fa": "از",
+     "tr": "az",
+     "en": "from"
+    },
+    {
+     "fa": "غصه",
+     "tr": "ghosse",
+     "en": "sorrow"
+    },
+    {
+     "fa": "نجاتم",
+     "tr": "nejātam",
+     "en": "rescue, to me"
+    },
+    {
+     "fa": "دادند",
+     "tr": "dādand",
+     "en": "they gave (Mass: dādan)"
+    },
+    {
+     "fa": "واندر",
+     "tr": "vandar",
+     "en": "and in"
+    },
+    {
+     "fa": "آن",
+     "tr": "ān",
+     "en": "that (Mass: un)"
+    },
+    {
+     "fa": "ظلمتِ شب",
+     "tr": "zolmat-e shab",
+     "en": "the dark of night"
+    },
+    {
+     "fa": "آبِ حیاتم",
+     "tr": "āb-e hayātam",
+     "en": "the water of life, to me"
+    }
+   ],
+   "answer": "Yes, after a wait. The help comes at the darkest hour."
+  },
+  {
+   "number": 115,
+   "name": "The tree of friendship",
+   "lines": [
+    {
+     "fa": "درختِ دوستی بنشان که کامِ دل به بار آرد",
+     "tr": "derakht-e dusti benshān ke kām-e del be bār ārad",
+     "en": "Plant the tree of friendship: its fruit is the heart’s desire.",
+     "audio": "audio/tts/1e16b566a74d.mp3"
+    },
+    {
+     "fa": "نهالِ دشمنی برکن که رنجِ بی‌شمار آرد",
+     "tr": "nahāl-e doshmani bar kan ke ranj-e bishomār ārad",
+     "en": "Pull up the sapling of enmity: it brings pains past counting.",
+     "audio": "audio/tts/07e7d4cf1719.mp3"
+    }
+   ],
+   "audio": "audio/tts/scene_d7bd54aa40df.mp3",
+   "gloss": [
+    {
+     "fa": "درختِ دوستی",
+     "tr": "derakht-e dusti",
+     "en": "tree of friendship"
+    },
+    {
+     "fa": "بنشان",
+     "tr": "benshān",
+     "en": "plant! (“make it sit,” from neshastan)"
+    },
+    {
+     "fa": "که",
+     "tr": "ke",
+     "en": "because, for"
+    },
+    {
+     "fa": "کامِ دل",
+     "tr": "kām-e del",
+     "en": "the heart’s desire"
+    },
+    {
+     "fa": "به بار آرد",
+     "tr": "be bār ārad",
+     "en": "brings to fruit (Mass: miyāre)"
+    },
+    {
+     "fa": "نهالِ دشمنی",
+     "tr": "nahāl-e doshmani",
+     "en": "sapling of enmity"
+    },
+    {
+     "fa": "برکن",
+     "tr": "bar kan",
+     "en": "pull up!"
+    },
+    {
+     "fa": "رنج",
+     "tr": "ranj",
+     "en": "pain, trouble"
+    },
+    {
+     "fa": "بی‌شمار",
+     "tr": "bishomār",
+     "en": "countless"
+    },
+    {
+     "fa": "آرد",
+     "tr": "ārad",
+     "en": "brings"
+    }
+   ],
+   "answer": "Advice, not a forecast. Make the call. Drop the grudge."
+  },
+  {
+   "number": 179,
+   "name": "It won’t last",
+   "lines": [
+    {
+     "fa": "رسید مژده که ایامِ غم نخواهد ماند",
+     "tr": "resid mozhde ke ayyām-e gham nakhāhad mānd",
+     "en": "Good news has come: the days of grief won’t last.",
+     "audio": "audio/tts/4722f83b8f5a.mp3"
+    },
+    {
+     "fa": "چنان نماند، چنین نیز هم نخواهد ماند",
+     "tr": "chonān namānd, chonin niz ham nakhāhad mānd",
+     "en": "That didn’t last, and this won’t last either.",
+     "audio": "audio/tts/ac8494f62cdb.mp3"
+    }
+   ],
+   "audio": "audio/tts/scene_5ed16abd713c.mp3",
+   "gloss": [
+    {
+     "fa": "رسید",
+     "tr": "resid",
+     "en": "arrived"
+    },
+    {
+     "fa": "مژده",
+     "tr": "mozhde",
+     "en": "good news"
+    },
+    {
+     "fa": "که",
+     "tr": "ke",
+     "en": "that"
+    },
+    {
+     "fa": "ایامِ غم",
+     "tr": "ayyām-e gham",
+     "en": "days of grief"
+    },
+    {
+     "fa": "نخواهد ماند",
+     "tr": "nakhāhad mānd",
+     "en": "will not stay (Mass: nemimune)"
+    },
+    {
+     "fa": "چنان",
+     "tr": "chonān",
+     "en": "like that"
+    },
+    {
+     "fa": "نماند",
+     "tr": "namānd",
+     "en": "didn’t stay (Mass: namund)"
+    },
+    {
+     "fa": "چنین",
+     "tr": "chonin",
+     "en": "like this"
+    },
+    {
+     "fa": "نیز هم",
+     "tr": "niz ham",
+     "en": "also, too"
+    }
+   ],
+   "answer": "Whatever is hard is already on its way out the door."
+  },
+  {
+   "number": 374,
+   "name": "Split the sky",
+   "lines": [
+    {
+     "fa": "بیا تا گل برافشانیم و می در ساغر اندازیم",
+     "tr": "biyā tā gol bar afshānim o mey dar sāghar andāzim",
+     "en": "Come, let’s scatter flowers and pour wine in the cup,",
+     "audio": "audio/tts/53940836a637.mp3"
+    },
+    {
+     "fa": "فلک را سقف بشکافیم و طرحی نو دراندازیم",
+     "tr": "falak rā saghf beshkāfim o tarhi now dar andāzim",
+     "en": "split open the roof of the sky, and draw up a new design.",
+     "audio": "audio/tts/fb767e36afb5.mp3"
+    }
+   ],
+   "audio": "audio/tts/scene_474e2d254133.mp3",
+   "gloss": [
+    {
+     "fa": "بیا",
+     "tr": "biyā",
+     "en": "come!"
+    },
+    {
+     "fa": "تا",
+     "tr": "tā",
+     "en": "so that"
+    },
+    {
+     "fa": "گل",
+     "tr": "gol",
+     "en": "flower"
+    },
+    {
+     "fa": "برافشانیم",
+     "tr": "bar afshānim",
+     "en": "let’s scatter"
+    },
+    {
+     "fa": "می",
+     "tr": "mey",
+     "en": "wine"
+    },
+    {
+     "fa": "در ساغر",
+     "tr": "dar sāghar",
+     "en": "in the cup"
+    },
+    {
+     "fa": "اندازیم",
+     "tr": "andāzim",
+     "en": "let’s pour (“let’s throw”)"
+    },
+    {
+     "fa": "فلک را",
+     "tr": "falak rā",
+     "en": "the sky (+ object marker)"
+    },
+    {
+     "fa": "سقف",
+     "tr": "saghf",
+     "en": "roof"
+    },
+    {
+     "fa": "بشکافیم",
+     "tr": "beshkāfim",
+     "en": "let’s split"
+    },
+    {
+     "fa": "طرحی",
+     "tr": "tarhi",
+     "en": "a design"
+    },
+    {
+     "fa": "نو",
+     "tr": "now",
+     "en": "new, as in Nowruz"
+    },
+    {
+     "fa": "دراندازیم",
+     "tr": "dar andāzim",
+     "en": "let’s lay out"
+    }
+   ],
+   "answer": "Start the new thing, and start it big. All four verbs are your Chapter 4 “let’s.”"
+  },
+  {
+   "number": 166,
+   "name": "The long night ends",
+   "lines": [
+    {
+     "fa": "روزِ هجران و شبِ فُرقتِ یار آخر شد",
+     "tr": "ruz-e hejrān o shab-e forghat-e yār ākhar shod",
+     "en": "The day of parting and the night away from the one I love are over.",
+     "audio": "audio/tts/3311ec0a8596.mp3"
+    },
+    {
+     "fa": "زدم این فال و گذشت اختر و کار آخر شد",
+     "tr": "zadam in fāl o gozasht akhtar o kār ākhar shod",
+     "en": "I drew this fāl, the bad star passed, and it was done.",
+     "audio": "audio/tts/04add4040eb6.mp3"
+    }
+   ],
+   "audio": "audio/tts/scene_0aa2d11f989b.mp3",
+   "gloss": [
+    {
+     "fa": "روزِ هجران",
+     "tr": "ruz-e hejrān",
+     "en": "day of parting"
+    },
+    {
+     "fa": "شبِ فُرقت",
+     "tr": "shab-e forghat",
+     "en": "night of separation"
+    },
+    {
+     "fa": "یار",
+     "tr": "yār",
+     "en": "beloved, friend"
+    },
+    {
+     "fa": "آخر شد",
+     "tr": "ākhar shod",
+     "en": "ended"
+    },
+    {
+     "fa": "زدم",
+     "tr": "zadam",
+     "en": "I struck, I drew"
+    },
+    {
+     "fa": "این فال",
+     "tr": "in fāl",
+     "en": "this fāl"
+    },
+    {
+     "fa": "گذشت",
+     "tr": "gozasht",
+     "en": "passed"
+    },
+    {
+     "fa": "اختر",
+     "tr": "akhtar",
+     "en": "star"
+    },
+    {
+     "fa": "کار",
+     "tr": "kār",
+     "en": "the matter"
+    }
+   ],
+   "answer": "Hafez wrote this one about drawing a fāl. The wait is over."
+  }
+ ],
+ "table": [
+  {
+   "fa": "یلدا مبارک!",
+   "tr": "yaldā mobārak!",
+   "en": "Happy Yalda!",
+   "audio": "audio/tts/ecabafca1f4d.mp3"
+  },
+  {
+   "fa": "امشب بلندترین شبِ ساله.",
+   "tr": "emshab bolandtarin shab-e sāle.",
+   "en": "Tonight is the longest night of the year.",
+   "audio": "audio/tts/f392a66a5b55.mp3"
+  },
+  {
+   "fa": "انار می‌خوای؟",
+   "tr": "anār mikhāy?",
+   "en": "Do you want pomegranate?",
+   "audio": "audio/tts/191b88e7f03b.mp3"
+  },
+  {
+   "fa": "هندونه بیار!",
+   "tr": "hendune biyār!",
+   "en": "Bring the watermelon!",
+   "w": "هندوانه بیار!",
+   "wtr": "hendevāne biyār!",
+   "audio": "audio/tts/525548b8e815.mp3"
+  },
+  {
+   "fa": "امشب نخوابیم!",
+   "tr": "emshab nakhābim!",
+   "en": "Let’s not sleep tonight!",
+   "audio": "audio/tts/80526fcc50cb.mp3"
+  }
+ ],
+ "asking": [
+  {
+   "fa": "یه فال بگیریم!",
+   "tr": "ye fāl begirim!",
+   "en": "Let’s draw a fāl!",
+   "audio": "audio/tts/e8c9d980168a.mp3"
+  },
+  {
+   "fa": "نیت کن!",
+   "tr": "niyyat kon!",
+   "en": "Make your wish! (silently)",
+   "audio": "audio/tts/8a820b624154.mp3"
+  },
+  {
+   "fa": "نوبتِ توئه.",
+   "tr": "nowbat-e to-e.",
+   "en": "It’s your turn.",
+   "audio": "audio/tts/0745f8807091.mp3"
+  },
+  {
+   "fa": "تو بخون!",
+   "tr": "to bekhun!",
+   "en": "You read it!",
+   "audio": "audio/tts/47c8fceb21c2.mp3"
+  },
+  {
+   "fa": "یعنی چی؟",
+   "tr": "ya’ni chi?",
+   "en": "What does it mean?",
+   "audio": "audio/tts/15a6f541e19e.mp3"
+  },
+  {
+   "fa": "فالت خوبه!",
+   "tr": "fālet khube!",
+   "en": "Your fāl is a good one!",
+   "audio": "audio/tts/c65b06a37888.mp3"
+  }
+ ],
+ "riddleIntro": "Riddles are an old Yalda custom. The Persian word is chistān, from chist, “what is it?” Read each one slowly, act it out, and end with “chiye?” (what is it?). The girls can answer in either language. Then say “hālā to begu!” and let them make one up.",
+ "riddleAsk": [
+  {
+   "fa": "چیه؟",
+   "tr": "chiye?",
+   "en": "What is it?",
+   "audio": "audio/tts/1d8e5a1529e8.mp3"
+  },
+  {
+   "fa": "حالا تو بگو!",
+   "tr": "hālā to begu!",
+   "en": "Now you say one!",
+   "audio": "audio/tts/f173d1dd11ba.mp3"
+  }
+ ],
+ "riddles": [
+  {
+   "lines": [
+    {
+     "fa": "قرمزه، گرده، تاج داره.",
+     "tr": "ghermeze, gerde, tāj dāre.",
+     "en": "It’s red, it’s round, it has a crown.",
+     "audio": "audio/tts/5e1bb6b1a217.mp3"
+    }
+   ],
+   "answer": {
+    "fa": "انار",
+    "tr": "anār",
+    "en": "a pomegranate",
+    "audio": "audio/tts/c96a46ac8091.mp3"
+   }
+  },
+  {
+   "lines": [
+    {
+     "fa": "بیرونش سبزه، توش قرمزه.",
+     "tr": "birunesh sabze, tush ghermeze.",
+     "en": "Outside it’s green, inside it’s red.",
+     "audio": "audio/tts/c375c287aee9.mp3"
+    }
+   ],
+   "answer": {
+    "fa": "هندونه",
+    "tr": "hendune",
+    "en": "a watermelon",
+    "audio": "audio/tts/ac6da4ac63c7.mp3"
+   }
+  },
+  {
+   "lines": [
+    {
+     "fa": "سیاهه، بلنده، فردا تموم می‌شه.",
+     "tr": "siyāhe, bolande, fardā tamum mishe.",
+     "en": "It’s black, it’s long, and tomorrow it’s over.",
+     "audio": "audio/tts/710b40798363.mp3"
+    }
+   ],
+   "answer": {
+    "fa": "شبِ یلدا",
+    "tr": "shab-e yaldā",
+    "en": "Yalda night",
+    "audio": "audio/tts/1ee060579530.mp3"
+   }
+  }
+ ],
+ "talk": {
+  "topic": "The longest night",
+  "openers": [
+   {
+    "fa": "امشب چی بخوریم؟",
+    "tr": "emshab chi bokhorim?",
+    "en": "What should we eat tonight?",
+    "audio": "audio/tts/e7114353b978.mp3"
+   },
+   {
+    "fa": "پارسال یلدا چی کار کردیم؟",
+    "tr": "pārsāl yaldā chi kār kardim?",
+    "en": "What did we do last year for Yalda?",
+    "audio": "audio/tts/384293f5364b.mp3"
+   },
+   {
+    "fa": "اول کی نیت کنه؟",
+    "tr": "avval ki niyyat kone?",
+    "en": "Who should make a wish first?",
+    "audio": "audio/tts/a9ae6c511895.mp3"
+   }
+  ],
+  "practice": [
+   {
+    "fa": "یلدا مبارک",
+    "tr": "yaldā mobārak"
+   },
+   {
+    "fa": "یه فال بگیریم",
+    "tr": "ye fāl begirim"
+   },
+   {
+    "fa": "نوبتِ توئه",
+    "tr": "nowbat-e to-e"
+   },
+   {
+    "fa": "غم مخور",
+    "tr": "gham makhor"
+   }
+  ],
+  "massNote": "Tell Sam and the girls about one Yalda you remember, in simple Farsi: who was there, what you ate, who read the Hafez. The poems on the printed page are in English letters, so either of you can read them aloud."
+ }
+}
