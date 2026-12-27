@@ -59,6 +59,10 @@ Each day also has **In your notebook**: 10 minutes of paper tasks, with a printa
 - The subjunctive (`subjunctive`, `neg_subjunctive`) is added to every variant by `add_subjunctives()` in its own voice scope at the end of `build_verbs()`, mostly by swapping mi- for be-/bo- (`SUBJ_FROM_PRESENT`). A new verb needs an entry there, or explicit rows in `SUBJ_SPECS` if it's irregular. Compounds of kardan and shodan drop the be- (sabr konam). The app shows the column and drills it only once Chapter 4 exists.
 
 - The Yalda page is a one-off kit, not a chapter: `tools/build_yalda.py` writes `data/yalda.json`. Its Home page card appears only between the `show` dates; the December 21 milestone on the course map always links to it. The app deals its six fāls at random because neither Sam nor Mass can read the Divan. Chapter 5 should build on this page (its poem is ghazal 255) instead of repeating it. Its new words (anār, hendune, ājil, fāl, niyyat) aren't in the word list yet; add them with Chapter 5.
+- The review units are one-offs between chapters. `tools/build_review4.py` writes `data/review-4.json` (loaded as chapter `4.5`, labeled "Review 1") and `data/reference.json` (the alphabet page and verb sheet). Run it after the chapter builders. It teaches no new words and reads old scenes from the chapter files. Every verb in the bank must be in one of its `verb_groups()`, or it refuses to build, so add new verbs there too.
+- Ids in the app can contain a dot (chapter 4.5): look elements up with `byId()`, not `$('#…')`.
+- Review-only step types: checkup, snapshot, roleplay, alpha, verbsheet, fourways, shift, saga, bingo, games; question type: scene. Role-play is scripted (he says a given line), so it doesn't break the no-unscripted-speaking rule.
+- The app counts misses on verbs, letters, and sound pairs (`farsi_misses`; a right answer takes one off), and the drills favor them. Words use the spaced-repetition schedule instead.
 
 ## Audio
 
@@ -69,9 +73,9 @@ Each day also has **In your notebook**: 10 minutes of paper tasks, with a printa
 
 ## The app
 
-- One static web app (`index.html`, `app.js`, `style.css`), no build step, serving every chapter from the data files. Routes: `#dashboard`, `#map`, `#chapter/N`, `#chapter/N/day/D`, `#flashcards`, `#wordlog`, `#print/N/D` (tracing sheet), `#labels/N` (kitchen labels), `#yalda` and `#yalda/print` (Yalda night).
+- One static web app (`index.html`, `app.js`, `style.css`), no build step, serving every chapter from the data files. Routes: `#dashboard`, `#map`, `#chapter/N`, `#chapter/N/day/D`, `#flashcards`, `#wordlog`, `#print/N/D` (tracing sheet), `#labels/N` (kitchen labels), `#yalda` and `#yalda/print` (Yalda night), `#alphabet` and `#verbs` (reference pages, each with `/print`), `#bingo/print`.
 - All Persian is drawn through `fa()` / `faChip()` in `app.js`, which attach phonetics and audio. Don't render Persian any other way.
-- Works on a laptop and on an iPhone. Progress, spaced-repetition state, and settings live in localStorage (prefix `farsi_`). Hosted on GitHub Pages at https://sam-osterhout.github.io/farsi-with-mass/.
+- Works on a laptop and on an iPhone. Progress, spaced-repetition state, and settings live in localStorage (prefix `farsi_`); the before-and-after recordings live in IndexedDB and never leave the browser. Hosted on GitHub Pages at https://sam-osterhout.github.io/farsi-with-mass/.
 - Design: Persian blue, turquoise, coral, and sand; Vazirmatn for Persian; Crimson Pro and DM Sans for English.
 
 ## Files

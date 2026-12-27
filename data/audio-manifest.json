@@ -9683,5 +9683,787 @@
  "audio/tts/a9ae6c511895.mp3": {
   "text": "اول کی نیت کنه؟",
   "voice": "d"
+ },
+ "audio/tts/2d61b1a5785d.mp3": {
+  "text": "سلام معصومه! من سامم.",
+  "voice": "f"
+ },
+ "audio/tts/95a072d1bffd.mp3": {
+  "text": "هر روز یه کم فارسی حرف می‌زنم.",
+  "voice": "f"
+ },
+ "audio/tts/13d78144a436.mp3": {
+  "text": "دیروز رفتم سرِ کار. خیلی خسته شدم.",
+  "voice": "f"
+ },
+ "audio/tts/935bc6878313.mp3": {
+  "text": "امشب می‌خوام با تو شام بخورم.",
+  "voice": "f"
+ },
+ "audio/tts/df0d52d3dc02.mp3": {
+  "text": "بعدش باید بریم همسایه رو ببینیم!",
+  "voice": "f"
+ },
+ "audio/tts/5d01c6b09455.mp3": {
+  "text": "الف",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/def6e6c69f25.mp3": {
+  "text": "اسم",
+  "voice": "d"
+ },
+ "audio/tts/b7a7370e7086.mp3": {
+  "text": "بِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/44ebf5f096c0.mp3": {
+  "text": "بابا",
+  "voice": "f"
+ },
+ "audio/tts/3dc96cfbdc20.mp3": {
+  "text": "پِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/5d59c32779d3.mp3": {
+  "text": "تِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/32fd2dd4430c.mp3": {
+  "text": "ثِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/1f07afcd1de8.mp3": {
+  "text": "مثلاً",
+  "voice": "d"
+ },
+ "audio/tts/f5465bb9ae22.mp3": {
+  "text": "جیم",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/3afa2a10658b.mp3": {
+  "text": "چِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/21f5af36219f.mp3": {
+  "text": "حِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/12eee8270572.mp3": {
+  "text": "خِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/1bbb87aad48a.mp3": {
+  "text": "دال",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/8012ec594d1e.mp3": {
+  "text": "ذال",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/9b2b6d0865de.mp3": {
+  "text": "رِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/1701c5608cc2.mp3": {
+  "text": "زِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/e403ecb3aeed.mp3": {
+  "text": "ژِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/baee626f64cd.mp3": {
+  "text": "سین",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/48c5ab57ea09.mp3": {
+  "text": "شین",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/88c438f21c1c.mp3": {
+  "text": "صاد",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/3697e02d3e19.mp3": {
+  "text": "ضاد",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/45960b089f83.mp3": {
+  "text": "طا",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/6fbd50d412dc.mp3": {
+  "text": "ظا",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/0b635bd38017.mp3": {
+  "text": "عین",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/7e1d13cb297c.mp3": {
+  "text": "عجله",
+  "voice": "d"
+ },
+ "audio/tts/510199ee0e18.mp3": {
+  "text": "غین",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/d283ee2bd041.mp3": {
+  "text": "فِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/f577942fb77c.mp3": {
+  "text": "قاف",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/1b3785014946.mp3": {
+  "text": "کاف",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/4a70f097437b.mp3": {
+  "text": "کجا",
+  "voice": "d"
+ },
+ "audio/tts/914625a4282a.mp3": {
+  "text": "گاف",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/e52ccbd08ec4.mp3": {
+  "text": "لام",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/38290fc2b27b.mp3": {
+  "text": "میم",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/c82b964ad9ba.mp3": {
+  "text": "نون",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/57127b3c5f61.mp3": {
+  "text": "واو",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/166623981fce.mp3": {
+  "text": "هِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/abcc1be2d821.mp3": {
+  "text": "یِ",
+  "voice": "d",
+  "rate": "-10%"
+ },
+ "audio/tts/312c8ad965d0.mp3": {
+  "text": "یواش",
+  "voice": "f"
+ },
+ "audio/tts/scene_2962ecd46499.mp3": {
+  "concat": [
+   "audio/tts/5d01c6b09455.mp3",
+   "audio/tts/b7a7370e7086.mp3",
+   "audio/tts/3dc96cfbdc20.mp3",
+   "audio/tts/5d59c32779d3.mp3",
+   "audio/tts/32fd2dd4430c.mp3",
+   "audio/tts/f5465bb9ae22.mp3",
+   "audio/tts/3afa2a10658b.mp3",
+   "audio/tts/21f5af36219f.mp3",
+   "audio/tts/12eee8270572.mp3",
+   "audio/tts/1bbb87aad48a.mp3",
+   "audio/tts/8012ec594d1e.mp3",
+   "audio/tts/9b2b6d0865de.mp3",
+   "audio/tts/1701c5608cc2.mp3",
+   "audio/tts/e403ecb3aeed.mp3",
+   "audio/tts/baee626f64cd.mp3",
+   "audio/tts/48c5ab57ea09.mp3",
+   "audio/tts/88c438f21c1c.mp3",
+   "audio/tts/3697e02d3e19.mp3",
+   "audio/tts/45960b089f83.mp3",
+   "audio/tts/6fbd50d412dc.mp3",
+   "audio/tts/0b635bd38017.mp3",
+   "audio/tts/510199ee0e18.mp3",
+   "audio/tts/d283ee2bd041.mp3",
+   "audio/tts/f577942fb77c.mp3",
+   "audio/tts/1b3785014946.mp3",
+   "audio/tts/914625a4282a.mp3",
+   "audio/tts/e52ccbd08ec4.mp3",
+   "audio/tts/38290fc2b27b.mp3",
+   "audio/tts/c82b964ad9ba.mp3",
+   "audio/tts/57127b3c5f61.mp3",
+   "audio/tts/166623981fce.mp3",
+   "audio/tts/abcc1be2d821.mp3"
+  ],
+  "gap": 0.35
+ },
+ "audio/tts/52d1f9e45754.mp3": {
+  "text": "صبح",
+  "voice": "f"
+ },
+ "audio/tts/7a89a18239d0.mp3": {
+  "text": "مرورِ بزرگ",
+  "voice": "f"
+ },
+ "audio/tts/4013d058f70a.mp3": {
+  "text": "صبح بخیر! بیدار شو، شنبه‌ست.",
+  "voice": "d"
+ },
+ "audio/tts/a7056729edba.mp3": {
+  "text": "شنبه‌ست؟ پس بذار بخوابم!",
+  "voice": "f"
+ },
+ "audio/tts/79790cc304ee.mp3": {
+  "text": "ساعت نه و نیمه. بلند شو، صبحونه حاضره.",
+  "voice": "d"
+ },
+ "audio/tts/2e15fcd71202.mp3": {
+  "text": "دیشب خوب نخوابیدم. خیلی خسته‌ام.",
+  "voice": "f"
+ },
+ "audio/tts/b870bd5de45a.mp3": {
+  "text": "چرا؟ مریضی؟",
+  "voice": "d"
+ },
+ "audio/tts/1bc14642c7fd.mp3": {
+  "text": "نه، خوبم. فقط دیر خوابیدم.",
+  "voice": "f"
+ },
+ "audio/tts/ae2c790665dd.mp3": {
+  "text": "بیا بشین. چای می‌خوای؟",
+  "voice": "d"
+ },
+ "audio/tts/6be3d8fff303.mp3": {
+  "text": "آره، مرسی. نون و پنیر داریم؟",
+  "voice": "f"
+ },
+ "audio/tts/b4f17bfe1963.mp3": {
+  "text": "پنیر داریم، ولی نون نداریم. یادم رفت بخرم.",
+  "voice": "d"
+ },
+ "audio/tts/d6f82b224347.mp3": {
+  "text": "باشه، من می‌رم می‌خرم.",
+  "voice": "f"
+ },
+ "audio/tts/3cfe51cadc18.mp3": {
+  "text": "اول چایتو بخور! عجله نکن.",
+  "voice": "d"
+ },
+ "audio/tts/21cc06d65fca.mp3": {
+  "text": "بچه‌ها کجان؟",
+  "voice": "f"
+ },
+ "audio/tts/86fffbdd3048.mp3": {
+  "text": "هنوز خوابن.",
+  "voice": "d"
+ },
+ "audio/tts/3ad8c7f88f49.mp3": {
+  "text": "خب، امروز چی کار کنیم؟",
+  "voice": "f"
+ },
+ "audio/tts/0cda1aaa4dab.mp3": {
+  "text": "من می‌خوام برم خرید. بعدش باید بریم پیشِ مامانت.",
+  "voice": "d"
+ },
+ "audio/tts/e0df3b617acd.mp3": {
+  "text": "امروز؟ حالشو ندارم…",
+  "voice": "f"
+ },
+ "audio/tts/ef335e89bcc0.mp3": {
+  "text": "باید بیای! مامانت داره غذا می‌پزه.",
+  "voice": "d"
+ },
+ "audio/tts/67c1456905fb.mp3": {
+  "text": "پس بریم! گشنمه!",
+  "voice": "f"
+ },
+ "audio/tts/scene_dcb816de16d4.mp3": {
+  "concat": [
+   "audio/tts/4013d058f70a.mp3",
+   "audio/tts/a7056729edba.mp3",
+   "audio/tts/79790cc304ee.mp3",
+   "audio/tts/2e15fcd71202.mp3",
+   "audio/tts/b870bd5de45a.mp3",
+   "audio/tts/1bc14642c7fd.mp3",
+   "audio/tts/ae2c790665dd.mp3",
+   "audio/tts/6be3d8fff303.mp3",
+   "audio/tts/b4f17bfe1963.mp3",
+   "audio/tts/d6f82b224347.mp3",
+   "audio/tts/3cfe51cadc18.mp3",
+   "audio/tts/21cc06d65fca.mp3",
+   "audio/tts/86fffbdd3048.mp3",
+   "audio/tts/3ad8c7f88f49.mp3",
+   "audio/tts/0cda1aaa4dab.mp3",
+   "audio/tts/e0df3b617acd.mp3",
+   "audio/tts/ef335e89bcc0.mp3",
+   "audio/tts/67c1456905fb.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/6d86bf646acc.mp3": {
+  "text": "شنبه صبح",
+  "voice": "d"
+ },
+ "audio/tts/9fb2612fbb64.mp3": {
+  "text": "امروز چی کار کنیم؟",
+  "voice": "f"
+ },
+ "audio/tts/5f46be52e813.mp3": {
+  "text": "همه تو ماشینن؟",
+  "voice": "f"
+ },
+ "audio/tts/0264d80818b2.mp3": {
+  "text": "آره. کمربندتو ببند!",
+  "voice": "d"
+ },
+ "audio/tts/c79dcb6891e2.mp3": {
+  "text": "باشه، باشه. بریم!",
+  "voice": "f"
+ },
+ "audio/tts/3885a50a4ef8.mp3": {
+  "text": "امروز تو می‌رونی؟",
+  "voice": "d"
+ },
+ "audio/tts/193ab25513fe.mp3": {
+  "text": "آره. دیروز تو روندی.",
+  "voice": "f"
+ },
+ "audio/tts/1c32c1028a4e.mp3": {
+  "text": "ببین! جاده خیلی شلوغه.",
+  "voice": "d"
+ },
+ "audio/tts/f38977fc4436.mp3": {
+  "text": "وای، دیر می‌شه. به مامانم بگم؟",
+  "voice": "f"
+ },
+ "audio/tts/b34a489bf0ae.mp3": {
+  "text": "آره، بهش بگو ساعتِ دو میایم.",
+  "voice": "d"
+ },
+ "audio/tts/7dc671713f5c.mp3": {
+  "text": "بهش گفتم. می‌گه عجله نکنین.",
+  "voice": "f"
+ },
+ "audio/tts/e32e8989a12a.mp3": {
+  "text": "خب، این هفته چی کار کردی؟ هیچی نگفتی!",
+  "voice": "d"
+ },
+ "audio/tts/d838829b10fa.mp3": {
+  "text": "سرم خیلی شلوغ بود. سه‌شنبه چهار تا جلسه داشتم.",
+  "voice": "f"
+ },
+ "audio/tts/419190f64e2b.mp3": {
+  "text": "چهار تا! خسته نباشی.",
+  "voice": "d"
+ },
+ "audio/tts/d8e92b0a4bb0.mp3": {
+  "text": "مرسی. تو چی کار کردی؟",
+  "voice": "f"
+ },
+ "audio/tts/c5d90921e0ce.mp3": {
+  "text": "من پریروز یه لباس خریدم. خیلی ارزون بود!",
+  "voice": "d"
+ },
+ "audio/tts/afd9ffba05ad.mp3": {
+  "text": "نشونم بده!",
+  "voice": "f"
+ },
+ "audio/tts/b3ad1710a1e3.mp3": {
+  "text": "الان نه! داری می‌رونی!",
+  "voice": "d"
+ },
+ "audio/tts/7c0e584a437f.mp3": {
+  "text": "راست می‌گی. وای… بنزین نداریم!",
+  "voice": "f"
+ },
+ "audio/tts/be61697c0513.mp3": {
+  "text": "نگفتم؟! همیشه یادت می‌ره!",
+  "voice": "d"
+ },
+ "audio/tts/scene_ba90b798737e.mp3": {
+  "concat": [
+   "audio/tts/5f46be52e813.mp3",
+   "audio/tts/0264d80818b2.mp3",
+   "audio/tts/c79dcb6891e2.mp3",
+   "audio/tts/3885a50a4ef8.mp3",
+   "audio/tts/193ab25513fe.mp3",
+   "audio/tts/1c32c1028a4e.mp3",
+   "audio/tts/f38977fc4436.mp3",
+   "audio/tts/b34a489bf0ae.mp3",
+   "audio/tts/7dc671713f5c.mp3",
+   "audio/tts/e32e8989a12a.mp3",
+   "audio/tts/d838829b10fa.mp3",
+   "audio/tts/419190f64e2b.mp3",
+   "audio/tts/d8e92b0a4bb0.mp3",
+   "audio/tts/c5d90921e0ce.mp3",
+   "audio/tts/afd9ffba05ad.mp3",
+   "audio/tts/b3ad1710a1e3.mp3",
+   "audio/tts/7c0e584a437f.mp3",
+   "audio/tts/be61697c0513.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/87425eaae92b.mp3": {
+  "text": "گوش بده",
+  "voice": "f"
+ },
+ "audio/tts/697e869b04dc.mp3": {
+  "text": "دیر شد",
+  "voice": "d"
+ },
+ "audio/tts/f87bbd1655e7.mp3": {
+  "text": "نباید بفهمه",
+  "voice": "f"
+ },
+ "audio/tts/32595fbc6b61.mp3": {
+  "text": "این هفته چی کار کردی؟",
+  "voice": "d"
+ },
+ "audio/tts/88245d09e4eb.mp3": {
+  "text": "فعل‌ها",
+  "voice": "d"
+ },
+ "audio/tts/5c15a055e7bb.mp3": {
+  "text": "هر روز می‌رم پارک.",
+  "voice": "f"
+ },
+ "audio/tts/f5a2a8deddee.mp3": {
+  "text": "دیروز رفتم پارک.",
+  "voice": "d"
+ },
+ "audio/tts/b00f342fb894.mp3": {
+  "text": "می‌خوام برم پارک.",
+  "voice": "f"
+ },
+ "audio/tts/30f022a9ab5f.mp3": {
+  "text": "برو پارک!",
+  "voice": "d"
+ },
+ "audio/tts/587580b249c7.mp3": {
+  "text": "هر هفته نون می‌خرم.",
+  "voice": "f"
+ },
+ "audio/tts/f17939d57546.mp3": {
+  "text": "دیروز نون خریدم.",
+  "voice": "d"
+ },
+ "audio/tts/a1385dcfda78.mp3": {
+  "text": "باید نون بخرم.",
+  "voice": "f"
+ },
+ "audio/tts/bd5203b4089a.mp3": {
+  "text": "نون بخر!",
+  "voice": "d"
+ },
+ "audio/tts/3b8cccfe4b78.mp3": {
+  "text": "امروز شام می‌پزم.",
+  "voice": "f"
+ },
+ "audio/tts/146d6e497eee.mp3": {
+  "text": "دیشب شام پختم.",
+  "voice": "d"
+ },
+ "audio/tts/dc94c4f8571c.mp3": {
+  "text": "شاید شام بپزم.",
+  "voice": "f"
+ },
+ "audio/tts/05c412aa56a4.mp3": {
+  "text": "شام بپز!",
+  "voice": "d"
+ },
+ "audio/tts/fe48e1678b56.mp3": {
+  "text": "همیشه دیر می‌خوابم.",
+  "voice": "f"
+ },
+ "audio/tts/f623e2e31ecd.mp3": {
+  "text": "دیشب دیر خوابیدم.",
+  "voice": "d"
+ },
+ "audio/tts/6fcaca88b57d.mp3": {
+  "text": "بذار بخوابم!",
+  "voice": "f"
+ },
+ "audio/tts/961c7d19d7d5.mp3": {
+  "text": "بخواب!",
+  "voice": "d"
+ },
+ "audio/tts/c9f2fbe5db1e.mp3": {
+  "text": "الان میام.",
+  "voice": "f"
+ },
+ "audio/tts/f155a726c3d9.mp3": {
+  "text": "دیروز اومدم.",
+  "voice": "d"
+ },
+ "audio/tts/d0b241500389.mp3": {
+  "text": "باید زود بیام.",
+  "voice": "f"
+ },
+ "audio/tts/d8cdfd9c853f.mp3": {
+  "text": "زود بیا!",
+  "voice": "d"
+ },
+ "audio/tts/66ad34809adf.mp3": {
+  "text": "دیروز چی کار کردی؟",
+  "voice": "f"
+ },
+ "audio/tts/ef9a35fad964.mp3": {
+  "text": "فردا می‌خوای چی کار کنی؟",
+  "voice": "d"
+ },
+ "audio/tts/10856ce98b86.mp3": {
+  "text": "جمعه شبه. سام و معصومه تو همون رستورانن.",
+  "voice": "d"
+ },
+ "audio/tts/f71ec27a9480.mp3": {
+  "text": "ببین! همسایه اینجاست!",
+  "voice": "d"
+ },
+ "audio/tts/aa04657b259b.mp3": {
+  "text": "با اون خانومه؟",
+  "voice": "f"
+ },
+ "audio/tts/2063b6000acb.mp3": {
+  "text": "آره. مادرش هم هست. همه لباسِ رسمی پوشیدن!",
+  "voice": "d"
+ },
+ "audio/tts/c57599b2bd81.mp3": {
+  "text": "هیس! داره میاد اینجا!",
+  "voice": "d"
+ },
+ "audio/tts/2f77c1a587f2.mp3": {
+  "text": "سلام! شما همسایه‌ی منین، نه؟",
+  "voice": "f",
+  "rate": "-12%"
+ },
+ "audio/tts/c2d5cb379be0.mp3": {
+  "text": "آره! ما… ما هیچی ندیدیم!",
+  "voice": "d"
+ },
+ "audio/tts/374074675cdd.mp3": {
+  "text": "این خواهرمه. پاییز از تهران اومد.",
+  "voice": "f",
+  "rate": "-12%"
+ },
+ "audio/tts/f786282dc793.mp3": {
+  "text": "خواهرتون؟!",
+  "voice": "d"
+ },
+ "audio/tts/6ae3c56b0d13.mp3": {
+  "text": "پس بوقلمون برای اون بود!",
+  "voice": "f"
+ },
+ "audio/tts/9cea990a3e7c.mp3": {
+  "text": "آره! خواهرم همیشه شما رو از پنجره می‌بینه. می‌خواد با شما دوست بشه.",
+  "voice": "f",
+  "rate": "-12%"
+ },
+ "audio/tts/f2248e72a133.mp3": {
+  "text": "معصومه… پس کی جاسوسه؟",
+  "voice": "f"
+ },
+ "audio/tts/da6e0bd50a17.mp3": {
+  "text": "هیچی نگو. غذاتو بخور!",
+  "voice": "d"
+ },
+ "audio/tts/scene_e0f1efa7a141.mp3": {
+  "concat": [
+   "audio/tts/10856ce98b86.mp3",
+   "audio/tts/f71ec27a9480.mp3",
+   "audio/tts/aa04657b259b.mp3",
+   "audio/tts/2063b6000acb.mp3",
+   "audio/tts/192e005f160c.mp3",
+   "audio/tts/c57599b2bd81.mp3",
+   "audio/tts/2f77c1a587f2.mp3",
+   "audio/tts/c2d5cb379be0.mp3",
+   "audio/tts/374074675cdd.mp3",
+   "audio/tts/f786282dc793.mp3",
+   "audio/tts/6ae3c56b0d13.mp3",
+   "audio/tts/9cea990a3e7c.mp3",
+   "audio/tts/f2248e72a133.mp3",
+   "audio/tts/da6e0bd50a17.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/scene_9e4109e244dd.mp3": {
+  "concat": [
+   "audio/tts/scene_1b7e4ff08831.mp3",
+   "audio/tts/scene_60072725b958.mp3",
+   "audio/tts/scene_2f18c110dc3d.mp3",
+   "audio/tts/scene_b3f6a44337b1.mp3"
+  ],
+  "gap": 1.5
+ },
+ "audio/tts/2b7facdfea61.mp3": {
+  "text": "اینجا خیلی قشنگه!",
+  "voice": "d"
+ },
+ "audio/tts/72b686833757.mp3": {
+  "text": "آره. چی می‌خوای بخوری؟",
+  "voice": "f"
+ },
+ "audio/tts/355660b9af7d.mp3": {
+  "text": "نمی‌دونم. بذار فکر کنم… تو چی می‌خوری؟",
+  "voice": "d"
+ },
+ "audio/tts/4b7f31969700.mp3": {
+  "text": "من خیلی گشنمه. شاید دو تا غذا بخورم!",
+  "voice": "f"
+ },
+ "audio/tts/4ca67029be1f.mp3": {
+  "text": "هیس! یواش! اون آقا رو ببین.",
+  "voice": "d"
+ },
+ "audio/tts/6917072b63d1.mp3": {
+  "text": "نگاه نکن! پشتِ سرته.",
+  "voice": "d"
+ },
+ "audio/tts/14a2f357e3bd.mp3": {
+  "text": "پس چطوری ببینمش؟",
+  "voice": "f"
+ },
+ "audio/tts/76f244c7e8c1.mp3": {
+  "text": "یواش… یواش… دیدی؟",
+  "voice": "d"
+ },
+ "audio/tts/53e7e436113c.mp3": {
+  "text": "دیدم! خوابه!",
+  "voice": "f"
+ },
+ "audio/tts/0db0740fa92b.mp3": {
+  "text": "آره! خانومش هنوز داره باهاش حرف می‌زنه!",
+  "voice": "d"
+ },
+ "audio/tts/3f4b5315d2c6.mp3": {
+  "text": "بیچاره! شاید خیلی کار می‌کنه.",
+  "voice": "f"
+ },
+ "audio/tts/efc9f6f1f3bd.mp3": {
+  "text": "نه بابا، تنبله! همسایه‌ی ما هم همیشه خسته‌س.",
+  "voice": "d"
+ },
+ "audio/tts/79d931e852c6.mp3": {
+  "text": "هیس! خانومش داره نگاه می‌کنه!",
+  "voice": "f"
+ },
+ "audio/tts/2d55a3cda96f.mp3": {
+  "text": "وای! شاید فارسی بدونه!",
+  "voice": "d"
+ },
+ "audio/tts/03db394452e4.mp3": {
+  "text": "باید بریم؟",
+  "voice": "f"
+ },
+ "audio/tts/67a5a7b568bc.mp3": {
+  "text": "نه! من هنوز شام نخوردم!",
+  "voice": "d"
+ },
+ "audio/tts/ad8bc50385be.mp3": {
+  "text": "باشه. پس فقط از هوا حرف بزنیم.",
+  "voice": "f"
+ },
+ "audio/tts/01a1b9fb8820.mp3": {
+  "text": "هوا… خیلی خوبه!",
+  "voice": "d"
+ },
+ "audio/tts/scene_d56511228cc1.mp3": {
+  "concat": [
+   "audio/tts/2b7facdfea61.mp3",
+   "audio/tts/72b686833757.mp3",
+   "audio/tts/355660b9af7d.mp3",
+   "audio/tts/4b7f31969700.mp3",
+   "audio/tts/4ca67029be1f.mp3",
+   "audio/tts/230e6e78512e.mp3",
+   "audio/tts/6917072b63d1.mp3",
+   "audio/tts/14a2f357e3bd.mp3",
+   "audio/tts/76f244c7e8c1.mp3",
+   "audio/tts/53e7e436113c.mp3",
+   "audio/tts/0db0740fa92b.mp3",
+   "audio/tts/3f4b5315d2c6.mp3",
+   "audio/tts/efc9f6f1f3bd.mp3",
+   "audio/tts/79d931e852c6.mp3",
+   "audio/tts/2d55a3cda96f.mp3",
+   "audio/tts/03db394452e4.mp3",
+   "audio/tts/67a5a7b568bc.mp3",
+   "audio/tts/ad8bc50385be.mp3",
+   "audio/tts/01a1b9fb8820.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/61df4bfaa753.mp3": {
+  "text": "سرِ شام",
+  "voice": "d"
+ },
+ "audio/tts/b5a52d9d2472.mp3": {
+  "text": "بابا می‌گه بشین!",
+  "voice": "f"
+ },
+ "audio/tts/6db7dd5c5094.mp3": {
+  "text": "بابا می‌گه بلند شو!",
+  "voice": "d"
+ },
+ "audio/tts/61e66f306857.mp3": {
+  "text": "بیا!",
+  "voice": "f"
+ },
+ "audio/tts/edad00112b76.mp3": {
+  "text": "ساعتِ چهاره.",
+  "voice": "f"
+ },
+ "audio/tts/e945d71ff299.mp3": {
+  "text": "وقتِ شامه!",
+  "voice": "d"
+ },
+ "audio/tts/5213b9467bb4.mp3": {
+  "text": "رفتم بازار، یه سیب خریدم.",
+  "voice": "f"
+ },
+ "audio/tts/3f3b1b6fcbe4.mp3": {
+  "text": "نوبتِ توئه!",
+  "voice": "d"
+ },
+ "audio/tts/d44d50902e07.mp3": {
+  "text": "چی می‌خوای بخوری؟",
+  "voice": "d"
+ },
+ "audio/tts/8cab516f1fa7.mp3": {
+  "text": "بریم بیرون!",
+  "voice": "d"
+ },
+ "audio/tts/a463794fdbbd.mp3": {
+  "text": "بیاین بازی کنیم!",
+  "voice": "d"
+ },
+ "audio/tts/c316e6e1db7d.mp3": {
+  "text": "نوبتِ کیه؟",
+  "voice": "f"
  }
 }

@@ -42,14 +42,15 @@ async def speak(rel, entry, sem):
                 kwargs = {'rate': entry['rate']} if entry.get('rate') else {}
                 if PROXY:
                     kwargs['proxy'] = PROXY
-                await edge_tts.Communicate(entry['text'], VOICES[entry['voice']], **kwargs).save(path)
+                # The service sometimes stalls mid-clip; give up and retry instead of hanging.
+                await asyncio.wait_for(edge_tts.Communicate(entry['text'], VOICES[entry['voice']], **kwargs).save(path), timeout=30)
                 await asyncio.to_thread(normalize, path)
                 return
             except Exception as e:  # network hiccups
                 if os.path.exists(path):
                     os.remove(path)  # never leave a half-written clip that looks finished
                 if attempt == 2:
-                    print('FAILED', rel, entry['text'], e)
+                    print('FAILED', rel, entry['text'], repr(e))
                 await asyncio.sleep(2)
 
 

@@ -35,8 +35,8 @@
 
   // ─── State ──────────────────────────────────
   const state = {
-    words: [], chapters: {}, verbs: null, course: null, yalda: null, fal: { deck: [], current: null },
-    srs: {}, wordLog: [], progress: {}, settings: {},
+    words: [], chapters: {}, verbs: null, course: null, yalda: null, ref: null, fal: { deck: [], current: null },
+    srs: {}, wordLog: [], progress: {}, settings: {}, misses: {}, checkups: {}, bingo: null,
     view: 'dashboard', ch: null, day: null, printCh: null, printDay: null,
     flash: { filter: 'due', mode: 'fa2en', index: 0, flipped: false, deck: [] },
   };
@@ -66,6 +66,7 @@
   }
   const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
   const $ = (sel, root) => (root || document).querySelector(sel);
+  const byId = (id) => document.getElementById(id); // ids may hold a dot (the review is chapter 4.5)
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
 
   function toast(msg) {
@@ -96,6 +97,8 @@
     const step = getDay(ch, day).steps[i];
     if (step.type === 'script') toast('Letters learned: ' + step.letters.map((l) => l.ch).join(' '));
   }
+  // A review unit sits between chapters (4.5 follows 4) and has its own label.
+  const chLabel = (n) => (state.chapters[n] && state.chapters[n].label) || 'Chapter ' + n;
   function getDay(ch, day) { return state.chapters[ch].days.find((d) => d.number === day); }
   function dayProgress(ch, day) {
     const d = getDay(ch, day);
@@ -210,23 +213,28 @@
   function handleHash() {
     const parts = (location.hash.slice(1) || 'dashboard').split('/');
     const view = parts[0];
-    document.body.classList.toggle('print-mode', view === 'print' || view === 'labels' || (view === 'yalda' && parts[1] === 'print'));
+    document.body.classList.toggle('print-mode', view === 'print' || view === 'labels' || (['yalda', 'alphabet', 'verbs', 'bingo'].includes(view) && parts[1] === 'print'));
+    if (recorder && recorder.state === 'recording') recorder.stop();
     if (view === 'chapter' && parts[1]) {
       state.ch = +parts[1];
       if (parts[2] === 'day' && parts[3]) { state.day = +parts[3]; state.view = 'day'; } else { state.day = null; state.view = 'chapter'; }
     } else if (view === 'print') { state.printCh = +parts[1]; state.printDay = +parts[2]; state.view = 'print'; }
     else if (view === 'labels') { state.printCh = +parts[1]; state.view = 'labels'; }
     else if (view === 'yalda' && state.yalda) state.view = parts[1] === 'print' ? 'yaldaprint' : 'yalda';
+    else if (['alphabet', 'verbs'].includes(view) && state.ref) state.view = view + (parts[1] === 'print' ? 'print' : '');
+    else if (view === 'bingo' && gossipAll().length) state.view = 'bingoprint';
     else if (['flashcards', 'wordlog', 'map'].includes(view)) state.view = view;
     else state.view = 'dashboard';
     render();
-    const target = parts[4] === 'step' ? $('#step_' + parts[5]) : null;
+    if (state.view === 'verbs' && byId('vs_' + parts[1])) toggleVerb(parts[1]);
+    const target = parts[4] === 'step' ? byId('step_' + parts[5]) : state.view === 'verbs' ? byId('vs_' + parts[1]) : null;
     if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
   }
 
   function render() {
     LEARNED = learnedLetters();
-    const views = { dashboard: renderDashboard, map: renderMap, chapter: renderChapter, day: renderDay, flashcards: renderFlashcards, wordlog: renderWordLog, print: renderPrint, labels: renderLabels, yalda: renderYalda, yaldaprint: renderYaldaPrint };
+    const views = { dashboard: renderDashboard, map: renderMap, chapter: renderChapter, day: renderDay, flashcards: renderFlashcards, wordlog: renderWordLog, print: renderPrint, labels: renderLabels, yalda: renderYalda, yaldaprint: renderYaldaPrint,
+      alphabet: renderAlphabet, alphabetprint: renderAlphabetPrint, verbs: renderVerbs, verbsprint: renderVerbsPrint, bingoprint: renderBingoPrint };
     let html;
     try {
       html = (views[state.view] || renderDashboard)();
@@ -236,7 +244,7 @@
       html = '<div class="main"><div class="empty-state"><h3>This page didn’t load properly.</h3><p>Usually the browser is holding on to an old copy of the app. Refresh the page (on a laptop, Cmd+Shift+R; on an iPhone, close the tab and open it again).</p>' +
         '<p class="text-xs text-muted">' + esc(err && err.message) + '</p><p><a href="#dashboard" class="btn btn-primary">Home</a></p></div></div>';
     }
-    if (!['print', 'labels', 'yaldaprint'].includes(state.view)) html += renderNav();
+    if (!['print', 'labels', 'yaldaprint', 'alphabetprint', 'verbsprint', 'bingoprint'].includes(state.view)) html += renderNav();
     $('#app').innerHTML = html;
     afterRender();
   }
@@ -277,7 +285,7 @@
     if (nd) {
       const ch = state.chapters[nd.ch];
       h += '<a class="today-card" href="#chapter/' + nd.ch + '/day/' + nd.day.number + '">';
-      h += '<div class="today-kicker">Today · Chapter ' + nd.ch + ', Day ' + nd.day.number + '</div>';
+      h += '<div class="today-kicker">Today · ' + esc(chLabel(nd.ch)) + ', Day ' + nd.day.number + '</div>';
       h += '<div class="today-title">' + esc(nd.day.title.en) + '</div>';
       h += '<div class="today-fa"><span lang="fa" dir="rtl">' + esc(nd.day.title.fa) + '</span> <span class="today-tr">' + esc(nd.day.title.tr) + '</span></div>';
       h += '<div class="today-sub">' + esc(nd.day.subtitle) + '</div>';
@@ -292,13 +300,15 @@
     h += '<a class="stat-card" href="#flashcards"><span class="stat-number">' + due + '</span><span class="stat-label">due for review</span></a>';
     h += '</div>';
 
-    h += '<section class="panel"><div class="panel-head"><h2>Your alphabet</h2><span class="text-muted text-sm">Letters light up as you learn them</span></div>';
+    h += '<section class="panel"><div class="panel-head"><h2>Your alphabet</h2>' + (state.ref ? '<a href="#alphabet" class="text-sm">All 32, in order ' + ICONS.right + '</a>' : '') + '</div>';
     h += '<div class="alpha-grid" dir="rtl">' + ALPHABET.map((l) => '<span class="alpha' + (LEARNED.has(l) ? ' on' : '') + '" lang="fa">' + l + '</span>').join('') + '</div></section>';
+
+    if (state.ref) h += '<section class="panel"><h2>Look it up</h2>' + refLinks() + '</section>';
 
     h += '<section class="panel"><div class="panel-head"><h2>Chapters</h2><a href="#map" class="text-sm">See the whole course ' + ICONS.right + '</a></div>';
     Object.keys(state.chapters).map(Number).sort((a, b) => a - b).forEach((n) => {
       const ch = state.chapters[n], p = chapterProgress(n), pct = p.total ? Math.round((p.done / p.total) * 100) : 0;
-      h += '<a href="#chapter/' + n + '" class="chapter-card"><div class="chapter-number">Chapter ' + n + '</div>';
+      h += '<a href="#chapter/' + n + '" class="chapter-card"><div class="chapter-number">' + esc(chLabel(n)) + '</div>';
       h += '<h3>' + esc(ch.title.en) + ' <span class="chapter-fa" lang="fa" dir="rtl">' + esc(ch.title.fa) + '</span> <span class="chapter-tr">' + esc(ch.title.tr) + '</span></h3>';
       h += '<div class="chapter-theme">' + esc(ch.description) + '</div>';
       h += '<div class="progress-bar-container"><div class="progress-bar" style="width:' + pct + '%"></div></div><div class="text-xs text-muted">' + pct + '% complete</div></a>';
@@ -336,6 +346,8 @@
         h += '<div class="map-title">' + esc(ch.en) + ' <span lang="fa" dir="rtl">' + esc(ch.fa) + '</span> <span class="map-tr">' + esc(ch.tr) + '</span></div>';
         h += '<dl class="map-tracks"><dt>Talk</dt><dd>' + esc(ch.talk) + '</dd><dt>Verbs</dt><dd>' + esc(ch.verbs) + '</dd><dt>Ear</dt><dd>' + esc(ch.ear) + '</dd><dt>Script</dt><dd><span lang="fa">' + esc(ch.script) + '</span></dd><dt>Roots</dt><dd>' + esc(ch.roots) + '</dd></dl>';
         h += '</' + (ready ? 'a' : 'div') + '>';
+        const rv = state.chapters[ch.n + 0.5];
+        if (rv) h += '<a href="#chapter/' + rv.number + '" class="map-ch ready map-review"><div class="map-ch-top"><span class="map-week">' + esc(rv.label) + '</span><span class="map-ready">ready</span></div><div class="map-title">' + esc(rv.title.en) + ' <span lang="fa" dir="rtl">' + esc(rv.title.fa) + '</span> <span class="map-tr">' + esc(rv.title.tr) + '</span></div><p class="text-sm">' + esc(rv.description) + '</p></a>';
       });
       h += '</section>';
     });
@@ -348,11 +360,11 @@
     const n = state.ch, ch = state.chapters[n];
     if (!ch) return '<div class="main"><div class="empty-state"><h3>Chapter ' + n + ' isn’t written yet.</h3><a href="#map" class="btn btn-primary">See the course map</a></div></div>';
     let h = '<div class="main"><a href="#dashboard" class="back-link">' + ICONS.left + ' Home</a>';
-    h += '<header class="chapter-head"><div class="chapter-number">Chapter ' + n + ' · week of ' + fmtDate(ch.week) + '</div>';
+    h += '<header class="chapter-head"><div class="chapter-number">' + esc(chLabel(n)) + (ch.week ? ' · week of ' + fmtDate(ch.week) : ' · after Chapter ' + Math.floor(n)) + '</div>';
     h += '<h1>' + esc(ch.title.en) + '</h1>' + fa(ch.title, { size: 'lg', noEn: true });
     h += '<p class="chapter-theme">' + esc(ch.description) + '</p></header>';
     h += '<div class="objectives-box"><h3>By the end of this week, you can:</h3><ul>' + ch.objectives.map((o) => '<li>' + esc(o) + '</li>').join('') + '</ul></div>';
-    h += chapterGlance(n, ch);
+    h += ch.review ? weakSpots() + '<section class="panel"><h2>Look it up</h2>' + refLinks() + '</section>' : chapterGlance(n, ch);
     h += '<div class="day-list">';
     ch.days.forEach((d) => {
       const p = dayProgress(n, d.number), done = p.done === p.total;
@@ -364,6 +376,7 @@
     });
     h += '</div>';
     h += '<h2 class="section-h">Weekend with Mass</h2><div class="conv-cards">' + ch.weekendCards.map((c) => talkCard(c)).join('') + '</div>';
+    if (ch.review) return h + '</div>';
     h += '<h2 class="section-h">In the house</h2><div class="house-links">';
     h += '<a class="btn btn-secondary" href="#labels/' + n + '" target="_blank">' + ICONS.print + ' Print kitchen labels</a>';
     h += '<a class="btn btn-secondary" href="#flashcards" data-act="flashfilter" data-filter="ch' + n + '">' + ICONS.cards + ' Chapter ' + n + ' flashcards</a></div>';
@@ -373,7 +386,7 @@
   // Everything the chapter teaches, gathered from its days: a map for review.
   // Chips play their audio; each group's label jumps to the step that teaches it.
   function chapterGlance(n, ch) {
-    const byId = (id) => ch.words.find((w) => w.id === id);
+    const wordById = (id) => ch.words.find((w) => w.id === id);
     const link = (d, i) => '#chapter/' + n + '/day/' + d + (i === undefined ? '' : '/step/' + i);
     const group = (href, label, body) => '<div class="gl-group"><a class="gl-label" href="' + href + '">' + esc(label) + ' ' + ICONS.right + '</a><div class="gl-items">' + body + '</div></div>';
     const chip = (item) => '<button class="gl-chip" ' + (item.audio ? 'data-audio="' + esc(item.audio) + '"' : 'disabled') + '>' + faChip(item, true) + '</button>';
@@ -385,7 +398,7 @@
     ch.days.forEach((d) => {
       const D = 'Day ' + d.number + ' · ';
       const wordsAt = d.steps.findIndex((s) => s.type === 'words');
-      const newWords = (d.newWordIds || []).map(byId).filter(Boolean);
+      const newWords = (d.newWordIds || []).map(wordById).filter(Boolean);
       if (newWords.length) {
         newWords.forEach((w) => placed.add(w.id));
         counts.words += newWords.length;
@@ -433,13 +446,14 @@
     warmup: 'Warm-up', listen: 'Listen', words: 'Words', verbs: 'Verb lab', ear: 'Ear gym', rule: 'Ear gym', earmix: 'Ear gym',
     script: 'Reading & writing', shadow: 'Speak', check: 'Quiz', notebook: 'Paper', talk: 'Kitchen', teach: 'The girls', story: 'Story',
     gossip: 'Gossip kit', verse: 'Verse', roots: 'Word stories', verbgym: 'Verb lab', secret: 'Reading', massvoice: 'Optional',
+    checkup: 'Checkup', snapshot: 'Recording', roleplay: 'Speak', alpha: 'Alphabet', verbsheet: 'Verb lab', fourways: 'Verb lab', shift: 'Verb lab', saga: 'Story', bingo: 'Gossip kit', games: 'The girls',
   };
 
   function renderDay() {
     const n = state.ch, ch = state.chapters[n];
     const d = ch && getDay(n, state.day);
     if (!d) return '<div class="main"><div class="empty-state"><h3>Day not found</h3></div></div>';
-    let h = '<div class="main"><a href="#chapter/' + n + '" class="back-link">' + ICONS.left + ' Chapter ' + n + ': ' + esc(ch.title.en) + '</a>';
+    let h = '<div class="main"><a href="#chapter/' + n + '" class="back-link">' + ICONS.left + ' ' + esc(chLabel(n)) + ': ' + esc(ch.title.en) + '</a>';
     h += '<header class="day-header"><div class="day-label">Day ' + d.number + '</div><h1>' + esc(d.title.en) + '</h1>' + fa(d.title, { size: 'lg', noEn: true });
     h += '<div class="day-subtitle">' + esc(d.subtitle) + '</div><div class="day-objective">' + esc(d.objective) + '</div>';
     h += '<nav class="step-index">' + d.steps.map((s, i) => '<a href="#chapter/' + n + '/day/' + d.number + '/step/' + i + '" class="' + (isDone(n, d.number, i) ? 'done' : '') + '">' + esc(STEP_LABEL[s.type] || s.type) + '</a>').join('') + '</nav></header>';
@@ -448,7 +462,7 @@
       h += '<section class="step-block step-' + s.type + (done ? ' step-done' : '') + '" id="step_' + i + '">';
       h += '<div class="step-header"><span class="step-number">' + (done ? ICONS.check : i + 1) + '</span><div><div class="step-kicker">' + esc(STEP_LABEL[s.type] || '') + (s.minutes ? ' · ' + s.minutes + ' min' : '') + '</div><h2 class="step-title">' + esc(s.title) + '</h2></div></div>';
       h += renderStep(s, { ch: n, day: d.number, i, key });
-      if (!['check', 'warmup', 'ear', 'rule', 'earmix', 'verbgym', 'massvoice'].includes(s.type)) {
+      if (!['check', 'warmup', 'ear', 'rule', 'earmix', 'verbgym', 'massvoice', 'checkup', 'roleplay', 'alpha', 'shift'].includes(s.type)) {
         h += done ? '<div class="done-note">' + ICONS.check + ' Done</div>' : '<button class="btn btn-secondary mark-done" data-act="done" data-step="' + i + '">' + ICONS.check + ' ' + (s.type === 'script' ? 'I’ve learned these letters' : s.type === 'notebook' ? 'Done on paper' : 'Mark done') + '</button>';
       }
       h += '</section>';
@@ -464,6 +478,8 @@
       warmup: stepWarmup, listen: stepListen, story: stepListen, words: stepWords, verbs: stepVerbs, ear: stepEar, rule: stepRule, earmix: stepEarMix,
       script: stepScript, shadow: stepShadow, check: stepCheck, notebook: stepNotebook, talk: (st) => talkCard(st) + '<p class="log-link"><a href="#wordlog">' + ICONS.plus + ' Log words Mass taught you</a></p>',
       teach: stepTeach, gossip: stepGossip, verse: stepVerse, roots: stepRoots, verbgym: stepVerbGym, secret: stepSecret, massvoice: stepMassVoice,
+      checkup: stepCheckup, snapshot: stepSnapshot, roleplay: stepRoleplay, alpha: stepAlpha, verbsheet: stepVerbSheet,
+      fourways: stepFourWays, shift: stepShift, saga: stepSaga, bingo: stepBingo, games: stepGames,
     };
     return (R[s.type] || (() => ''))(s, ctx);
   }
@@ -474,7 +490,10 @@
     if (!GEN[ctx.key]) {
       const ch = state.chapters[ctx.ch];
       let pool;
-      if (s.chapterOnly) pool = ch.words.filter((w) => w.isNew);
+      if (s.reviewAll) {
+        const all = shuffle(chapterWordsUpTo(ctx.ch));
+        pool = all.filter((w) => isDue(w.id)).concat(all.filter((w) => !isDue(w.id))).slice(0, s.count || 6);
+      } else if (s.chapterOnly) pool = ch.words.filter((w) => w.isNew);
       else {
         const earlier = [];
         ch.days.filter((d) => d.number < ctx.day).forEach((d) => (d.newWordIds || []).forEach((id) => { const w = ch.words.find((x) => x.id === id); if (w) earlier.push(w); }));
@@ -505,16 +524,16 @@
 
   function stepWords(s, ctx) {
     const ch = state.chapters[ctx.ch], d = getDay(ctx.ch, ctx.day);
-    const byId = (id) => ch.words.find((w) => w.id === id);
+    const wordById = (id) => ch.words.find((w) => w.id === id);
     let h = instr(s) + '<div class="word-grid">';
-    (d.newWordIds || []).map(byId).filter(Boolean).forEach((w) => {
+    (d.newWordIds || []).map(wordById).filter(Boolean).forEach((w) => {
       h += '<div class="word-card">' + fa(w, { size: 'lg', written: true });
       if (w.root) h += '<div class="word-root"><span class="root-label">Word story</span>' + esc(w.root) + '</div>';
       if (w.example) h += '<div class="word-example">' + fa(w.example, { size: 'sm' }) + '</div>';
       h += '</div>';
     });
     h += '</div>';
-    const rev = (d.reviewWordIds || []).map(byId).filter(Boolean);
+    const rev = (d.reviewWordIds || []).map(wordById).filter(Boolean);
     if (rev.length) h += '<h3 class="sub-h">Words you already know, showing up today</h3><div class="chip-row">' + rev.map((w) => '<span class="chip-wrap">' + audioBtn(w.audio, 'sm') + faChip(w, true) + '</span>').join('') + '</div>';
     return h;
   }
@@ -568,7 +587,7 @@
     const swap = other && variant[other] && variant[other][q.person] && variant[other][q.person].tr !== target.tr ? [variant[other][q.person]] : [];
     const distract = shuffle(swap.concat(shuffle(pool).slice(0, 3))).filter((f, i, a) => a.findIndex((x) => x.tr === f.tr) === i).slice(0, 3);
     const tenseName = { present: 'present', past: 'past', imperative: 'command', neg_present: 'present, negative', neg_past: 'past, negative', subjunctive: 'subjunctive', neg_subjunctive: 'subjunctive, negative' }[q.tense];
-    return { type: 'mc', prompt: 'How do you say <b>“' + esc(target.en) + '”</b>?', promptHtml: true, sub: variant.label.tr + ' (' + variant.label.en + ') · ' + tenseName, options: [target].concat(distract), answer: 0, after: target };
+    return { type: 'mc', prompt: 'How do you say <b>“' + esc(target.en) + '”</b>?', promptHtml: true, sub: variant.label.tr + ' (' + variant.label.en + ') · ' + tenseName, options: [target].concat(distract), answer: 0, after: target, track: 'verbs:' + v.inf.tr + ' · ' + tenseName };
   }
 
   // ─── Questions ──────────────────────────────
@@ -580,9 +599,10 @@
       const q = q0.type === 'conj' ? conjQuestion(q0) : q0;
       const key = 'q' + (++qCounter);
       keys.push(key);
+      if (q.head) h += '<h3 class="sub-h">' + esc(q.head) + '</h3>';
       h += renderQuestion(q, key);
     });
-    if (!noMark) GROUPS[ctx.key] = { keys, ch: ctx.ch, day: ctx.day, step: ctx.i };
+    if (!noMark) GROUPS[ctx.key] = { keys, ch: ctx.ch, day: ctx.day, step: ctx.i, done: ctx.done, redo: ctx.redo };
     h += '<div class="quiz-score" id="score_' + ctx.key + '"></div></div>';
     keys.forEach((k) => { QZ[k].group = noMark ? null : ctx.key; });
     return h;
@@ -597,6 +617,8 @@
       h += '<div class="q-prompt">Listen. What did you hear?</div><div class="q-audio">' + audioBtn(q.item.audio, 'lg') + slowBtn(q.item.audio) + '</div>';
     } else if (q.type === 'read') {
       h += '<div class="q-prompt">Read it out loud, then pick what it says.</div><div class="q-read" lang="fa" dir="rtl">' + esc(q.item.fa) + '</div>';
+    } else if (q.type === 'scene') {
+      h += '<div class="q-sub">' + esc(q.from) + '</div><div class="q-audio">' + audioBtn(q.audio, 'lg') + slowBtn(q.audio) + '</div><div class="q-prompt">' + esc(q.prompt) + '</div>';
     } else if (q.type === 'type') {
       rec.answer = -1;
       h += '<div class="q-prompt">' + esc(q.prompt || 'Type what you hear.') + '</div><div class="q-audio">' + audioBtn(q.item.audio, 'lg') + slowBtn(q.item.audio) + '</div>';
@@ -606,13 +628,14 @@
     } else if (q.type === 'build') {
       rec.answer = -1;
       rec.picked = [];
-      h += '<div class="q-prompt">Build it in Persian: <b>' + esc(q.en) + '</b></div><div class="build-answer" dir="rtl" id="ba_' + key + '"><span class="build-placeholder">tap the pieces in order</span></div>';
+      h += '<div class="q-prompt">' + (q.prompt ? esc(q.prompt) : 'Build it in Persian: <b>' + esc(q.en) + '</b>') + '</div><div class="build-answer" dir="rtl" id="ba_' + key + '"><span class="build-placeholder">tap the pieces in order</span></div>';
       h += '<div class="build-tiles" dir="rtl">' + shuffle(q.tiles.map((t, i) => [t, i])).map(([t, i]) => '<button class="tile" data-act="tile" data-key="' + key + '" data-i="' + i + '">' + faChip(t) + '</button>').join('') + '</div>';
       h += '<button class="btn btn-turquoise btn-sm" data-act="build" data-key="' + key + '">Check</button>';
       return h + '<div class="q-feedback"></div></div>';
     } else {
       h += '<div class="q-prompt">' + (q.promptHtml ? q.prompt : esc(q.prompt)) + '</div>';
       if (q.sub) h += '<div class="q-sub">' + esc(q.sub) + '</div>';
+      if (q.glyph) h += '<div class="q-read" lang="fa" dir="rtl">' + esc(q.glyph) + '</div>';
       if (q.item) h += '<div class="q-item">' + fa(q.item, { noEn: true }) + '</div>';
     }
     h += '<div class="q-options">' + order.map((oi, pos) => {
@@ -633,12 +656,14 @@
     const fb = $('.q-feedback', el);
     if (fb) fb.innerHTML = (correct ? '<span class="fb-right">' + ICONS.check + ' Yes.</span> ' : '<span class="fb-wrong">' + ICONS.x + ' Not quite.</span> ') + (feedbackHtml || '');
     if (rec.q.srsId) review(rec.q.srsId, correct ? 2 : 0);
+    if (rec.q.track) trackMiss(rec.q.track, correct);
     const g = rec.group && GROUPS[rec.group];
     if (g && g.keys.every((k) => QZ[k].answered)) {
       const right = g.keys.filter((k) => QZ[k].correct).length;
       const sc = document.getElementById('score_' + rec.group);
       if (sc) sc.innerHTML = '<b>' + right + ' / ' + g.keys.length + '</b> ' + (right === g.keys.length ? 'Clean sweep.' : right >= g.keys.length * 0.7 ? 'Solid. Look again at the ones you missed.' : 'These will come back in review. That’s the point.') + ' <button class="btn btn-ghost btn-sm" data-act="redo" data-key="' + rec.group + '">' + ICONS.shuffle + ' Again</button>';
-      markDone(g.ch, g.day, g.step);
+      if (g.ch) markDone(g.ch, g.day, g.step);
+      if (g.done) g.done(g.keys.map((k) => QZ[k]));
     }
   }
 
@@ -656,6 +681,7 @@
     if (q.after) { fb = fa(q.after, { size: 'sm' }); play(q.after.audio); }
     else if (q.type === 'read' || q.type === 'mc' && q.item) play(q.item.audio);
     if (q.explain) fb += '<div class="q-explain">' + esc(q.explain) + '</div>';
+    if (q.href) fb += '<a class="text-sm" href="' + esc(q.href) + '">Read it in the lesson</a>';
     settle(key, correct, fb);
   }
 
@@ -673,7 +699,7 @@
   function checkType(key) {
     const rec = QZ[key];
     if (!rec || rec.answered) return;
-    const val = $('#in_' + key).value;
+    const val = byId('in_' + key).value;
     if (!val.trim()) return;
     const a = trNorm(val), b = trNorm(rec.q.item.tr), dist = lev(a, b);
     const ok = dist <= (b.length > 5 ? 1 : 0);
@@ -686,7 +712,7 @@
     if (!rec || rec.answered) return;
     const idx = rec.picked.indexOf(i);
     if (idx >= 0) rec.picked.splice(idx, 1); else rec.picked.push(i);
-    const box = $('#ba_' + key);
+    const box = byId('ba_' + key);
     box.innerHTML = rec.picked.length ? rec.picked.map((p) => '<button class="tile in" data-act="tile" data-key="' + key + '" data-i="' + p + '">' + faChip(rec.q.tiles[p]) + '</button>').join('') : '<span class="build-placeholder">tap the pieces in order</span>';
     $$('.build-tiles .tile', document.getElementById(key)).forEach((t) => t.classList.toggle('used', rec.picked.includes(+t.dataset.i)));
   }
@@ -695,12 +721,17 @@
     if (!rec || rec.answered || !rec.picked.length) return;
     const ok = rec.picked.length === rec.q.tiles.length && rec.picked.every((p, i) => p === i);
     const full = { fa: rec.q.tiles.map((t) => t.fa).join(' '), tr: rec.q.tiles.map((t) => t.tr).join(' '), en: rec.q.en };
+    if (rec.q.prompt) { // not a sentence: show the pieces in order
+      settle(key, ok, '<div class="chip-row" dir="rtl">' + rec.q.tiles.map((t) => faChip(t)).join('') + '</div>' + (ok ? '' : '<div class="q-explain">' + esc(rec.q.explain || '') + '</div>'));
+      return;
+    }
     settle(key, ok, fa(full, { size: 'sm', noAudio: true }) + (ok ? '' : '<div class="q-explain">Persian usually puts the verb last.</div>'));
   }
 
   function redo(groupKey) {
     delete GEN[groupKey];
     const g = GROUPS[groupKey];
+    if (g.redo) { g.redo(); return; }
     const sec = $('#step_' + g.step);
     const s = getDay(g.ch, g.day).steps[g.step];
     const body = renderStep(s, { ch: g.ch, day: g.day, i: g.step, key: groupKey });
@@ -738,7 +769,9 @@
     if (s.type === 'ear') return s.pairs.map((p) => ({ kind: 'pair', p }));
     if (s.type === 'rule') return [].concat(...s.rules.map((r) => r.examples.map(([w, sp]) => ({ kind: 'rule', w, sp }))));
     const all = [];
-    state.chapters[c].days.forEach((dd) => dd.steps.forEach((st) => { if (st.type === 'ear') st.pairs.forEach((p) => all.push({ kind: 'pair', p })); }));
+    // A review mixes the pairs from every chapter before it
+    const from = state.chapters[c].review ? Object.values(state.chapters).filter((x) => x.number < c) : [state.chapters[c]];
+    from.forEach((x) => x.days.forEach((dd) => dd.steps.forEach((st) => { if (st.type === 'ear') st.pairs.forEach((p) => all.push({ kind: 'pair', p })); })));
     return all;
   }
   function roundStart(key) {
@@ -749,18 +782,18 @@
   }
   function roundNext(key) {
     const R = ROUNDS[key];
-    const box = $('#rounds_' + key);
+    const box = byId('rounds_' + key);
     if (R.k >= R.n) {
       box.innerHTML = '<div class="round-done"><b>' + R.right + ' / ' + R.n + '</b> ' + (R.right === R.n ? 'Your ear is getting it.' : 'Run it again tomorrow. Ears train slowly, then suddenly.') + ' <button class="btn btn-ghost btn-sm" data-act="round-start" data-key="' + key + '">' + ICONS.shuffle + ' Again</button></div>';
       const [c, d, i] = key.split('_').map(Number);
       markDone(c, d, i);
       return;
     }
-    const it = pick(R.items);
+    const it = pickWeak(R.items, (x) => (x.kind === 'pair' ? pairTrack(x.p) : ''));
     let h = '<div class="round-count">Round ' + (R.k + 1) + ' of ' + R.n + '</div>';
     if (it.kind === 'pair') {
       const which = Math.random() < 0.5 ? 'a' : 'b', x = it.p[which];
-      R.cur = { answer: which, audio: Math.random() < 0.5 ? x.audio : (x.audio2 || x.audio) };
+      R.cur = { answer: which, audio: Math.random() < 0.5 ? x.audio : (x.audio2 || x.audio), track: pairTrack(it.p) };
       h += '<div class="round-play">' + audioBtn(R.cur.audio, 'xl') + '<span>Which word did you hear?</span></div><div class="round-opts">';
       ['a', 'b'].forEach((w) => { h += '<button class="q-option" data-act="round-answer" data-key="' + key + '" data-v="' + w + '">' + faChip(it.p[w], true) + '</button>'; });
     } else {
@@ -779,8 +812,9 @@
     R.cur.done = true;
     const ok = v === R.cur.answer;
     if (ok) R.right++;
+    if (R.cur.track) trackMiss(R.cur.track, ok);
     R.k++;
-    const box = $('#rounds_' + key);
+    const box = byId('rounds_' + key);
     $$('.q-option', box).forEach((b) => { b.disabled = true; if (b.dataset.v === R.cur.answer) b.classList.add('correct'); else if (b.dataset.v === v) b.classList.add('incorrect'); });
     $('.q-feedback', box).innerHTML = (ok ? '<span class="fb-right">' + ICONS.check + ' Yes.</span>' : '<span class="fb-wrong">' + ICONS.x + ' Listen again.</span> ' + audioBtn(R.cur.audio, 'sm')) + ' <button class="btn btn-primary btn-sm" data-act="round-next" data-key="' + key + '">Next ' + ICONS.right + '</button>';
   }
@@ -818,28 +852,37 @@
     });
     return h + '</div>' + (canRec ? '' : '<p class="text-sm text-muted">Recording isn’t available in this browser. Shadow out loud anyway.</p>');
   }
-  let recorder = null, recKey = null;
-  async function toggleRec(key, btn) {
+  let recorder = null;
+  // One recorder for the whole app. The button toggles; `done` gets the finished blob.
+  async function record(btn, done) {
     if (recorder && recorder.state === 'recording') { recorder.stop(); return; }
+    const idle = btn.innerHTML;
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const chunks = [];
-      recorder = new MediaRecorder(stream);
-      recKey = key;
-      recorder.ondataavailable = (e) => chunks.push(e.data);
-      recorder.onstop = () => {
+      const chunks = [], rec = new MediaRecorder(stream);
+      recorder = rec;
+      rec.ondataavailable = (e) => chunks.push(e.data);
+      rec.onstop = () => {
         stream.getTracks().forEach((t) => t.stop());
-        if (RECS[recKey]) URL.revokeObjectURL(RECS[recKey]);
-        RECS[recKey] = URL.createObjectURL(new Blob(chunks, { type: recorder.mimeType }));
         btn.classList.remove('recording');
-        btn.innerHTML = ICONS.mic + ' Record';
-        $('#mine_' + recKey).innerHTML = '<button class="btn btn-ghost btn-sm" data-act="mine" data-key="' + recKey + '">' + ICONS.play + ' Mine</button>';
-        play(RECS[recKey]);
+        btn.innerHTML = idle;
+        done(new Blob(chunks, { type: rec.mimeType }));
       };
-      recorder.start();
+      play(null); // don't record the app talking
+      rec.start();
       btn.classList.add('recording');
       btn.innerHTML = ICONS.stop + ' Stop';
     } catch (e) { toast('Microphone not available'); }
+  }
+  function toggleRec(key, btn) {
+    record(btn, (blob) => {
+      if (RECS[key]) URL.revokeObjectURL(RECS[key]);
+      RECS[key] = URL.createObjectURL(blob);
+      const box = byId('mine_' + key);
+      if (!box) return; // left the page mid-recording
+      box.innerHTML = '<button class="btn btn-ghost btn-sm" data-act="mine" data-key="' + key + '">' + ICONS.play + ' Mine</button>';
+      play(RECS[key]);
+    });
   }
 
   // ─── Quiz / check ──────────────────────────
@@ -849,7 +892,7 @@
       const qs = [];
       const vids = (s.verbs || verbsTaught(ctx.ch)).filter((id) => state.verbs.verbs[id]);
       for (let k = 0; k < (s.count || 12); k++) {
-        const vid = pick(vids), v = state.verbs.verbs[vid], variant = pick(v.variants);
+        const vid = pickVerb(vids), v = state.verbs.verbs[vid], variant = pick(v.variants);
         const subj = ctx.ch >= 4 && variant.subjunctive && variant.subjunctive.length ? ['subjunctive', 'subjunctive', 'neg_subjunctive'] : [];
         const tense = pick(['present', 'past', 'neg_present', 'neg_past'].concat(variant.imperative.length ? ['imperative'] : [], subj));
         qs.push({ type: 'conj', verb: vid, variant: variant.id, tense, person: Math.floor(Math.random() * (tense === 'imperative' ? 4 : 6)) });
@@ -875,7 +918,7 @@
       h += '<li><label><input type="checkbox" data-act="task" data-k="' + k + '"' + (on ? ' checked' : '') + '><span>' + esc(t) + '</span></label></li>';
     });
     h += '</ol>';
-    if (s.print) h += '<div class="print-row"><a class="btn btn-secondary" href="#print/' + ctx.ch + '/' + ctx.day + '" target="_blank">' + ICONS.print + ' Print today’s tracing sheet</a><a class="btn btn-ghost" href="#labels/' + ctx.ch + '" target="_blank">' + ICONS.print + ' Kitchen labels</a></div>';
+    if (s.print) h += '<div class="print-row"><a class="btn btn-secondary" href="#print/' + ctx.ch + '/' + ctx.day + '" target="_blank">' + ICONS.print + ' Print today’s tracing sheet</a>' + (state.chapters[ctx.ch].review ? '' : '<a class="btn btn-ghost" href="#labels/' + ctx.ch + '" target="_blank">' + ICONS.print + ' Kitchen labels</a>') + '</div>';
     return h;
   }
 
@@ -912,7 +955,9 @@
   function renderPrint() {
     const ch = state.chapters[state.printCh], d = ch && getDay(state.printCh, state.printDay);
     if (!d) return '<div class="sheet">Not found</div>';
-    const script = d.steps.find((s) => s.type === 'script');
+    const alpha = d.steps.find((s) => s.type === 'alpha');
+    if (alpha && alpha.letters.length > 10) return renderAlphaTest(d);
+    const script = alpha ? { letters: alpha.letters.map(refLetter).map((l) => Object.assign({ examples: [l.word] }, l)) } : d.steps.find((s) => s.type === 'script');
     const letters = script ? script.letters : [];
     let words = [];
     if (script) words = (script.readIt || []).map((q) => q.item).concat(...letters.map((l) => l.examples));
@@ -923,7 +968,7 @@
     words = words.filter((w, i, a) => a.findIndex((x) => x.fa === w.fa) === i);
     const verbStep = d.steps.find((s) => s.type === 'verbs');
     let h = '<div class="sheet-bar"><button class="btn btn-primary" onclick="window.print()">' + ICONS.print + ' Print</button><a href="#chapter/' + state.printCh + '/day/' + state.printDay + '" class="btn btn-ghost">Back to the lesson</a></div>';
-    h += '<div class="sheet"><div class="sheet-head"><div><b>Farsi with Mass</b> · Chapter ' + state.printCh + ', Day ' + d.number + ' · ' + esc(d.title.en) + '</div><div>Date ________</div></div>';
+    h += '<div class="sheet"><div class="sheet-head"><div><b>Farsi with Mass</b> · ' + esc(chLabel(state.printCh)) + ', Day ' + d.number + ' · ' + esc(d.title.en) + '</div><div>Date ________</div></div>';
     if (!letters.length) {
       const all = [];
       ch.days.forEach((dd) => dd.steps.forEach((s) => { if (s.type === 'script') all.push(...s.letters); }));
@@ -1021,6 +1066,368 @@
     return h;
   }
 
+  // ─── What to work on ────────────────────────
+  // Words have the spaced-repetition schedule. Verbs, letters and sounds keep a simple
+  // running count: a miss adds one, a right answer takes one away. "verbs:raftan · past" → 2
+  function trackMiss(id, correct) {
+    const n = Math.max(0, (state.misses[id] || 0) + (correct ? -1 : 1));
+    if (n) state.misses[id] = Math.min(n, 5); else delete state.misses[id];
+    save('misses', state.misses);
+  }
+  const missesOf = (kind) => Object.keys(state.misses).filter((k) => k.startsWith(kind + ':')).sort((a, b) => state.misses[b] - state.misses[a]).map((k) => k.slice(kind.length + 1));
+  const pairTrack = (p) => 'ear:' + p.a.tr + ' / ' + p.b.tr;
+  // Random, but things you've missed are more likely to come up.
+  function pickWeak(items, idOf) {
+    const w = items.map((x) => 1 + 2 * (state.misses[idOf(x)] || 0));
+    let t = Math.random() * w.reduce((a, b) => a + b, 0);
+    for (let i = 0; i < items.length; i++) { t -= w[i]; if (t < 0) return items[i]; }
+    return items[items.length - 1];
+  }
+  function pickVerb(vids) {
+    const missed = missesOf('verbs');
+    const score = (vid) => { const tr = state.verbs.verbs[vid].inf.tr; return missed.filter((m) => m.startsWith(tr + ' ·')).reduce((a, m) => a + state.misses['verbs:' + m], 0); };
+    return pick([].concat(...vids.map((v) => Array(1 + Math.min(4, score(v))).fill(v))));
+  }
+  function chapterWordsUpTo(n) {
+    const out = [];
+    Object.values(state.chapters).filter((c) => c.number < n).forEach((c) => c.words.forEach((w) => { if (!out.find((x) => x.id === w.id)) out.push(w); }));
+    return out;
+  }
+  function weakSpots() {
+    const groups = [['verbs', 'Verbs', '#verbs', 'Open the verb sheet'], ['letters', 'Letters', '#alphabet', 'Open the alphabet'], ['ear', 'Sounds', '#chapter/4.5/day/2/step/2', 'Train these pairs']]
+      .map(([k, label, href, cta]) => ({ list: missesOf(k).slice(0, 6), label, href, cta })).filter((g) => g.list.length);
+    if (!groups.length) return '';
+    return '<section class="panel"><h2>Your weak spots</h2><p class="text-sm text-muted">What you’ve missed and haven’t made up for yet. These come up more often in the drills until you get them right. Words you miss go to your flashcards.</p><dl class="weak">' +
+      groups.map((g) => '<dt>' + g.label + '</dt><dd>' + g.list.map((x) => '<span class="weak-item">' + (g.label === 'Letters' ? '<span lang="fa">' + esc(x) + '</span> ' + esc(refLetter(x).name) : esc(x)) + '</span>').join('') + ' <a href="' + g.href + '" class="text-sm">' + g.cta + '</a></dd>').join('') + '</dl></section>';
+  }
+  function refLinks() {
+    return '<div class="house-links"><a class="btn btn-secondary" href="#alphabet">The alphabet, in order</a><a class="btn btn-secondary" href="#verbs">The verb sheet</a></div>';
+  }
+
+  // ─── Alphabet ───────────────────────────────
+  const refLetter = (ch) => state.ref.alphabet.letters.find((l) => l.ch === ch);
+  const letterChip = (l) => ({ fa: l.ch, tr: l.name });
+  function letterCards(list) {
+    const all = state.ref.alphabet.letters;
+    return '<div class="abc">' + list.map((l) => '<div class="abc-card"><div class="abc-n">' + (all.indexOf(l) + 1) + '</div><button class="abc-big" lang="fa" data-audio="' + esc(l.say) + '" aria-label="Hear the name">' + l.ch + '</button><div class="abc-name">' + esc(l.name) + '</div><div class="abc-sound">' + esc(l.short) + '</div>' +
+      '<div class="abc-forms" dir="rtl" lang="fa">' + ['initial', 'medial', 'final'].filter((k) => l.forms[k]).map((k) => '<span>' + esc(l.forms[k]) + '</span>').join('') + '</div>' + (l.connects ? '' : '<div class="letter-nojoin">never joins forward</div>') +
+      '<div class="abc-word">' + fa(l.word, { size: 'sm', keepTr: true }) + '</div></div>').join('') + '</div>';
+  }
+  // Generated letter questions: the order, the names, the letters that share a sound.
+  function letterQuestions(chars, n) {
+    const all = state.ref.alphabet.letters, twins = state.ref.alphabet.twins;
+    const others = (l, k) => shuffle(all.filter((x) => x !== l)).slice(0, k);
+    const near = (l) => {
+      const g = (state.ref.alphabet.shapes.find((s) => s.includes(l.ch)) || []).filter((c) => c !== l.ch).map(refLetter);
+      return shuffle(g).slice(0, 2).concat(others(l, 31).filter((x) => !g.includes(x))).slice(0, 3);
+    };
+    const used = new Set(), out = [];
+    for (let k = 0; out.length < n && k < 300; k++) {
+      const l = pickWeak(chars.map(refLetter), (x) => 'letters:' + x.ch), i = all.indexOf(l), kind = pick(['next', 'next', 'before', 'name', 'find', 'twin']);
+      if (used.has(l.ch) && chars.length > out.length) continue;
+      const q = { type: 'mc', answer: 0, track: 'letters:' + l.ch };
+      const neighbors = (right) => [right].concat(shuffle(all.filter((x) => x !== right && x !== l && Math.abs(all.indexOf(x) - i) < 5)).slice(0, 3)).map(letterChip);
+      if (kind === 'next' && all[i + 1]) Object.assign(q, { prompt: 'Which letter comes right after ' + l.name + '?', glyph: l.ch, options: neighbors(all[i + 1]), explain: all.slice(Math.max(0, i - 1), i + 3).map((x) => x.name).join(', ') });
+      else if (kind === 'before' && i) Object.assign(q, { prompt: 'Which letter comes right before ' + l.name + '?', glyph: l.ch, options: neighbors(all[i - 1]), explain: all.slice(Math.max(0, i - 2), i + 2).map((x) => x.name).join(', ') });
+      else if (kind === 'name') Object.assign(q, { prompt: 'Which letter is this?', glyph: l.ch, options: [l].concat(near(l)).map((x) => x.name), explain: 'The letter ' + l.name + ' says ' + l.short + '.' });
+      else if (kind === 'find') Object.assign(q, { prompt: 'Find the letter ' + l.name + ' as it looks inside a word.', options: [l].concat(near(l)).map((x) => ({ fa: x.forms.medial || x.forms.final || x.ch, tr: '' })), explain: 'It’s in ' + l.word.tr + ' (' + l.word.en + ').' });
+      else if (kind === 'twin') {
+        const t = twins.find((x) => x.letters.includes(l.ch));
+        if (!t) continue;
+        const mate = refLetter(pick(t.letters.filter((c) => c !== l.ch)));
+        Object.assign(q, { prompt: 'Which of these makes the same sound as ' + l.name + '?', glyph: l.ch, options: [mate].concat(others(l, 31).filter((x) => !t.letters.includes(x.ch)).slice(0, 3)).map(letterChip), explain: 'Letters for ' + t.sound + ': ' + t.letters.map((c) => refLetter(c).name).join(', ') + '.' });
+      } else continue;
+      used.add(l.ch);
+      out.push(q);
+    }
+    return out;
+  }
+  const recitalHtml = () => '<div class="scene-play">' + audioBtn(state.ref.alphabet.recital, 'xl') + '<div><b>Hear all 32 names</b><div class="scene-sub">' + slowBtn(state.ref.alphabet.recital) + ' or slowly</div></div></div>';
+  function stepAlpha(s, ctx) {
+    const list = s.letters.map(refLetter), whole = list.length > 10;
+    if (!GEN[ctx.key]) GEN[ctx.key] = letterQuestions(s.letters, whole ? 8 : 5).concat(s.questions);
+    return instr(s) + (whole ? recitalHtml() + '<div class="alpha-grid" dir="rtl">' + list.map((l) => '<button class="alpha on" lang="fa" data-audio="' + esc(l.say) + '" aria-label="' + esc(l.name) + '">' + l.ch + '</button>').join('') + '</div>' : letterCards(list)) +
+      '<p class="log-link"><a href="#alphabet">See the whole alphabet on one page</a></p>' + quizGroup(GEN[ctx.key], ctx);
+  }
+  function letterQuiz() {
+    byId('abc-quiz').innerHTML = quizGroup(letterQuestions(state.ref.alphabet.letters.map((l) => l.ch), 10), { key: 'abc', redo: letterQuiz });
+  }
+  function renderAlphabet() {
+    const A = state.ref.alphabet;
+    let h = '<div class="main main-wide"><a href="#dashboard" class="back-link">' + ICONS.left + ' Home</a><header class="chapter-head"><h1>The alphabet, in order</h1><p class="chapter-theme">All 32 letters the way Iranians learn them, and the way every dictionary and phone list is sorted. Tap a letter to hear its name.</p></header>';
+    h += recitalHtml() + '<div class="print-row"><a class="btn btn-secondary" href="#alphabet/print" target="_blank">' + ICONS.print + ' Print it on one page</a></div>';
+    h += letterCards(A.letters);
+    h += '<section class="panel"><h2>Drill it</h2><p class="text-sm text-muted">What comes next, what it’s called, and which letters share a sound. New questions every time.</p><div id="abc-quiz"><button class="btn btn-coral" data-act="letterquiz">Ten questions</button></div></section>';
+    h += '<section class="panel"><h2>Letters that sound the same</h2>' + A.twins.map((t) => '<div class="twin"><h3>' + t.letters.length + ' ways to write ' + esc(t.sound) + '</h3><div class="chip-row">' + t.letters.map((c) => faChip(letterChip(refLetter(c)))).join('') + '</div><p>' + esc(t.note) + '</p><div class="chip-row">' + t.words.map((w) => '<span class="chip-wrap">' + audioBtn(w.audio, 'sm') + faChip(w, true) + '</span>').join('') + '</div></div>').join('') + '</section>';
+    h += '<section class="panel"><h2>Three extras</h2><p class="text-sm text-muted">Not counted in the 32, but you’ll see them.</p>' + A.extras.map((x) => '<div class="twin"><div class="chip-row">' + faChip({ fa: x.ch, tr: x.name, en: x.sound }, true) + '</div><p>' + esc(x.tip) + '</p></div>').join('') + '</section>';
+    return h + '</div>';
+  }
+  function printBar(back, note) {
+    return '<div class="sheet-bar"><button class="btn btn-primary" onclick="window.print()">' + ICONS.print + ' Print</button><a href="' + back + '" class="btn btn-ghost">Back</a><span class="text-sm text-muted">' + esc(note) + '</span></div>';
+  }
+  function renderAlphabetPrint() {
+    const A = state.ref.alphabet;
+    return printBar('#alphabet', 'One page.') + '<div class="sheet ref-sheet"><div class="sheet-head"><div><b>Farsi with Mass</b> · The alphabet, in order</div><div>shapes, right to left: start, middle, end</div></div><div class="abc-print">' +
+      A.letters.map((l, i) => '<div class="ap"><span class="ap-n">' + (i + 1) + '</span><span class="ap-big" lang="fa">' + l.ch + '</span><span class="ap-t"><b>' + esc(l.name) + '</b> ' + esc(l.short) + '<br><small>' + esc(l.word.tr) + ', ' + esc(l.word.en) + '</small></span><span class="ap-f" dir="rtl" lang="fa">' + ['initial', 'medial', 'final'].filter((k) => l.forms[k]).map((k) => '<i>' + esc(l.forms[k]) + '</i>').join('') + '</span></div>').join('') +
+      '</div><p class="ap-twins">Same sound: ' + A.twins.map((t) => '<b>' + esc(t.sound) + '</b> <span lang="fa" dir="rtl">' + t.letters.join(' ') + '</span>').join(' &nbsp; ') + '</p></div>';
+  }
+  function renderAlphaTest(d) {
+    const A = state.ref.alphabet.letters;
+    return printBar('#chapter/' + state.printCh + '/day/' + d.number, 'Fill it in from memory. The key is at the bottom, so fold it under.') + '<div class="sheet ref-sheet"><div class="sheet-head"><div><b>Farsi with Mass</b> · ' + esc(chLabel(state.printCh)) + ', Day ' + d.number + ' · The whole alphabet, from memory</div><div>Time ______</div></div><div class="abc-test" dir="rtl">' +
+      A.map((l, i) => '<div class="at"><span dir="ltr">' + (i + 1) + '</span></div>').join('') + '</div><p class="sheet-note">Start at the top right. Then say each name out loud.</p><p class="sheet-key" dir="rtl" lang="fa">' + A.map((l) => l.ch).join('  ') + '</p></div>';
+  }
+
+  // ─── Verb sheet ─────────────────────────────
+  const sheetVariant = (vid) => { const v = state.verbs.verbs[vid]; return v.variants.find((x) => x.id === state.ref.verbs.variant[vid]) || v.variants[0]; };
+  function sheetGroups(n) {
+    const taught = verbsTaught(n || 99);
+    return state.ref.verbs.groups.map((g) => Object.assign({}, g, { verbs: g.verbs.filter((v) => taught.includes(v)) })).filter((g) => g.verbs.length);
+  }
+  function endingsHtml(withAudio) {
+    const R = state.ref.verbs, v = sheetVariant(R.model), P = state.verbs.persons;
+    const ends = ['-am', '-i', '-e', '-im', '-in', '-an'];
+    const cell = (f) => '<td' + (withAudio ? ' class="conj-cell" data-audio="' + esc(f.audio) + '"' : '') + '><span lang="fa" dir="rtl">' + esc(f.fa) + '</span> <b>' + trHtml(f) + '</b></td>';
+    return '<table class="ends"><thead><tr><th></th><th>ending</th><th>present</th><th>past</th><th>subjunctive</th></tr></thead><tbody>' +
+      P.map((p, i) => '<tr><th><span lang="fa" dir="rtl">' + esc(p.fa) + '</span> ' + esc(p.tr) + ' <small>' + esc(p.en) + '</small></th><td><b class="tp-e">' + ends[i] + '</b>' + (i === 2 ? '<small> (past: none)</small>' : '') + '</td>' + cell(v.present[i]) + cell(v.past[i]) + cell(v.subjunctive[i]) + '</tr>').join('') + '</tbody></table>';
+  }
+  const ruleList = () => '<dl class="vrules">' + state.ref.verbs.rules.map((r) => '<dt>' + esc(r.name) + '</dt><dd><b>' + esc(r.pattern) + '</b>. ' + esc(r.note) + '</dd>').join('') + '<dt>Not</dt><dd>' + esc(state.ref.verbs.negatives) + '</dd></dl>';
+  const SHEET_COLS = ['past stem', 'present stem', 'I do', 'I did', 'that I do', 'do it!'];
+  function sheetRows(vids, full) {
+    const cell = (f, i) => {
+      const label = full ? ' data-l="' + SHEET_COLS[i] + '"' : '';
+      if (!f) return '<td class="none"' + label + '>none</td>';
+      return full ? '<td class="conj-cell"' + label + ' data-audio="' + esc(f.audio) + '"><span class="cc-fa" lang="fa" dir="rtl">' + esc(f.fa) + '</span><span class="cc-tr">' + trHtml(f) + '</span></td>' : '<td>' + trHtml(f) + '</td>';
+    };
+    return vids.map((vid) => {
+      const v = state.verbs.verbs[vid], x = sheetVariant(vid), st = state.ref.verbs.stems[vid];
+      // Where the bare verb can't stand alone, say which phrase the forms come from
+      const as = x.label.tr !== v.inf.tr ? '<small> as in ' + esc(x.label.tr) + '</small>' : '';
+      const name = full ? '<button class="vs-name" data-act="verbfull" data-verb="' + vid + '" aria-expanded="false">' + faChip(v.inf) + '<span class="vs-en">' + esc(v.inf.en) + as + '</span><span class="vs-more">all forms</span></button>' : '<b>' + esc(v.inf.tr) + '</b> <small>' + esc(v.inf.en) + '</small>';
+      const stem = (t, i) => '<td class="vs-stem"' + (full ? ' data-l="' + SHEET_COLS[i] + '"' : '') + '>' + esc(t) + '</td>';
+      return '<tr id="vs_' + vid + '"><th>' + name + '</th>' + stem(st[0], 0) + stem(st[1], 1) + cell(x.present[0], 2) + cell(x.past[0], 3) + cell(x.subjunctive && x.subjunctive[0], 4) + cell(x.imperative && x.imperative[0], 5) + '</tr>';
+    }).join('');
+  }
+  const sheetHead = () => '<thead><tr><th></th>' + SHEET_COLS.map((c) => '<th>' + c + '</th>').join('') + '</tr></thead>';
+  function renderVerbs() {
+    let h = '<div class="main main-wide"><a href="#dashboard" class="back-link">' + ICONS.left + ' Home</a><header class="chapter-head"><h1>The verb sheet</h1><p class="chapter-theme">Every verb the course has taught. Two stems each, and one set of endings for all of them. Tap a form to hear it, or a verb to open its full tables.</p></header>';
+    h += '<div class="print-row"><a class="btn btn-secondary" href="#verbs/print" target="_blank">' + ICONS.print + ' Print it on one page</a></div>';
+    h += '<section class="panel"><h2>The machine: raftan, to go</h2>' + endingsHtml(true) + ruleList() + '</section>';
+    sheetGroups().forEach((g) => { h += '<section class="panel"><h2>' + esc(g.name) + '</h2><p>' + esc(g.note) + '</p><table class="vsheet vsheet-live">' + sheetHead() + '<tbody>' + sheetRows(g.verbs, true) + '</tbody></table></section>'; });
+    return h + '</div>';
+  }
+  function toggleVerb(vid) {
+    const open = byId('vsf_' + vid), row = byId('vs_' + vid), btn = $('.vs-name', row);
+    btn.setAttribute('aria-expanded', String(!open));
+    if (open) { open.remove(); return; }
+    row.insertAdjacentHTML('afterend', '<tr id="vsf_' + vid + '" class="vs-full"><td colspan="7"><div class="verb-card" id="verb_sheet_' + vid + '">' + verbCard(vid, 'sheet') + '</div></td></tr>');
+  }
+  function renderVerbsPrint() {
+    let h = printBar('#verbs', 'One page.') + '<div class="sheet ref-sheet vs-print"><div class="sheet-head"><div><b>Farsi with Mass</b> · The verb sheet</div><div>two stems, six endings</div></div>';
+    h += '<div class="vp-top">' + endingsHtml(false) + ruleList() + '</div><table class="vsheet">' + sheetHead();
+    sheetGroups().forEach((g) => { h += '<tbody><tr class="vp-g"><th colspan="7">' + esc(g.name) + '</th></tr>' + sheetRows(g.verbs, false) + '</tbody>'; });
+    return h + '</table></div>';
+  }
+  function stepVerbSheet(s, ctx) {
+    return instr(s) + sheetGroups(ctx.ch).map((g) => '<div class="vgroup"><h3>' + esc(g.name) + '</h3><p class="text-sm">' + esc(g.note) + '</p><div class="vpairs">' + g.verbs.map((vid) => {
+      const v = state.verbs.verbs[vid], st = state.ref.verbs.stems[vid];
+      return '<a class="vpair" href="#verbs/' + vid + '">' + faChip(v.inf, true) + '<span class="vpair-st"><b>' + esc(st[0]) + '</b><b>' + esc(st[1]) + '</b></span></a>';
+    }).join('') + '</div></div>').join('') + '<div class="print-row"><a class="btn btn-secondary" href="#verbs">Open the verb sheet</a><a class="btn btn-ghost" href="#verbs/print" target="_blank">' + ICONS.print + ' Print it</a></div>';
+  }
+  function stepFourWays(s) {
+    const labels = ['now', 'then', 'want, must, maybe, let', 'command'];
+    return instr(s) + '<div class="four">' + s.frames.map((f) => '<div class="four-card"><h3>' + esc(f.verb) + '</h3>' + f.rows.map((r, i) => '<div class="four-row"><span class="four-l">' + labels[i] + '</span>' + fa(r) + '</div>').join('') + '</div>').join('') + '</div>';
+  }
+  // Given one form, change it to another tense. Same person throughout.
+  function stepShift(s, ctx) {
+    if (!GEN[ctx.key]) {
+      const vids = verbsTaught(ctx.ch), qs = [];
+      const T = { present: 'Make it now', past: 'Make it yesterday', subjunctive: 'Make it fit after mikhām or bāyad', imperative: 'Make it an order' };
+      const form = (x, t, p) => (t === 'imperative' ? (x.imperative && (p === 1 ? x.imperative[0] : p === 4 ? x.imperative[1] : null)) : x[t] && x[t][p]);
+      for (let k = 0; qs.length < (s.count || 12) && k < 300; k++) {
+        const vid = pickVerb(vids), v = state.verbs.verbs[vid], x = pick(v.variants);
+        const to = pick(['present', 'past', 'past', 'subjunctive', 'subjunctive', 'imperative']), p = to === 'imperative' ? pick([1, 4]) : Math.floor(Math.random() * 6);
+        const from = pick(['present', 'past', 'subjunctive'].filter((t) => t !== to));
+        const a = form(x, from, p), b = form(x, to, p);
+        if (!a || !b || a.tr === b.tr || qs.some((q) => q.after.tr === b.tr)) continue;
+        const pool = ['present', 'past', 'subjunctive', 'imperative'].map((t) => form(x, t, p)).concat([form(x, to === 'imperative' ? 'present' : to, (p + 1) % 6), x.neg_present[p], x.neg_past[p]])
+          .filter((f, i, all) => f && f.tr !== b.tr && f.tr !== a.tr && all.findIndex((g) => g && g.tr === f.tr) === i);
+        if (pool.length < 3) continue;
+        qs.push({ type: 'mc', item: a, prompt: T[to] + '.', sub: 'You have: ' + a.en, options: [b].concat(pool.slice(0, 3)), answer: 0, after: b, track: 'verbs:' + v.inf.tr + ' · ' + { present: 'present', past: 'past', subjunctive: 'subjunctive', imperative: 'command' }[to] });
+      }
+      GEN[ctx.key] = qs;
+    }
+    return instr(s) + quizGroup(GEN[ctx.key], ctx);
+  }
+
+  // ─── Checkup ────────────────────────────────
+  const SKILLS = [['words', 'Words', '#flashcards', 'Flashcards'], ['verbs', 'Verbs', '#verbs', 'Verb sheet'], ['letters', 'Letters', '#alphabet', 'Alphabet'], ['ear', 'Listening', '#chapter/4.5/day/2', 'Listening day']];
+  function checkupQuestions(n, per) {
+    const words = chapterWordsUpTo(n), old = { listen: [], read: [], pairs: [] };
+    Object.values(state.chapters).filter((c) => c.number < n).forEach((c) => c.days.forEach((d) => d.steps.forEach((st) => {
+      (st.questions || []).concat(st.readIt || []).forEach((q) => { if (['listen', 'read'].includes(q.type) && !old[q.type].some((x) => x.item.fa === q.item.fa)) old[q.type].push(q); });
+      if (st.type === 'ear') old.pairs.push(...st.pairs);
+    })));
+    const out = { verbs: [] };
+    out.words = shuffle(words).slice(0, per).map((w, i) => {
+      const wrong = shuffle(words.filter((x) => x.en !== w.en && x.fa !== w.fa)).slice(0, 3);
+      return i % 2 ? { type: 'mc', prompt: 'How do you say “' + w.en + '”?', options: [w].concat(wrong), answer: 0, after: w, srsId: w.id } : { type: 'mc', item: w, prompt: 'What does this mean?', options: [w.en].concat(wrong.map((x) => x.en)), answer: 0, srsId: w.id };
+    });
+    const tenses = shuffle(['present', 'past', 'subjunctive', 'imperative', 'neg_present', 'neg_past']), vids = shuffle(verbsTaught(n));
+    while (out.verbs.length < per && vids.length) {
+      const vid = vids.shift(), x = pick(state.verbs.verbs[vid].variants), t = tenses[out.verbs.length % tenses.length];
+      if (!x[t] || !x[t].length) continue;
+      out.verbs.push(conjQuestion({ verb: vid, variant: x.id, tense: t, person: Math.floor(Math.random() * (t === 'imperative' ? 2 : 6)) }));
+    }
+    out.letters = letterQuestions(state.ref.alphabet.letters.map((l) => l.ch), per - 2).concat(shuffle(old.read).slice(0, 2));
+    out.ear = shuffle(old.listen).slice(0, per - 3).concat(shuffle(old.pairs).slice(0, 3).map((p) => { const [a, b] = shuffle([p.a, p.b]); return { type: 'listen', item: a, options: [a, b], answer: 0, track: pairTrack(p) }; }));
+    return [].concat(...SKILLS.map(([id, label]) => out[id].map((q, i) => Object.assign({}, q, { skill: id, head: i ? undefined : label }))));
+  }
+  function checkupScores(slot) {
+    const b = state.checkups.before, a = slot === 'after' ? state.checkups.after : null, cur = slot === 'after' ? a : b;
+    if (!cur) return '';
+    return '<div class="scores"><table><thead><tr><th></th>' + (a && b ? '<th>Day 1</th>' : '') + '<th>' + (a ? 'Now' : 'Score') + '</th><th></th></tr></thead><tbody>' + SKILLS.map(([id, label, href, cta]) => {
+      const [r, t] = cur[id];
+      return '<tr><th>' + label + '</th>' + (a && b ? '<td>' + b[id][0] + ' / ' + b[id][1] + '</td>' : '') + '<td><b>' + r + ' / ' + t + '</b></td><td>' + (r < t ? '<a href="' + href + '">' + cta + '</a>' : 'Clean') + '</td></tr>';
+    }).join('') + '</tbody></table>' + (a ? '' : '<p class="text-sm text-muted">This first score is saved for Day 5. Taking the checkup again for practice won’t change it.</p>') + '</div>';
+  }
+  function stepCheckup(s, ctx) {
+    const slot = s.compare ? 'after' : 'before';
+    if (!GEN[ctx.key]) GEN[ctx.key] = checkupQuestions(ctx.ch, s.per);
+    const done = (recs) => {
+      const res = { at: Date.now() };
+      SKILLS.forEach(([id]) => { const mine = recs.filter((r) => r.q.skill === id); res[id] = [mine.filter((r) => r.correct).length, mine.length]; });
+      if (slot === 'after' || !state.checkups.before) { state.checkups[slot] = res; save('checkups', state.checkups); }
+      byId('checkup_' + ctx.key).innerHTML = checkupScores(slot) + weakSpots();
+    };
+    return instr(s) + quizGroup(GEN[ctx.key], Object.assign({ done }, ctx)) + '<div id="checkup_' + ctx.key + '">' + checkupScores(slot) + '</div>';
+  }
+
+  // ─── Before-and-after recording ─────────────
+  // Kept in IndexedDB (audio is too big for localStorage). It never leaves this browser.
+  function recDB(mode, fn) {
+    return new Promise((ok, no) => {
+      const open = indexedDB.open('farsi', 1);
+      open.onupgradeneeded = () => open.result.createObjectStore('rec');
+      open.onerror = () => no(open.error);
+      open.onsuccess = () => {
+        const t = open.result.transaction('rec', mode), rq = fn(t.objectStore('rec'));
+        t.oncomplete = () => { open.result.close(); ok(rq.result); };
+        t.onerror = () => no(t.error);
+      };
+    });
+  }
+  const snapKey = (slot) => 'review-4_' + slot;
+  const loadSnap = (slot) => recDB('readonly', (st) => st.get(snapKey(slot))).catch(() => null);
+  function stepSnapshot(s) {
+    const canRec = !!(navigator.mediaDevices && window.MediaRecorder && window.indexedDB);
+    return instr(s) + '<div class="shadow-list">' + s.lines.map((l) => '<div class="shadow-line">' + fa(l) + '<div class="shadow-ctrl">' + slowBtn(l.audio) + '</div></div>').join('') + '</div>' +
+      (canRec ? '<div class="snap"><button class="rec-btn" data-act="snap" data-slot="' + s.slot + '">' + ICONS.mic + ' Record all five</button><span class="snap-play" data-slot="' + s.slot + '"></span></div>' : '<p class="text-sm text-muted">Recording isn’t available in this browser. Say the lines out loud anyway.</p>');
+  }
+  async function snap(btn) {
+    const slot = btn.dataset.slot;
+    if (!(recorder && recorder.state === 'recording') && await loadSnap(slot) && !confirm('Record over the one you already saved?')) return;
+    record(btn, async (blob) => {
+      try {
+        const buf = await blob.arrayBuffer();
+        await recDB('readwrite', (st) => st.put({ buf, type: blob.type, at: Date.now() }, snapKey(slot)));
+        toast('Saved in this browser');
+        fillSnapshots();
+      } catch (e) { toast('Couldn’t save the recording'); }
+    });
+  }
+  async function fillSnapshots() {
+    for (const box of $$('.snap-play')) {
+      const after = box.dataset.slot === 'after', found = [];
+      for (const slot of after ? ['before', 'after'] : ['before']) {
+        const r = await loadSnap(slot), k = snapKey(slot);
+        if (!r) continue;
+        if (RECS[k]) URL.revokeObjectURL(RECS[k]);
+        RECS[k] = URL.createObjectURL(new Blob([r.buf], { type: r.type }));
+        found.push(slot);
+      }
+      const b = (slots, label) => '<button class="btn btn-ghost btn-sm" data-act="snapplay" data-slots="' + slots + '">' + ICONS.play + ' ' + label + '</button>';
+      box.innerHTML = found.map((x) => b(x, x === 'before' ? 'Day 1' : 'Day 5')).join('') + (found.length === 2 ? b('before after', 'Back to back') : '') + (after && !found.includes('before') ? '<span class="text-sm text-muted">There’s no Day 1 recording in this browser.</span>' : '');
+    }
+  }
+  function playSnaps(slots) {
+    play(RECS[snapKey(slots[0])]);
+    if (slots[1] && current) current.onended = () => playSnaps(slots.slice(1));
+  }
+
+  // ─── Play your part ─────────────────────────
+  const ROLE = {};
+  function stepRoleplay(s, ctx) {
+    ROLE[ctx.key] = { lines: s.lines, ctx };
+    return instr(s) + '<div class="role" id="role_' + ctx.key + '">' + roleButtons(ctx.key) + '</div>';
+  }
+  const roleButtons = (key) => '<div class="role-btns"><button class="btn btn-coral" data-act="role-start" data-key="' + key + '" data-me="Sam">Play Sam</button><button class="btn btn-secondary" data-act="role-start" data-key="' + key + '" data-me="Mass">Play Mass</button></div>';
+  function roleStart(key, me) { Object.assign(ROLE[key], { me, i: 0, right: 0, total: 0 }); roleDraw(key); }
+  // One turn: the other person's lines up to your next one, then your cue in English.
+  function roleDraw(key) {
+    const R = ROLE[key], heard = [];
+    while (R.i < R.lines.length && R.lines[R.i].speaker !== R.me) heard.push(R.lines[R.i++]);
+    const mine = R.lines[R.i];
+    let h = '<div class="round-count">' + (mine ? 'Line ' + (R.i + 1) + ' of ' + R.lines.length : 'The end') + '</div>';
+    h += heard.map((l) => '<div class="dialogue-line ' + l.speaker.toLowerCase() + '"><div class="speaker-label">' + esc(l.speaker) + '</div>' + fa(l, { hideEn: true }) + slowBtn(l.audio) + '</div>').join('');
+    if (mine) h += '<div class="role-cue"><div class="speaker-label">You (' + esc(R.me) + ')</div><p>Say: <b>“' + esc(mine.en) + '”</b></p><div class="role-ans"><button class="btn btn-turquoise" data-act="role-check" data-key="' + key + '">I said it. Show me</button></div></div>';
+    else {
+      h += '<div class="round-done"><b>' + R.right + ' / ' + R.total + '</b> lines you were happy with. ' + (R.right === R.total ? 'Next time, look away from the screen while the other person talks.' : 'Run it again. The second time goes faster.') + '</div>' + roleButtons(key);
+      markDone(R.ctx.ch, R.ctx.day, R.ctx.i);
+    }
+    byId('role_' + key).innerHTML = h;
+    if (heard.length) play(heard[0].audio);
+    if (heard.length > 1) current.onended = () => play(heard[1].audio);
+  }
+  function roleCheck(key) {
+    const R = ROLE[key], l = R.lines[R.i];
+    $('.role-ans', byId('role_' + key)).innerHTML = fa(l, { noEn: true }) + '<div class="role-btns"><button class="btn btn-primary" data-act="role-next" data-ok="1" data-key="' + key + '">Got it</button><button class="btn btn-secondary" data-act="role-next" data-ok="0" data-key="' + key + '">Not quite</button></div>';
+    play(l.audio);
+  }
+  function roleNext(key, ok) {
+    const R = ROLE[key];
+    R.total++; if (ok) R.right++;
+    R.i++;
+    roleDraw(key);
+  }
+
+  // ─── The neighbor saga, bingo, game night ───
+  function stepSaga(s) {
+    return instr(s) + '<div class="scene-play">' + audioBtn(s.audio, 'xl') + '<div><b>Play all four episodes</b><div class="scene-sub">' + slowBtn(s.audio) + ' or slowly</div></div></div>' +
+      s.episodes.map((e) => '<details class="saga-ep"><summary>' + audioBtn(e.audio, 'sm') + '<span><b>Episode ' + e.n + ': ' + esc(e.title) + '</b><small>tap for what happened</small></span></summary><p>' + esc(e.recap) + ' <a href="' + e.href + '">Read it again</a></p></details>').join('');
+  }
+  // The 32 gossip phrases of Chapters 1 to 4, dealt onto two cards of 16
+  function gossipAll() {
+    const steps = [].concat(...Object.values(state.chapters).filter((c) => c.number <= 4).map((c) => [].concat(...c.days.map((d) => d.steps))));
+    return [].concat(...steps.filter((s) => s.type === 'gossip').map((s) => s.phrases));
+  }
+  function bingo() {
+    const n = gossipAll().length;
+    if (!state.bingo || state.bingo.order.length !== n) { state.bingo = { order: shuffle(Array.from({ length: n }, (_, i) => i)), ticks: {} }; save('bingo', state.bingo); }
+    return state.bingo;
+  }
+  const bingoCards = () => { const all = gossipAll(), o = bingo().order; return [o.slice(0, 16), o.slice(16, 32)].map((c) => c.map((i) => ({ i, p: all[i] }))); };
+  const FOUR = [0, 1, 2, 3];
+  const BINGO_LINES = FOUR.map((r) => FOUR.map((c) => r * 4 + c)).concat(FOUR.map((c) => FOUR.map((r) => r * 4 + c)), [[0, 5, 10, 15], [3, 6, 9, 12]]);
+  function bingoHtml() {
+    const who = state.bingoWho || 0, card = bingoCards()[who], t = bingo().ticks;
+    const won = BINGO_LINES.some((l) => l.every((k) => t[card[k].i])), n = card.filter((x) => t[x.i]).length;
+    return '<div class="seg-row">' + ['Sam’s card', 'Mass’s card'].map((l, i) => '<button class="seg' + (i === who ? ' active' : '') + '" data-act="bingo-who" data-who="' + i + '">' + l + '</button>').join('') + '</div>' +
+      '<div class="bingo-grid">' + card.map(({ i, p }) => '<div class="bingo-cell' + (t[i] ? ' on' : '') + '"><button data-act="bingo" data-i="' + i + '" aria-pressed="' + !!t[i] + '">' + faChip(p, true) + '</button>' + audioBtn(p.audio, 'sm') + '</div>').join('') + '</div>' +
+      '<p class="bingo-status">' + (won ? '<b>Bingo!</b> ' : '') + n + ' of 16 used</p>';
+  }
+  function stepBingo(s) {
+    return instr(s) + '<div id="bingo">' + bingoHtml() + '</div><div class="print-row"><a class="btn btn-secondary" href="#bingo/print" target="_blank">' + ICONS.print + ' Print both cards</a><button class="btn btn-ghost" data-act="bingo-new">' + ICONS.shuffle + ' Deal new cards</button></div>';
+  }
+  function bingoDraw() { byId('bingo').innerHTML = bingoHtml(); }
+  function bingoTick(i) { const t = bingo().ticks; if (t[i]) delete t[i]; else t[i] = true; save('bingo', state.bingo); bingoDraw(); }
+  function renderBingoPrint() {
+    return printBar('#chapter/4.5/day/4/step/4', 'One page. Cut it across the middle.') + '<div class="sheet ref-sheet">' + bingoCards().map((card, i) => '<div class="bp"><h2>Gossip bingo: ' + (i ? 'Mass' : 'Sam') + ' <small>Only whispers about something real count. Four in a row wins.</small></h2><div class="bp-grid">' +
+      card.map(({ p }) => '<div><b>' + esc(p.tr) + '</b><span lang="fa" dir="rtl">' + esc(p.fa) + '</span><small>' + esc(p.en) + '</small></div>').join('') + '</div></div>').join('') + '</div>';
+  }
+  function stepGames(s) {
+    return instr(s) + s.games.map((g, i) => '<div class="game"><h3>' + (i + 1) + '. ' + esc(g.name) + '</h3><p>' + esc(g.how) + '</p><div class="teach-grid">' + g.items.map((it) => '<div class="teach-card">' + fa(it) + '</div>').join('') + '</div></div>').join('');
+  }
+
   // ─── Flashcards ─────────────────────────────
   function flashItem(w) {
     const chw = chapterWord(w.id);
@@ -1042,7 +1449,7 @@
     const F = state.flash;
     let h = '<div class="main"><header class="flash-header"><h1>Review</h1>';
     h += '<div class="seg-row">' + [['fa2en', 'Persian → English'], ['en2fa', 'English → Persian']].map(([m, l]) => '<button class="seg' + (F.mode === m ? ' active' : '') + '" data-act="flashmode" data-mode="' + m + '">' + l + '</button>').join('') + '</div></header>';
-    const filters = [['due', 'Due'], ['all', 'All']].concat(Object.keys(state.chapters).map((n) => ['ch' + n, 'Chapter ' + n]));
+    const filters = [['due', 'Due'], ['all', 'All']].concat(Object.keys(state.chapters).filter((n) => !state.chapters[n].review).map((n) => ['ch' + n, 'Chapter ' + n]));
     h += '<div class="flash-filters">' + filters.map(([id, l]) => '<button class="filter-btn' + (F.filter === id ? ' active' : '') + '" data-act="flashfilter" data-filter="' + id + '">' + l + '</button>').join('') + (F.filter.startsWith('mango') ? '<button class="filter-btn active">Mango ' + F.filter.slice(5) + '</button>' : '') + '</div>';
     const w = F.deck[F.index];
     if (!F.deck.length) return h + '<div class="flash-done"><h2>All caught up.</h2><p>Nothing due right now.</p></div></div>';
@@ -1084,6 +1491,7 @@
   // ─── Events ────────────────────────────────
   function afterRender() {
     $$('.type-input').forEach((inp) => inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') checkType(inp.id.slice(3)); }));
+    fillSnapshots();
   }
 
   document.addEventListener('click', (e) => {
@@ -1102,10 +1510,20 @@
       case 'secret': el.classList.add('open'); { const item = $('.secret-reveal [data-audio]', el); if (item) play(item.dataset.audio); } break;
       case 'done': markDone(state.ch, state.day, +el.dataset.step); if (getDay(state.ch, state.day).steps[+el.dataset.step].type === 'script') render(); break;
       case 'task': state.progress[el.dataset.k] = el.checked; save('progress', state.progress); break;
-      case 'variant': VUI[key + el.dataset.verb].v = +el.dataset.i; $('#verb_' + key + '_' + el.dataset.verb).innerHTML = verbCard(el.dataset.verb, key); break;
-      case 'neg': VUI[key + el.dataset.verb].neg = el.dataset.neg === '1'; $('#verb_' + key + '_' + el.dataset.verb).innerHTML = verbCard(el.dataset.verb, key); break;
+      case 'variant': VUI[key + el.dataset.verb].v = +el.dataset.i; byId('verb_' + key + '_' + el.dataset.verb).innerHTML = verbCard(el.dataset.verb, key); break;
+      case 'neg': VUI[key + el.dataset.verb].neg = el.dataset.neg === '1'; byId('verb_' + key + '_' + el.dataset.verb).innerHTML = verbCard(el.dataset.verb, key); break;
       case 'setting': state.settings[el.dataset.key] = el.checked; save('settings', state.settings); render(); break;
       case 'fal': drawFal(); break;
+      case 'letterquiz': letterQuiz(); break;
+      case 'verbfull': toggleVerb(el.dataset.verb); break;
+      case 'snap': snap(el); break;
+      case 'snapplay': playSnaps(el.dataset.slots.split(' ')); break;
+      case 'role-start': roleStart(key, el.dataset.me); break;
+      case 'role-check': roleCheck(key); break;
+      case 'role-next': roleNext(key, el.dataset.ok === '1'); break;
+      case 'bingo': bingoTick(+el.dataset.i); break;
+      case 'bingo-who': state.bingoWho = +el.dataset.who; bingoDraw(); break;
+      case 'bingo-new': if (confirm('Deal two new cards and clear the ticks?')) { state.bingo = null; bingoDraw(); } break;
       case 'round-start': roundStart(key); break;
       case 'round-next': roundNext(key); break;
       case 'round-answer': roundAnswer(key, el.dataset.v); break;
@@ -1132,10 +1550,15 @@
     state.progress = load('progress', {});
     state.settings = load('settings', { fadeTr: false, showWritten: false });
     state.wordLog = load('wordLog', []);
+    state.misses = load('misses', {});
+    state.checkups = load('checkups', {});
+    state.bingo = load('bingo', null);
     const [words, verbs, course] = await Promise.all([getJSON('data/words.json'), getJSON('data/verbs.json'), getJSON('data/course.json')]);
     state.words = words; state.verbs = verbs; state.course = course;
     try { state.yalda = await getJSON('data/yalda.json'); } catch (e) { /* the Yalda page is optional */ }
     for (let i = 1; i <= 40; i++) { try { state.chapters[i] = await getJSON('data/chapter-' + i + '.json'); } catch (e) { break; } }
+    try { state.ref = await getJSON('data/reference.json'); } catch (e) { /* the reference pages are optional */ }
+    if (state.ref && state.chapters[4]) { try { state.chapters[4.5] = await getJSON('data/review-4.json'); } catch (e) { /* so is the review */ } }
     // Chapter words carry the authoritative phonetics and audio for their ids
     Object.values(state.chapters).forEach((c) => c.words.forEach((cw) => {
       const w = state.words.find((x) => x.id === cw.id);

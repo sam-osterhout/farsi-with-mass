@@ -1,0 +1,2578 @@
+{
+ "number": 4.5,
+ "review": true,
+ "label": "Review 1",
+ "season": 1,
+ "title": {
+  "fa": "مرورِ بزرگ",
+  "tr": "morur-e bozorg",
+  "en": "The big review",
+  "audio": "audio/tts/7a89a18239d0.mp3"
+ },
+ "description": "Five days to pull Chapters 1 to 4 together: long conversations, the whole alphabet in order, all 26 verbs, and the end of the neighbor story. No new words.",
+ "objectives": [
+  "Follow three long conversations, and play your half of each.",
+  "Say and write the alphabet in order, and put words in dictionary order.",
+  "Move any of 26 verbs between present, past, subjunctive, and command without stopping.",
+  "Follow old scenes by ear alone, and read your first two in script.",
+  "Use all 32 gossip phrases out in the world."
+ ],
+ "letters": [],
+ "words": [],
+ "labels": [],
+ "days": [
+  {
+   "number": 1,
+   "title": {
+    "fa": "شنبه صبح",
+    "tr": "shanbe sobh",
+    "en": "Saturday morning",
+    "audio": "audio/tts/6d86bf646acc.mp3"
+   },
+   "subtitle": "A checkup, a recording, and the first long conversation",
+   "objective": "Find out what stuck and what didn’t, then follow an 18-line conversation from start to finish.",
+   "steps": [
+    {
+     "type": "checkup",
+     "title": "Checkup: what stuck?",
+     "minutes": 7,
+     "per": 6,
+     "instruction": "Six questions each on words, verbs, letters, and listening, drawn from all four chapters. Don’t look anything up. You’ll get a score for each, and you’ll take it again on Day 5."
+    },
+    {
+     "type": "snapshot",
+     "title": "Record yourself: before",
+     "minutes": 3,
+     "slot": "before",
+     "lines": [
+      {
+       "fa": "سلام معصومه! من سامم.",
+       "tr": "salām ma’sume! man sāmam.",
+       "en": "Hi Massoumeh! I’m Sam.",
+       "audio": "audio/tts/2d61b1a5785d.mp3"
+      },
+      {
+       "fa": "هر روز یه کم فارسی حرف می‌زنم.",
+       "tr": "har ruz ye kam fārsi harf mizanam.",
+       "en": "I speak a little Persian every day.",
+       "audio": "audio/tts/95a072d1bffd.mp3"
+      },
+      {
+       "fa": "دیروز رفتم سرِ کار. خیلی خسته شدم.",
+       "tr": "diruz raftam sar-e kār. kheyli khaste shodam.",
+       "en": "Yesterday I went to work. I got really tired.",
+       "audio": "audio/tts/13d78144a436.mp3"
+      },
+      {
+       "fa": "امشب می‌خوام با تو شام بخورم.",
+       "tr": "emshab mikhām bā to shām bokhoram.",
+       "en": "Tonight I want to eat dinner with you.",
+       "audio": "audio/tts/935bc6878313.mp3"
+      },
+      {
+       "fa": "بعدش باید بریم همسایه رو ببینیم!",
+       "tr": "ba’desh bāyad berim hamsāye ro bebinim!",
+       "en": "After that we have to go see the neighbor!",
+       "audio": "audio/tts/df0d52d3dc02.mp3"
+      }
+     ],
+     "instruction": "Listen once, then record all five lines in one go. Don’t practice. This is the “before” picture. It’s saved only in this browser, so use the same laptop or phone on Day 5."
+    },
+    {
+     "type": "listen",
+     "title": "Conversation 1: Saturday morning",
+     "minutes": 5,
+     "audio": "audio/tts/scene_dcb816de16d4.mp3",
+     "lines": [
+      {
+       "fa": "صبح بخیر! بیدار شو، شنبه‌ست.",
+       "tr": "sobh bekheyr! bidār sho, shanbe-st.",
+       "en": "Good morning! Wake up, it’s Saturday.",
+       "audio": "audio/tts/4013d058f70a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "شنبه‌ست؟ پس بذار بخوابم!",
+       "tr": "shanbe-st? pas bezār bekhābam!",
+       "en": "It’s Saturday? Then let me sleep!",
+       "audio": "audio/tts/a7056729edba.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "ساعت نه و نیمه. بلند شو، صبحونه حاضره.",
+       "tr": "sā’at noh-o nime. boland sho, sobhune hāzere.",
+       "en": "It’s nine thirty. Get up, breakfast is ready.",
+       "audio": "audio/tts/79790cc304ee.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "دیشب خوب نخوابیدم. خیلی خسته‌ام.",
+       "tr": "dishab khub nakhābidam. kheyli khaste-am.",
+       "en": "I didn’t sleep well last night. I’m really tired.",
+       "audio": "audio/tts/2e15fcd71202.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "چرا؟ مریضی؟",
+       "tr": "cherā? marizi?",
+       "en": "Why? Are you sick?",
+       "audio": "audio/tts/b870bd5de45a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نه، خوبم. فقط دیر خوابیدم.",
+       "tr": "na, khubam. faghat dir khābidam.",
+       "en": "No, I’m fine. I just went to sleep late.",
+       "audio": "audio/tts/1bc14642c7fd.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "بیا بشین. چای می‌خوای؟",
+       "tr": "biyā beshin. chāy mikhāy?",
+       "en": "Come sit. Do you want tea?",
+       "audio": "audio/tts/ae2c790665dd.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "آره، مرسی. نون و پنیر داریم؟",
+       "tr": "āre, mersi. nun-o panir dārim?",
+       "en": "Yes, thanks. Do we have bread and cheese?",
+       "audio": "audio/tts/6be3d8fff303.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "پنیر داریم، ولی نون نداریم. یادم رفت بخرم.",
+       "tr": "panir dārim, vali nun nadārim. yādam raft bekharam.",
+       "en": "We have cheese, but no bread. I forgot to buy it.",
+       "audio": "audio/tts/b4f17bfe1963.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باشه، من می‌رم می‌خرم.",
+       "tr": "bāshe, man miram mikharam.",
+       "en": "Okay, I’ll go buy some.",
+       "audio": "audio/tts/d6f82b224347.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "اول چایتو بخور! عجله نکن.",
+       "tr": "avval chāyeto bokhor! ajale nakon.",
+       "en": "Drink your tea first! Don’t rush.",
+       "audio": "audio/tts/3cfe51cadc18.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بچه‌ها کجان؟",
+       "tr": "bachchehā kojān?",
+       "en": "Where are the kids?",
+       "audio": "audio/tts/21cc06d65fca.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هنوز خوابن.",
+       "tr": "hanuz khāban.",
+       "en": "They’re still asleep.",
+       "audio": "audio/tts/86fffbdd3048.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "خب، امروز چی کار کنیم؟",
+       "tr": "khob, emruz chi kār konim?",
+       "en": "So, what should we do today?",
+       "audio": "audio/tts/3ad8c7f88f49.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "من می‌خوام برم خرید. بعدش باید بریم پیشِ مامانت.",
+       "tr": "man mikhām beram kharid. ba’desh bāyad berim pish-e māmānet.",
+       "en": "I want to go shopping. After that we have to go to your mom’s.",
+       "audio": "audio/tts/0cda1aaa4dab.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "امروز؟ حالشو ندارم…",
+       "tr": "emruz? hālesho nadāram…",
+       "en": "Today? I don’t feel like it…",
+       "audio": "audio/tts/e0df3b617acd.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "باید بیای! مامانت داره غذا می‌پزه.",
+       "tr": "bāyad biyāy! māmānet dāre ghazā mipaze.",
+       "en": "You have to come! Your mom’s cooking.",
+       "audio": "audio/tts/ef335e89bcc0.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس بریم! گشنمه!",
+       "tr": "pas berim! goshname!",
+       "en": "Then let’s go! I’m hungry!",
+       "audio": "audio/tts/67c1456905fb.mp3",
+       "speaker": "Sam"
+      }
+     ],
+     "instruction": "The longest scene yet, made from words you know. Listen to all of it twice before you read anything. You won’t catch every word, and you don’t have to.",
+     "questions": [
+      {
+       "type": "mc",
+       "prompt": "Why is Sam tired?",
+       "options": [
+        "He went to sleep late",
+        "He’s sick",
+        "He was at work",
+        "The kids woke him up"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What’s missing from breakfast?",
+       "options": [
+        "bread",
+        "cheese",
+        "tea",
+        "milk"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What finally changes Sam’s mind about going?",
+       "options": [
+        "His mom is cooking",
+        "The kids want to go",
+        "Mass gets upset",
+        "It’s snowing"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "roleplay",
+     "title": "You’re Sam: Saturday morning",
+     "minutes": 5,
+     "lines": [
+      {
+       "fa": "صبح بخیر! بیدار شو، شنبه‌ست.",
+       "tr": "sobh bekheyr! bidār sho, shanbe-st.",
+       "en": "Good morning! Wake up, it’s Saturday.",
+       "audio": "audio/tts/4013d058f70a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "شنبه‌ست؟ پس بذار بخوابم!",
+       "tr": "shanbe-st? pas bezār bekhābam!",
+       "en": "It’s Saturday? Then let me sleep!",
+       "audio": "audio/tts/a7056729edba.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "ساعت نه و نیمه. بلند شو، صبحونه حاضره.",
+       "tr": "sā’at noh-o nime. boland sho, sobhune hāzere.",
+       "en": "It’s nine thirty. Get up, breakfast is ready.",
+       "audio": "audio/tts/79790cc304ee.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "دیشب خوب نخوابیدم. خیلی خسته‌ام.",
+       "tr": "dishab khub nakhābidam. kheyli khaste-am.",
+       "en": "I didn’t sleep well last night. I’m really tired.",
+       "audio": "audio/tts/2e15fcd71202.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "چرا؟ مریضی؟",
+       "tr": "cherā? marizi?",
+       "en": "Why? Are you sick?",
+       "audio": "audio/tts/b870bd5de45a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نه، خوبم. فقط دیر خوابیدم.",
+       "tr": "na, khubam. faghat dir khābidam.",
+       "en": "No, I’m fine. I just went to sleep late.",
+       "audio": "audio/tts/1bc14642c7fd.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "بیا بشین. چای می‌خوای؟",
+       "tr": "biyā beshin. chāy mikhāy?",
+       "en": "Come sit. Do you want tea?",
+       "audio": "audio/tts/ae2c790665dd.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "آره، مرسی. نون و پنیر داریم؟",
+       "tr": "āre, mersi. nun-o panir dārim?",
+       "en": "Yes, thanks. Do we have bread and cheese?",
+       "audio": "audio/tts/6be3d8fff303.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "پنیر داریم، ولی نون نداریم. یادم رفت بخرم.",
+       "tr": "panir dārim, vali nun nadārim. yādam raft bekharam.",
+       "en": "We have cheese, but no bread. I forgot to buy it.",
+       "audio": "audio/tts/b4f17bfe1963.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باشه، من می‌رم می‌خرم.",
+       "tr": "bāshe, man miram mikharam.",
+       "en": "Okay, I’ll go buy some.",
+       "audio": "audio/tts/d6f82b224347.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "اول چایتو بخور! عجله نکن.",
+       "tr": "avval chāyeto bokhor! ajale nakon.",
+       "en": "Drink your tea first! Don’t rush.",
+       "audio": "audio/tts/3cfe51cadc18.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بچه‌ها کجان؟",
+       "tr": "bachchehā kojān?",
+       "en": "Where are the kids?",
+       "audio": "audio/tts/21cc06d65fca.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هنوز خوابن.",
+       "tr": "hanuz khāban.",
+       "en": "They’re still asleep.",
+       "audio": "audio/tts/86fffbdd3048.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "خب، امروز چی کار کنیم؟",
+       "tr": "khob, emruz chi kār konim?",
+       "en": "So, what should we do today?",
+       "audio": "audio/tts/3ad8c7f88f49.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "من می‌خوام برم خرید. بعدش باید بریم پیشِ مامانت.",
+       "tr": "man mikhām beram kharid. ba’desh bāyad berim pish-e māmānet.",
+       "en": "I want to go shopping. After that we have to go to your mom’s.",
+       "audio": "audio/tts/0cda1aaa4dab.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "امروز؟ حالشو ندارم…",
+       "tr": "emruz? hālesho nadāram…",
+       "en": "Today? I don’t feel like it…",
+       "audio": "audio/tts/e0df3b617acd.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "باید بیای! مامانت داره غذا می‌پزه.",
+       "tr": "bāyad biyāy! māmānet dāre ghazā mipaze.",
+       "en": "You have to come! Your mom’s cooking.",
+       "audio": "audio/tts/ef335e89bcc0.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس بریم! گشنمه!",
+       "tr": "pas berim! goshname!",
+       "en": "Then let’s go! I’m hungry!",
+       "audio": "audio/tts/67c1456905fb.mp3",
+       "speaker": "Sam"
+      }
+     ],
+     "instruction": "Now you’re in it. Mass speaks, then it’s your turn: say your line out loud from the English, then check yourself. Nobody’s listening, so be bad at it. Then switch and play Mass."
+    },
+    {
+     "type": "alpha",
+     "title": "The alphabet in order, 1 to 8",
+     "minutes": 5,
+     "instruction": "You learned the letters by shape. This week you learn them in the order Iranians do, the order of every dictionary and phone list. Say each name out loud.",
+     "letters": [
+      "ا",
+      "ب",
+      "پ",
+      "ت",
+      "ث",
+      "ج",
+      "چ",
+      "ح"
+     ],
+     "questions": [
+      {
+       "type": "build",
+       "prompt": "Dictionary order: tap the words from first to last.",
+       "en": "dictionary order",
+       "tiles": [
+        {
+         "fa": "آب",
+         "tr": "āb",
+         "en": "water"
+        },
+        {
+         "fa": "برف",
+         "tr": "barf",
+         "en": "snow"
+        },
+        {
+         "fa": "پارک",
+         "tr": "pārk",
+         "en": "park"
+        },
+        {
+         "fa": "تو",
+         "tr": "to",
+         "en": "you"
+        }
+       ],
+       "explain": "Go by the first letter; if it’s the same, by the second."
+      },
+      {
+       "type": "mc",
+       "prompt": "How do you spell hāl (state, mood)?",
+       "options": [
+        {
+         "fa": "حال",
+         "tr": "hāl"
+        },
+        {
+         "fa": "هال",
+         "tr": "hāl"
+        }
+       ],
+       "answer": 0,
+       "explain": "hāl takes ح, he-ye jimi. With ه it’s a different word: hāl, a hallway."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Title a fresh page “The big review” and write down your four checkup scores.",
+      "Write the first eight letters in order, from memory: alone, then in their start, middle, and end shapes.",
+      "Pick three of Sam’s lines from Saturday morning. Write them in phonetics, then in script."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Saturday at our house",
+     "openers": [
+      {
+       "fa": "امروز چی کار کنیم؟",
+       "tr": "emruz chi kār konim?",
+       "en": "What should we do today?",
+       "audio": "audio/tts/9fb2612fbb64.mp3"
+      },
+      {
+       "fa": "دیشب خوب خوابیدی؟",
+       "tr": "dishab khub khābidi?",
+       "en": "Did you sleep well last night?",
+       "audio": "audio/tts/6e807d05affd.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "حالشو ندارم",
+       "tr": "hālesho nadāram"
+      },
+      {
+       "fa": "یادم رفت",
+       "tr": "yādam raft"
+      },
+      {
+       "fa": "بذار بخوابم",
+       "tr": "bezār bekhābam"
+      },
+      {
+       "fa": "گشنمه",
+       "tr": "goshname"
+      }
+     ],
+     "massNote": "Sam is reviewing everything from the last four chapters this week. Have an ordinary morning conversation in Farsi, and don’t slow down until he asks: “yavāsh!”"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": {
+    "fa": "گوش بده",
+    "tr": "gush bede",
+    "en": "Listen",
+    "audio": "audio/tts/87425eaae92b.mp3"
+   },
+   "subtitle": "Old scenes with no text, every sound pair, dictation, and the drive",
+   "objective": "Follow scenes you’ve met before by ear alone, and catch fast sounds without seeing them.",
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: all four chapters",
+     "minutes": 2,
+     "count": 8,
+     "reviewAll": true,
+     "instruction": "Words from Chapters 1 to 4, in no order at all."
+    },
+    {
+     "type": "check",
+     "title": "By ear alone",
+     "minutes": 5,
+     "instruction": "Five old scenes, with no words to lean on. Play each one as often as you like, then answer.",
+     "questions": [
+      {
+       "type": "scene",
+       "audio": "audio/tts/scene_9aa5e1940a81.mp3",
+       "prompt": "How is Mass doing?",
+       "options": [
+        "Tired, and not in the mood",
+        "Sick",
+        "Hungry",
+        "In a hurry"
+       ],
+       "answer": 0,
+       "explain": "khaste-am… hosele nadāram: I’m tired, I’m not in the mood.",
+       "from": "Chapter 1, Day 3",
+       "href": "#chapter/1/day/3/step/1"
+      },
+      {
+       "type": "scene",
+       "audio": "audio/tts/scene_380580a3bdfd.mp3",
+       "prompt": "What’s Mass’s complaint?",
+       "options": [
+        "Sam is never home",
+        "Sam forgot dinner",
+        "Sam didn’t call",
+        "Sam is always tired"
+       ],
+       "answer": 0,
+       "explain": "to hichvaght khune nisti! You’re never home!",
+       "from": "Chapter 2, Day 2",
+       "href": "#chapter/2/day/2/step/1"
+      },
+      {
+       "type": "scene",
+       "audio": "audio/tts/scene_f65f79378d21.mp3",
+       "prompt": "What time does school get out?",
+       "options": [
+        "3:15",
+        "3:00",
+        "2:45",
+        "3:30"
+       ],
+       "answer": 0,
+       "explain": "na, se-o rob’: no, quarter past three.",
+       "from": "Chapter 2, Day 3",
+       "href": "#chapter/2/day/3/step/1"
+      },
+      {
+       "type": "scene",
+       "audio": "audio/tts/scene_0acbb6c69a7b.mp3",
+       "prompt": "Why won’t Sam stay home?",
+       "options": [
+        "He has a meeting",
+        "He feels fine",
+        "He has no medicine",
+        "It’s cold in the house"
+       ],
+       "answer": 0,
+       "explain": "sā’at-e dah jalase dāram: I have a meeting at ten.",
+       "from": "Chapter 3, Day 3",
+       "href": "#chapter/3/day/3/step/1"
+      },
+      {
+       "type": "scene",
+       "audio": "audio/tts/scene_85afec7257c4.mp3",
+       "prompt": "What’s the joke at the end?",
+       "options": [
+        "They haven’t left the house yet",
+        "They’re out of gas",
+        "Sam forgot the kids",
+        "The road is closed"
+       ],
+       "answer": 0,
+       "explain": "hanuz tu khune-im! We’re still in the house!",
+       "from": "Chapter 4, Day 2",
+       "href": "#chapter/4/day/2/step/1"
+      }
+     ]
+    },
+    {
+     "type": "earmix",
+     "title": "Every sound pair so far",
+     "minutes": 4,
+     "rounds": 14,
+     "instruction": "All the pairs from four chapters, shuffled, in both voices. Pairs you’ve missed come up more often."
+    },
+    {
+     "type": "check",
+     "title": "Dictation",
+     "minutes": 4,
+     "instruction": "Short lines at full speed. Type what you hear in English letters; spelling is graded kindly.",
+     "questions": [
+      {
+       "type": "type",
+       "item": {
+        "fa": "دیر شد",
+        "tr": "dir shod",
+        "en": "It got late",
+        "audio": "audio/tts/697e869b04dc.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "نمی‌دونم",
+        "tr": "nemidunam",
+        "en": "I don’t know",
+        "audio": "audio/tts/5772265d7bb4.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "کجا رفتی؟",
+        "tr": "kojā rafti?",
+        "en": "Where did you go?",
+        "audio": "audio/tts/f0a827909713.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "یادم رفت",
+        "tr": "yādam raft",
+        "en": "I forgot",
+        "audio": "audio/tts/95d960dd8c49.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "بذار ببینم",
+        "tr": "bezār bebinam",
+        "en": "Let me see",
+        "audio": "audio/tts/97ca10b0f27c.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "نباید بفهمه",
+        "tr": "nabāyad befahme",
+        "en": "He mustn’t find out",
+        "audio": "audio/tts/f87bbd1655e7.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      }
+     ]
+    },
+    {
+     "type": "listen",
+     "title": "Conversation 2: in the car",
+     "minutes": 5,
+     "audio": "audio/tts/scene_ba90b798737e.mp3",
+     "lines": [
+      {
+       "fa": "همه تو ماشینن؟",
+       "tr": "hame tu māshinan?",
+       "en": "Is everyone in the car?",
+       "audio": "audio/tts/5f46be52e813.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره. کمربندتو ببند!",
+       "tr": "āre. kamarbandeto beband!",
+       "en": "Yes. Put on your seatbelt!",
+       "audio": "audio/tts/0264d80818b2.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باشه، باشه. بریم!",
+       "tr": "bāshe, bāshe. berim!",
+       "en": "Okay, okay. Let’s go!",
+       "audio": "audio/tts/c79dcb6891e2.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "امروز تو می‌رونی؟",
+       "tr": "emruz to miruni?",
+       "en": "Are you driving today?",
+       "audio": "audio/tts/3885a50a4ef8.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "آره. دیروز تو روندی.",
+       "tr": "āre. diruz to rundi.",
+       "en": "Yes. You drove yesterday.",
+       "audio": "audio/tts/193ab25513fe.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "ببین! جاده خیلی شلوغه.",
+       "tr": "bebin! jādde kheyli sholughe.",
+       "en": "Look! The road is really busy.",
+       "audio": "audio/tts/1c32c1028a4e.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "وای، دیر می‌شه. به مامانم بگم؟",
+       "tr": "vāy, dir mishe. be māmānam begam?",
+       "en": "Oh no, we’ll be late. Should I tell my mom?",
+       "audio": "audio/tts/f38977fc4436.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره، بهش بگو ساعتِ دو میایم.",
+       "tr": "āre, behesh begu sā’at-e do miyāym.",
+       "en": "Yes, tell her we’re coming at two.",
+       "audio": "audio/tts/b34a489bf0ae.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بهش گفتم. می‌گه عجله نکنین.",
+       "tr": "behesh goftam. mige ajale nakonin.",
+       "en": "I told her. She says don’t rush.",
+       "audio": "audio/tts/7dc671713f5c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "خب، این هفته چی کار کردی؟ هیچی نگفتی!",
+       "tr": "khob, in hafte chi kār kardi? hichi nagofti!",
+       "en": "So, what did you do this week? You didn’t tell me anything!",
+       "audio": "audio/tts/e32e8989a12a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "سرم خیلی شلوغ بود. سه‌شنبه چهار تا جلسه داشتم.",
+       "tr": "saram kheyli sholugh bud. seshanbe chāhār tā jalase dāshtam.",
+       "en": "I was swamped. On Tuesday I had four meetings.",
+       "audio": "audio/tts/d838829b10fa.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "چهار تا! خسته نباشی.",
+       "tr": "chāhār tā! khaste nabāshi.",
+       "en": "Four! You poor thing. (may you not be tired)",
+       "audio": "audio/tts/419190f64e2b.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "مرسی. تو چی کار کردی؟",
+       "tr": "mersi. to chi kār kardi?",
+       "en": "Thanks. What did you do?",
+       "audio": "audio/tts/d8e92b0a4bb0.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "من پریروز یه لباس خریدم. خیلی ارزون بود!",
+       "tr": "man pariruz ye lebās kharidam. kheyli arzun bud!",
+       "en": "I bought a dress the day before yesterday. It was really cheap!",
+       "audio": "audio/tts/c5d90921e0ce.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نشونم بده!",
+       "tr": "neshunam bede!",
+       "en": "Show me!",
+       "audio": "audio/tts/afd9ffba05ad.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "الان نه! داری می‌رونی!",
+       "tr": "alān na! dāri miruni!",
+       "en": "Not now! You’re driving!",
+       "audio": "audio/tts/b3ad1710a1e3.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "راست می‌گی. وای… بنزین نداریم!",
+       "tr": "rāst migi. vāy… benzin nadārim!",
+       "en": "You’re right. Oh no… we don’t have gas!",
+       "audio": "audio/tts/7c0e584a437f.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نگفتم؟! همیشه یادت می‌ره!",
+       "tr": "nagoftam?! hamishe yādet mire!",
+       "en": "Didn’t I tell you?! You always forget!",
+       "audio": "audio/tts/be61697c0513.mp3",
+       "speaker": "Mass"
+      }
+     ],
+     "instruction": "Same Saturday, an hour later. Past, present, and plans all mixed together, the way people really talk. Twice through before reading.",
+     "questions": [
+      {
+       "type": "mc",
+       "prompt": "Who drove yesterday?",
+       "options": [
+        "Mass",
+        "Sam",
+        "Sam’s mom",
+        "Nobody"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What was Sam’s Tuesday like?",
+       "options": [
+        "Four meetings",
+        "He was sick",
+        "He went shopping",
+        "He stayed home"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What does Sam discover at the end?",
+       "options": [
+        "They need gas",
+        "They forgot the kids",
+        "It’s the wrong road",
+        "The dress was expensive"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "roleplay",
+     "title": "You’re Sam: in the car",
+     "minutes": 5,
+     "lines": [
+      {
+       "fa": "همه تو ماشینن؟",
+       "tr": "hame tu māshinan?",
+       "en": "Is everyone in the car?",
+       "audio": "audio/tts/5f46be52e813.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره. کمربندتو ببند!",
+       "tr": "āre. kamarbandeto beband!",
+       "en": "Yes. Put on your seatbelt!",
+       "audio": "audio/tts/0264d80818b2.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باشه، باشه. بریم!",
+       "tr": "bāshe, bāshe. berim!",
+       "en": "Okay, okay. Let’s go!",
+       "audio": "audio/tts/c79dcb6891e2.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "امروز تو می‌رونی؟",
+       "tr": "emruz to miruni?",
+       "en": "Are you driving today?",
+       "audio": "audio/tts/3885a50a4ef8.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "آره. دیروز تو روندی.",
+       "tr": "āre. diruz to rundi.",
+       "en": "Yes. You drove yesterday.",
+       "audio": "audio/tts/193ab25513fe.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "ببین! جاده خیلی شلوغه.",
+       "tr": "bebin! jādde kheyli sholughe.",
+       "en": "Look! The road is really busy.",
+       "audio": "audio/tts/1c32c1028a4e.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "وای، دیر می‌شه. به مامانم بگم؟",
+       "tr": "vāy, dir mishe. be māmānam begam?",
+       "en": "Oh no, we’ll be late. Should I tell my mom?",
+       "audio": "audio/tts/f38977fc4436.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره، بهش بگو ساعتِ دو میایم.",
+       "tr": "āre, behesh begu sā’at-e do miyāym.",
+       "en": "Yes, tell her we’re coming at two.",
+       "audio": "audio/tts/b34a489bf0ae.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بهش گفتم. می‌گه عجله نکنین.",
+       "tr": "behesh goftam. mige ajale nakonin.",
+       "en": "I told her. She says don’t rush.",
+       "audio": "audio/tts/7dc671713f5c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "خب، این هفته چی کار کردی؟ هیچی نگفتی!",
+       "tr": "khob, in hafte chi kār kardi? hichi nagofti!",
+       "en": "So, what did you do this week? You didn’t tell me anything!",
+       "audio": "audio/tts/e32e8989a12a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "سرم خیلی شلوغ بود. سه‌شنبه چهار تا جلسه داشتم.",
+       "tr": "saram kheyli sholugh bud. seshanbe chāhār tā jalase dāshtam.",
+       "en": "I was swamped. On Tuesday I had four meetings.",
+       "audio": "audio/tts/d838829b10fa.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "چهار تا! خسته نباشی.",
+       "tr": "chāhār tā! khaste nabāshi.",
+       "en": "Four! You poor thing. (may you not be tired)",
+       "audio": "audio/tts/419190f64e2b.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "مرسی. تو چی کار کردی؟",
+       "tr": "mersi. to chi kār kardi?",
+       "en": "Thanks. What did you do?",
+       "audio": "audio/tts/d8e92b0a4bb0.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "من پریروز یه لباس خریدم. خیلی ارزون بود!",
+       "tr": "man pariruz ye lebās kharidam. kheyli arzun bud!",
+       "en": "I bought a dress the day before yesterday. It was really cheap!",
+       "audio": "audio/tts/c5d90921e0ce.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نشونم بده!",
+       "tr": "neshunam bede!",
+       "en": "Show me!",
+       "audio": "audio/tts/afd9ffba05ad.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "الان نه! داری می‌رونی!",
+       "tr": "alān na! dāri miruni!",
+       "en": "Not now! You’re driving!",
+       "audio": "audio/tts/b3ad1710a1e3.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "راست می‌گی. وای… بنزین نداریم!",
+       "tr": "rāst migi. vāy… benzin nadārim!",
+       "en": "You’re right. Oh no… we don’t have gas!",
+       "audio": "audio/tts/7c0e584a437f.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نگفتم؟! همیشه یادت می‌ره!",
+       "tr": "nagoftam?! hamishe yādet mire!",
+       "en": "Didn’t I tell you?! You always forget!",
+       "audio": "audio/tts/be61697c0513.mp3",
+       "speaker": "Mass"
+      }
+     ],
+     "instruction": "Now you’re in it. Mass speaks, then it’s your turn: say your line out loud from the English, then check yourself. Nobody’s listening, so be bad at it. Then switch and play Mass."
+    },
+    {
+     "type": "alpha",
+     "title": "The alphabet in order, 9 to 16",
+     "minutes": 5,
+     "instruction": "Three of these eight sound the same to you from now on: ذ and ز are both z, and you’ll meet two more tomorrow.",
+     "letters": [
+      "خ",
+      "د",
+      "ذ",
+      "ر",
+      "ز",
+      "ژ",
+      "س",
+      "ش"
+     ],
+     "questions": [
+      {
+       "type": "build",
+       "prompt": "Dictionary order: tap the words from first to last.",
+       "en": "dictionary order",
+       "tiles": [
+        {
+         "fa": "جمعه",
+         "tr": "jome",
+         "en": "Friday"
+        },
+        {
+         "fa": "چای",
+         "tr": "chāy",
+         "en": "tea"
+        },
+        {
+         "fa": "حال",
+         "tr": "hāl",
+         "en": "state, mood"
+        },
+        {
+         "fa": "خونه",
+         "tr": "khune",
+         "en": "home"
+        }
+       ],
+       "explain": "Go by the first letter; if it’s the same, by the second."
+      },
+      {
+       "type": "build",
+       "prompt": "Dictionary order: tap the words from first to last.",
+       "en": "dictionary order",
+       "tiles": [
+        {
+         "fa": "روز",
+         "tr": "ruz",
+         "en": "day"
+        },
+        {
+         "fa": "زود",
+         "tr": "zud",
+         "en": "early"
+        },
+        {
+         "fa": "سیب",
+         "tr": "sib",
+         "en": "apple"
+        },
+        {
+         "fa": "شب",
+         "tr": "shab",
+         "en": "night"
+        }
+       ],
+       "explain": "Go by the first letter; if it’s the same, by the second."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Play Conversation 2 one line at a time and write the first six lines in phonetics, by ear. Then check.",
+      "Write letters 9 to 16 in order from memory. Circle the ones that never join forward.",
+      "List the sound pairs you missed today. Say each pair ten times."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "What did you do this week?",
+     "openers": [
+      {
+       "fa": "این هفته چی کار کردی؟",
+       "tr": "in hafte chi kār kardi?",
+       "en": "What did you do this week?",
+       "audio": "audio/tts/32595fbc6b61.mp3"
+      },
+      {
+       "fa": "نشونم بده!",
+       "tr": "neshunam bede!",
+       "en": "Show me!",
+       "audio": "audio/tts/afd9ffba05ad.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "پریروز",
+       "tr": "pariruz"
+      },
+      {
+       "fa": "جلسه داشتم",
+       "tr": "jalase dāshtam"
+      },
+      {
+       "fa": "خریدم",
+       "tr": "kharidam"
+      },
+      {
+       "fa": "بعدش",
+       "tr": "ba’desh"
+      },
+      {
+       "fa": "خوش گذشت",
+       "tr": "khosh gozasht"
+      }
+     ],
+     "massNote": "Tell Sam about your week at your normal speed, in three or four sentences. Then ask him to tell it back to you."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": {
+    "fa": "فعل‌ها",
+    "tr": "fe’lhā",
+    "en": "The verbs",
+    "audio": "audio/tts/88245d09e4eb.mp3"
+   },
+   "subtitle": "Twenty-six verbs on one page, then switching between tenses at speed",
+   "objective": "Turn any sentence you know from now to yesterday, to “I want to,” and to an order.",
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: all four chapters",
+     "minutes": 2,
+     "count": 8,
+     "reviewAll": true,
+     "instruction": "Words from Chapters 1 to 4."
+    },
+    {
+     "type": "verbsheet",
+     "title": "The verb sheet",
+     "minutes": 4,
+     "instruction": "You know 26 verbs, and six endings run all of them. What changes is the stem, so learn each verb as a pair: past stem, present stem. The whole sheet has its own page, and you can print it."
+    },
+    {
+     "type": "fourways",
+     "title": "One sentence, four ways",
+     "minutes": 5,
+     "instruction": "Each chapter gave you a piece of this. Read down each card out loud: now, then, want or must, command. Listen for the one part that changes.",
+     "frames": [
+      {
+       "verb": "raftan",
+       "rows": [
+        {
+         "fa": "هر روز می‌رم پارک.",
+         "tr": "har ruz miram pārk.",
+         "en": "I go to the park every day.",
+         "audio": "audio/tts/5c15a055e7bb.mp3"
+        },
+        {
+         "fa": "دیروز رفتم پارک.",
+         "tr": "diruz raftam pārk.",
+         "en": "Yesterday I went to the park.",
+         "audio": "audio/tts/f5a2a8deddee.mp3"
+        },
+        {
+         "fa": "می‌خوام برم پارک.",
+         "tr": "mikhām beram pārk.",
+         "en": "I want to go to the park.",
+         "audio": "audio/tts/b00f342fb894.mp3"
+        },
+        {
+         "fa": "برو پارک!",
+         "tr": "boro pārk!",
+         "en": "Go to the park!",
+         "audio": "audio/tts/30f022a9ab5f.mp3"
+        }
+       ]
+      },
+      {
+       "verb": "kharidan",
+       "rows": [
+        {
+         "fa": "هر هفته نون می‌خرم.",
+         "tr": "har hafte nun mikharam.",
+         "en": "I buy bread every week.",
+         "audio": "audio/tts/587580b249c7.mp3"
+        },
+        {
+         "fa": "دیروز نون خریدم.",
+         "tr": "diruz nun kharidam.",
+         "en": "Yesterday I bought bread.",
+         "audio": "audio/tts/f17939d57546.mp3"
+        },
+        {
+         "fa": "باید نون بخرم.",
+         "tr": "bāyad nun bekharam.",
+         "en": "I have to buy bread.",
+         "audio": "audio/tts/a1385dcfda78.mp3"
+        },
+        {
+         "fa": "نون بخر!",
+         "tr": "nun bekhar!",
+         "en": "Buy bread!",
+         "audio": "audio/tts/bd5203b4089a.mp3"
+        }
+       ]
+      },
+      {
+       "verb": "pokhtan",
+       "rows": [
+        {
+         "fa": "امروز شام می‌پزم.",
+         "tr": "emruz shām mipazam.",
+         "en": "I’m cooking dinner today.",
+         "audio": "audio/tts/3b8cccfe4b78.mp3"
+        },
+        {
+         "fa": "دیشب شام پختم.",
+         "tr": "dishab shām pokhtam.",
+         "en": "Last night I cooked dinner.",
+         "audio": "audio/tts/146d6e497eee.mp3"
+        },
+        {
+         "fa": "شاید شام بپزم.",
+         "tr": "shāyad shām bepazam.",
+         "en": "Maybe I’ll cook dinner.",
+         "audio": "audio/tts/dc94c4f8571c.mp3"
+        },
+        {
+         "fa": "شام بپز!",
+         "tr": "shām bepaz!",
+         "en": "Cook dinner!",
+         "audio": "audio/tts/05c412aa56a4.mp3"
+        }
+       ]
+      },
+      {
+       "verb": "khābidan",
+       "rows": [
+        {
+         "fa": "همیشه دیر می‌خوابم.",
+         "tr": "hamishe dir mikhābam.",
+         "en": "I always go to sleep late.",
+         "audio": "audio/tts/fe48e1678b56.mp3"
+        },
+        {
+         "fa": "دیشب دیر خوابیدم.",
+         "tr": "dishab dir khābidam.",
+         "en": "Last night I went to sleep late.",
+         "audio": "audio/tts/f623e2e31ecd.mp3"
+        },
+        {
+         "fa": "بذار بخوابم!",
+         "tr": "bezār bekhābam!",
+         "en": "Let me sleep!",
+         "audio": "audio/tts/6fcaca88b57d.mp3"
+        },
+        {
+         "fa": "بخواب!",
+         "tr": "bekhāb!",
+         "en": "Go to sleep!",
+         "audio": "audio/tts/961c7d19d7d5.mp3"
+        }
+       ]
+      },
+      {
+       "verb": "umadan",
+       "rows": [
+        {
+         "fa": "الان میام.",
+         "tr": "alān miyām.",
+         "en": "I’m coming now.",
+         "audio": "audio/tts/c9f2fbe5db1e.mp3"
+        },
+        {
+         "fa": "دیروز اومدم.",
+         "tr": "diruz umadam.",
+         "en": "I came yesterday.",
+         "audio": "audio/tts/f155a726c3d9.mp3"
+        },
+        {
+         "fa": "باید زود بیام.",
+         "tr": "bāyad zud biyām.",
+         "en": "I have to come early.",
+         "audio": "audio/tts/d0b241500389.mp3"
+        },
+        {
+         "fa": "زود بیا!",
+         "tr": "zud biyā!",
+         "en": "Come quickly!",
+         "audio": "audio/tts/d8cdfd9c853f.mp3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "shift",
+     "title": "Switch!",
+     "minutes": 5,
+     "count": 12,
+     "instruction": "You get one form. Change it to the one asked for. Say it before you tap, and go fast. Verbs you’ve missed come up more often."
+    },
+    {
+     "type": "verbgym",
+     "title": "Verb gym: all 26",
+     "minutes": 4,
+     "count": 10,
+     "instruction": "Every verb, every tense, any person."
+    },
+    {
+     "type": "alpha",
+     "title": "The alphabet in order, 17 to 24",
+     "minutes": 5,
+     "instruction": "The Arabic neighborhood: ص ض ط ظ ع غ mostly live in borrowed words. That’s why Persian ended up with three s’s, two t’s, and four z’s.",
+     "letters": [
+      "ص",
+      "ض",
+      "ط",
+      "ظ",
+      "ع",
+      "غ",
+      "ف",
+      "ق"
+     ],
+     "questions": [
+      {
+       "type": "mc",
+       "prompt": "How do you spell sobh (morning)?",
+       "options": [
+        {
+         "fa": "صبح",
+         "tr": "sobh"
+        },
+        {
+         "fa": "سبح",
+         "tr": "sobh"
+        },
+        {
+         "fa": "ثبح",
+         "tr": "sobh"
+        }
+       ],
+       "answer": 0,
+       "explain": "sobh takes ص (and ends in ح)."
+      },
+      {
+       "type": "mc",
+       "prompt": "How do you spell zohr (noon)?",
+       "options": [
+        {
+         "fa": "ظهر",
+         "tr": "zohr"
+        },
+        {
+         "fa": "زهر",
+         "tr": "zohr"
+        },
+        {
+         "fa": "ضهر",
+         "tr": "zohr"
+        }
+       ],
+       "answer": 0,
+       "explain": "zohr takes ظ. With ز, زهر is zahr: poison."
+      },
+      {
+       "type": "mc",
+       "prompt": "How do you spell mariz (sick)?",
+       "options": [
+        {
+         "fa": "مریض",
+         "tr": "mariz"
+        },
+        {
+         "fa": "مریز",
+         "tr": "mariz"
+        },
+        {
+         "fa": "مریظ",
+         "tr": "mariz"
+        }
+       ],
+       "answer": 0,
+       "explain": "mariz ends in ض, like hāzer."
+      },
+      {
+       "type": "mc",
+       "prompt": "How do you spell ghazā (food)?",
+       "options": [
+        {
+         "fa": "غذا",
+         "tr": "ghazā"
+        },
+        {
+         "fa": "قذا",
+         "tr": "ghazā"
+        },
+        {
+         "fa": "غزا",
+         "tr": "ghazā"
+        }
+       ],
+       "answer": 0,
+       "explain": "ghazā takes غ and ذ."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Make your own verb sheet: 26 lines, with the infinitive, past stem, and present stem in phonetics. Do it from memory first, then fix it against the printed one.",
+      "Take one sentence from your own day and write it four ways.",
+      "Write letters 17 to 24 in order from memory."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Yesterday, today, tomorrow",
+     "openers": [
+      {
+       "fa": "دیروز چی کار کردی؟",
+       "tr": "diruz chi kār kardi?",
+       "en": "What did you do yesterday?",
+       "audio": "audio/tts/66ad34809adf.mp3"
+      },
+      {
+       "fa": "فردا می‌خوای چی کار کنی؟",
+       "tr": "fardā mikhāy chi kār koni?",
+       "en": "What do you want to do tomorrow?",
+       "audio": "audio/tts/ef9a35fad964.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "رفتم",
+       "tr": "raftam"
+      },
+      {
+       "fa": "می‌رم",
+       "tr": "miram"
+      },
+      {
+       "fa": "می‌خوام برم",
+       "tr": "mikhām beram"
+      },
+      {
+       "fa": "باید",
+       "tr": "bāyad"
+      },
+      {
+       "fa": "شاید",
+       "tr": "shāyad"
+      }
+     ],
+     "massNote": "Ask Sam the same question three ways: about yesterday, today, and tomorrow. When he gets a verb wrong, just say it back the right way and keep going."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": {
+    "fa": "همسایه",
+    "tr": "hamsāye",
+    "en": "The neighbor",
+    "audio": "audio/tts/7ba157236197.mp3"
+   },
+   "subtitle": "The whole saga, the final episode, and reading what you could once only hear",
+   "objective": "Follow a whole story across five episodes, and read your first scenes in Persian script.",
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: all four chapters",
+     "minutes": 2,
+     "count": 6,
+     "reviewAll": true,
+     "instruction": "Words from Chapters 1 to 4."
+    },
+    {
+     "type": "saga",
+     "title": "The story so far",
+     "minutes": 5,
+     "audio": "audio/tts/scene_9e4109e244dd.mp3",
+     "instruction": "Four weeks of neighbor gossip in about three minutes. Play it straight through with your eyes closed, then use the episodes to fill any gaps.",
+     "episodes": [
+      {
+       "n": 1,
+       "title": "The neighbor",
+       "recap": "The neighbor leaves late every day. Sam thinks he’s tired. Mass thinks he’s lazy.",
+       "audio": "audio/tts/scene_1b7e4ff08831.mp3",
+       "href": "#chapter/1/day/4/step/1"
+      },
+      {
+       "n": 2,
+       "title": "The turkey",
+       "recap": "Thanksgiving. The man who never has guests carries in a huge turkey. Who’s it for?",
+       "audio": "audio/tts/scene_60072725b958.mp3",
+       "href": "#chapter/2/day/4/step/1"
+      },
+      {
+       "n": 3,
+       "title": "Did you hear?",
+       "recap": "The guests were his mother and a pretty young woman. They laughed the whole time.",
+       "audio": "audio/tts/scene_2f18c110dc3d.mp3",
+       "href": "#chapter/3/day/4/step/1"
+      },
+      {
+       "n": 4,
+       "title": "The spy",
+       "recap": "He goes out with the young woman, and she drives. Maybe to our restaurant.",
+       "audio": "audio/tts/scene_b3f6a44337b1.mp3",
+       "href": "#chapter/4/day/4/step/1"
+      }
+     ]
+    },
+    {
+     "type": "story",
+     "title": "Episode 5: The sister",
+     "minutes": 6,
+     "audio": "audio/tts/scene_e0f1efa7a141.mp3",
+     "lines": [
+      {
+       "fa": "جمعه شبه. سام و معصومه تو همون رستورانن.",
+       "tr": "jome shabe. sām-o ma’sume tu hamun resturānan.",
+       "en": "It’s Friday night. Sam and Massoumeh are in that same restaurant.",
+       "audio": "audio/tts/10856ce98b86.mp3"
+      },
+      {
+       "fa": "ببین! همسایه اینجاست!",
+       "tr": "bebin! hamsāye injāst!",
+       "en": "Look! The neighbor’s here!",
+       "audio": "audio/tts/f71ec27a9480.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "با اون خانومه؟",
+       "tr": "bā un khānume?",
+       "en": "With that woman?",
+       "audio": "audio/tts/aa04657b259b.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره. مادرش هم هست. همه لباسِ رسمی پوشیدن!",
+       "tr": "āre. mādaresh ham hast. hame lebās-e rasmi pushidan!",
+       "en": "Yes. His mother’s here too. They’re all dressed up!",
+       "audio": "audio/tts/2063b6000acb.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "خب که چی؟",
+       "tr": "khob ke chi?",
+       "en": "So what?",
+       "audio": "audio/tts/192e005f160c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هیس! داره میاد اینجا!",
+       "tr": "his! dāre miyād injā!",
+       "en": "Shh! He’s coming over here!",
+       "audio": "audio/tts/c57599b2bd81.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "سلام! شما همسایه‌ی منین، نه؟",
+       "tr": "salām! shomā hamsāye-ye manin, na?",
+       "en": "Hello! You’re my neighbors, right?",
+       "audio": "audio/tts/2f77c1a587f2.mp3",
+       "speaker": "Neighbor"
+      },
+      {
+       "fa": "آره! ما… ما هیچی ندیدیم!",
+       "tr": "āre! mā… mā hichi nadidim!",
+       "en": "Yes! We… we didn’t see anything!",
+       "audio": "audio/tts/c2d5cb379be0.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "این خواهرمه. پاییز از تهران اومد.",
+       "tr": "in khāharame. pāyiz az tehrān umad.",
+       "en": "This is my sister. She came from Tehran in the fall.",
+       "audio": "audio/tts/374074675cdd.mp3",
+       "speaker": "Neighbor"
+      },
+      {
+       "fa": "خواهرتون؟!",
+       "tr": "khāharetun?!",
+       "en": "Your sister?!",
+       "audio": "audio/tts/f786282dc793.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس بوقلمون برای اون بود!",
+       "tr": "pas bughalamun barāye un bud!",
+       "en": "So the turkey was for her!",
+       "audio": "audio/tts/6ae3c56b0d13.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره! خواهرم همیشه شما رو از پنجره می‌بینه. می‌خواد با شما دوست بشه.",
+       "tr": "āre! khāharam hamishe shomā ro az panjere mibine. mikhād bā shomā dust beshe.",
+       "en": "Yes! My sister always sees you from the window. She wants to be friends with you.",
+       "audio": "audio/tts/9cea990a3e7c.mp3",
+       "speaker": "Neighbor"
+      },
+      {
+       "fa": "معصومه… پس کی جاسوسه؟",
+       "tr": "ma’sume… pas ki jāsuse?",
+       "en": "Massoumeh… so who’s the spy?",
+       "audio": "audio/tts/f2248e72a133.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هیچی نگو. غذاتو بخور!",
+       "tr": "hichi nagu. ghazāto bokhor!",
+       "en": "Not a word. Eat your food!",
+       "audio": "audio/tts/da6e0bd50a17.mp3",
+       "speaker": "Mass"
+      }
+     ],
+     "instruction": "The last episode. Everyone is finally in the same room. Listen to all of it before you read.",
+     "questions": [
+      {
+       "type": "mc",
+       "prompt": "Who is the young woman?",
+       "options": [
+        "the neighbor’s sister",
+        "his wife",
+        "his coworker",
+        "a guest from work"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Who was the turkey for?",
+       "options": [
+        "the sister",
+        "the mother",
+        "Sam and Mass",
+        "nobody"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Who has been watching from the window?",
+       "options": [
+        "the sister, as well as Mass",
+        "only Mass",
+        "the mother",
+        "the neighbor"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "secret",
+     "title": "Read what you could only hear",
+     "minutes": 5,
+     "items": [
+      {
+       "fa": "صبح بخیر! بیدار شو.",
+       "tr": "sobh bekheyr! bidār sho.",
+       "en": "Good morning! Wake up.",
+       "audio": "audio/tts/0eed33ffd891.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "صبح بخیر… خسته‌ام.",
+       "tr": "sobh bekheyr… khaste-am.",
+       "en": "Good morning… I’m tired.",
+       "audio": "audio/tts/f16abab6d5d1.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "بلند شو! دیر شد.",
+       "tr": "boland sho! dir shod.",
+       "en": "Get up! It got late.",
+       "audio": "audio/tts/8ff31b933db4.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باشه، باشه… الان میام.",
+       "tr": "bāshe, bāshe… alān miyām.",
+       "en": "Okay, okay… I’m coming now.",
+       "audio": "audio/tts/9710bff01f19.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "زود باش! بیا.",
+       "tr": "zud bāsh! biyā.",
+       "en": "Hurry up! Come.",
+       "audio": "audio/tts/51e49fd7db1e.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "اومدم!",
+       "tr": "umadam!",
+       "en": "Coming! (literally “I came!”)",
+       "audio": "audio/tts/f1fe32307339.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "صبحونه حاضره. بیا بشین.",
+       "tr": "sobhune hāzere. biyā beshin.",
+       "en": "Breakfast is ready. Come sit.",
+       "audio": "audio/tts/b04c291d37cd.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "چای هست؟",
+       "tr": "chāy hast?",
+       "en": "Is there tea?",
+       "audio": "audio/tts/19c10ce5f8b3.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره. یه کم صبر کن.",
+       "tr": "āre. ye kam sabr kon.",
+       "en": "Yes. Wait a little.",
+       "audio": "audio/tts/2dfa1d59c944.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نون و پنیر هم هست؟",
+       "tr": "nun-o panir ham hast?",
+       "en": "Is there bread and cheese too?",
+       "audio": "audio/tts/955eea307a65.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره عزیزم. بشین، بخور.",
+       "tr": "āre azizam. beshin, bokhor.",
+       "en": "Yes, dear. Sit, eat.",
+       "audio": "audio/tts/793e8ba3c259.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "ممنون! دوباره چای!",
+       "tr": "mamnun! dobāre chāy!",
+       "en": "Thanks! Tea again!",
+       "audio": "audio/tts/178e610286bb.mp3",
+       "speaker": "Sam"
+      }
+     ],
+     "instruction": "These are the first two scenes of the course, in order. In Chapter 1 the script was decoration. Read each line out loud, then tap to check."
+    },
+    {
+     "type": "bingo",
+     "title": "Gossip bingo: the mission",
+     "minutes": 2,
+     "instruction": "All 32 gossip phrases, split between two cards: one for you, one for Mass. Go somewhere public this weekend. Use a phrase in a real whisper, and tick it off. Four in a row wins."
+    },
+    {
+     "type": "alpha",
+     "title": "The alphabet in order, 25 to 32",
+     "minutes": 5,
+     "instruction": "The last eight. Notice the order at the very end: vāv, he, ye. ه comes after و, which catches everyone the first time.",
+     "letters": [
+      "ک",
+      "گ",
+      "ل",
+      "م",
+      "ن",
+      "و",
+      "ه",
+      "ی"
+     ],
+     "questions": [
+      {
+       "type": "build",
+       "prompt": "Dictionary order: tap the words from first to last.",
+       "en": "dictionary order",
+       "tiles": [
+        {
+         "fa": "کار",
+         "tr": "kār",
+         "en": "work"
+        },
+        {
+         "fa": "کجا",
+         "tr": "kojā",
+         "en": "where"
+        },
+        {
+         "fa": "کفش",
+         "tr": "kafsh",
+         "en": "shoe"
+        },
+        {
+         "fa": "کوه",
+         "tr": "kuh",
+         "en": "mountain"
+        }
+       ],
+       "explain": "Go by the first letter; if it’s the same, by the second."
+      },
+      {
+       "type": "build",
+       "prompt": "Dictionary order: tap the words from first to last.",
+       "en": "dictionary order",
+       "tiles": [
+        {
+         "fa": "لباس",
+         "tr": "lebās",
+         "en": "clothes"
+        },
+        {
+         "fa": "ماشین",
+         "tr": "māshin",
+         "en": "car"
+        },
+        {
+         "fa": "نون",
+         "tr": "nun",
+         "en": "bread"
+        },
+        {
+         "fa": "هفته",
+         "tr": "hafte",
+         "en": "week"
+        }
+       ],
+       "explain": "Go by the first letter; if it’s the same, by the second."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Retell the neighbor saga in five sentences of phonetics, one per episode. Use avval, ba’desh, yeho, and ākharesh.",
+      "Copy four lines of the very first scene in script. Read them aloud without the phonetics.",
+      "Write letters 25 to 32 in order from memory."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Tell me about the neighbor",
+     "openers": [
+      {
+       "fa": "شنیدی؟",
+       "tr": "shenidi?",
+       "en": "Did you hear?",
+       "audio": "audio/tts/49675ab64e11.mp3"
+      },
+      {
+       "fa": "می‌دونی چی شد؟",
+       "tr": "miduni chi shod?",
+       "en": "Do you know what happened?",
+       "audio": "audio/tts/3c485ef28dfd.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "خواهرش بود",
+       "tr": "khāharesh bud"
+      },
+      {
+       "fa": "خودم دیدم",
+       "tr": "khodam didam"
+      },
+      {
+       "fa": "دروغ می‌گه",
+       "tr": "dorugh mige"
+      },
+      {
+       "fa": "آخرش",
+       "tr": "ākharesh"
+      }
+     ],
+     "massNote": "Sam has a five-episode story to tell you, about a neighbor, a turkey, and a spy. Let him tell it in Farsi, and interrupt with questions: ki? kojā? cherā?"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": {
+    "fa": "سرِ شام",
+    "tr": "sar-e shām",
+    "en": "At dinner",
+    "audio": "audio/tts/61df4bfaa753.mp3"
+   },
+   "subtitle": "Gossip over dinner, the whole alphabet, and the second checkup",
+   "objective": "Hold up your half of a long, fast, whispered conversation, and see how far the week took you.",
+   "steps": [
+    {
+     "type": "listen",
+     "title": "Conversation 3: gossip at dinner",
+     "minutes": 5,
+     "audio": "audio/tts/scene_d56511228cc1.mp3",
+     "lines": [
+      {
+       "fa": "اینجا خیلی قشنگه!",
+       "tr": "injā kheyli ghashange!",
+       "en": "It’s so pretty here!",
+       "audio": "audio/tts/2b7facdfea61.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "آره. چی می‌خوای بخوری؟",
+       "tr": "āre. chi mikhāy bokhori?",
+       "en": "Yes. What do you want to eat?",
+       "audio": "audio/tts/72b686833757.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نمی‌دونم. بذار فکر کنم… تو چی می‌خوری؟",
+       "tr": "nemidunam. bezār fekr konam… to chi mikhori?",
+       "en": "I don’t know. Let me think… What are you having?",
+       "audio": "audio/tts/355660b9af7d.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "من خیلی گشنمه. شاید دو تا غذا بخورم!",
+       "tr": "man kheyli goshname. shāyad do tā ghazā bokhoram!",
+       "en": "I’m really hungry. Maybe I’ll eat two dinners!",
+       "audio": "audio/tts/4b7f31969700.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هیس! یواش! اون آقا رو ببین.",
+       "tr": "his! yavāsh! un āghā ro bebin.",
+       "en": "Shh! Quietly! Look at that man.",
+       "audio": "audio/tts/4ca67029be1f.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "کدوم آقا؟",
+       "tr": "kodum āghā?",
+       "en": "Which man?",
+       "audio": "audio/tts/230e6e78512e.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نگاه نکن! پشتِ سرته.",
+       "tr": "negāh nakon! posht-e sarete.",
+       "en": "Don’t look! He’s behind you.",
+       "audio": "audio/tts/6917072b63d1.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس چطوری ببینمش؟",
+       "tr": "pas chetori bebinamesh?",
+       "en": "Then how do I see him?",
+       "audio": "audio/tts/14a2f357e3bd.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "یواش… یواش… دیدی؟",
+       "tr": "yavāsh… yavāsh… didi?",
+       "en": "Slowly… slowly… Did you see?",
+       "audio": "audio/tts/76f244c7e8c1.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "دیدم! خوابه!",
+       "tr": "didam! khābe!",
+       "en": "I saw! He’s asleep!",
+       "audio": "audio/tts/53e7e436113c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره! خانومش هنوز داره باهاش حرف می‌زنه!",
+       "tr": "āre! khānumesh hanuz dāre bāhāsh harf mizane!",
+       "en": "Yes! His wife is still talking to him!",
+       "audio": "audio/tts/0db0740fa92b.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بیچاره! شاید خیلی کار می‌کنه.",
+       "tr": "bichāre! shāyad kheyli kār mikone.",
+       "en": "Poor guy! Maybe he works a lot.",
+       "audio": "audio/tts/3f4b5315d2c6.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه بابا، تنبله! همسایه‌ی ما هم همیشه خسته‌س.",
+       "tr": "na bābā, tanbale! hamsāye-ye mā ham hamishe khastas.",
+       "en": "Oh come on, he’s lazy! Our neighbor’s always tired too.",
+       "audio": "audio/tts/efc9f6f1f3bd.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "هیس! خانومش داره نگاه می‌کنه!",
+       "tr": "his! khānumesh dāre negāh mikone!",
+       "en": "Shh! His wife is looking!",
+       "audio": "audio/tts/79d931e852c6.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "وای! شاید فارسی بدونه!",
+       "tr": "vāy! shāyad fārsi bedune!",
+       "en": "Oh no! Maybe she knows Persian!",
+       "audio": "audio/tts/2d55a3cda96f.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باید بریم؟",
+       "tr": "bāyad berim?",
+       "en": "Do we have to go?",
+       "audio": "audio/tts/03db394452e4.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه! من هنوز شام نخوردم!",
+       "tr": "na! man hanuz shām nakhordam!",
+       "en": "No! I haven’t had dinner yet!",
+       "audio": "audio/tts/67a5a7b568bc.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باشه. پس فقط از هوا حرف بزنیم.",
+       "tr": "bāshe. pas faghat az havā harf bezanim.",
+       "en": "Okay. Then let’s only talk about the weather.",
+       "audio": "audio/tts/ad8bc50385be.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هوا… خیلی خوبه!",
+       "tr": "havā… kheyli khube!",
+       "en": "The weather… is very nice!",
+       "audio": "audio/tts/01a1b9fb8820.mp3",
+       "speaker": "Mass"
+      }
+     ],
+     "instruction": "Saturday night, a nice restaurant, and a man at the next table. This is the dream, in 19 lines. Twice through before reading. One small new piece: bāhāsh, “with him,” is bā (with) + -ash.",
+     "questions": [
+      {
+       "type": "mc",
+       "prompt": "What’s funny about the man at the next table?",
+       "options": [
+        "He’s asleep, and his wife is still talking",
+        "He’s eating two dinners",
+        "He looks like the neighbor",
+        "He’s wearing two jackets"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What are they suddenly afraid of?",
+       "options": [
+        "The wife may know Persian",
+        "The neighbor is there",
+        "They forgot their money",
+        "The food is bad"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What do they decide to do?",
+       "options": [
+        "Talk about the weather",
+        "Go home",
+        "Switch tables",
+        "Say hello"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "roleplay",
+     "title": "You’re Sam: gossip at dinner",
+     "minutes": 5,
+     "lines": [
+      {
+       "fa": "اینجا خیلی قشنگه!",
+       "tr": "injā kheyli ghashange!",
+       "en": "It’s so pretty here!",
+       "audio": "audio/tts/2b7facdfea61.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "آره. چی می‌خوای بخوری؟",
+       "tr": "āre. chi mikhāy bokhori?",
+       "en": "Yes. What do you want to eat?",
+       "audio": "audio/tts/72b686833757.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نمی‌دونم. بذار فکر کنم… تو چی می‌خوری؟",
+       "tr": "nemidunam. bezār fekr konam… to chi mikhori?",
+       "en": "I don’t know. Let me think… What are you having?",
+       "audio": "audio/tts/355660b9af7d.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "من خیلی گشنمه. شاید دو تا غذا بخورم!",
+       "tr": "man kheyli goshname. shāyad do tā ghazā bokhoram!",
+       "en": "I’m really hungry. Maybe I’ll eat two dinners!",
+       "audio": "audio/tts/4b7f31969700.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هیس! یواش! اون آقا رو ببین.",
+       "tr": "his! yavāsh! un āghā ro bebin.",
+       "en": "Shh! Quietly! Look at that man.",
+       "audio": "audio/tts/4ca67029be1f.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "کدوم آقا؟",
+       "tr": "kodum āghā?",
+       "en": "Which man?",
+       "audio": "audio/tts/230e6e78512e.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نگاه نکن! پشتِ سرته.",
+       "tr": "negāh nakon! posht-e sarete.",
+       "en": "Don’t look! He’s behind you.",
+       "audio": "audio/tts/6917072b63d1.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پس چطوری ببینمش؟",
+       "tr": "pas chetori bebinamesh?",
+       "en": "Then how do I see him?",
+       "audio": "audio/tts/14a2f357e3bd.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "یواش… یواش… دیدی؟",
+       "tr": "yavāsh… yavāsh… didi?",
+       "en": "Slowly… slowly… Did you see?",
+       "audio": "audio/tts/76f244c7e8c1.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "دیدم! خوابه!",
+       "tr": "didam! khābe!",
+       "en": "I saw! He’s asleep!",
+       "audio": "audio/tts/53e7e436113c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آره! خانومش هنوز داره باهاش حرف می‌زنه!",
+       "tr": "āre! khānumesh hanuz dāre bāhāsh harf mizane!",
+       "en": "Yes! His wife is still talking to him!",
+       "audio": "audio/tts/0db0740fa92b.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بیچاره! شاید خیلی کار می‌کنه.",
+       "tr": "bichāre! shāyad kheyli kār mikone.",
+       "en": "Poor guy! Maybe he works a lot.",
+       "audio": "audio/tts/3f4b5315d2c6.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه بابا، تنبله! همسایه‌ی ما هم همیشه خسته‌س.",
+       "tr": "na bābā, tanbale! hamsāye-ye mā ham hamishe khastas.",
+       "en": "Oh come on, he’s lazy! Our neighbor’s always tired too.",
+       "audio": "audio/tts/efc9f6f1f3bd.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "هیس! خانومش داره نگاه می‌کنه!",
+       "tr": "his! khānumesh dāre negāh mikone!",
+       "en": "Shh! His wife is looking!",
+       "audio": "audio/tts/79d931e852c6.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "وای! شاید فارسی بدونه!",
+       "tr": "vāy! shāyad fārsi bedune!",
+       "en": "Oh no! Maybe she knows Persian!",
+       "audio": "audio/tts/2d55a3cda96f.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باید بریم؟",
+       "tr": "bāyad berim?",
+       "en": "Do we have to go?",
+       "audio": "audio/tts/03db394452e4.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "نه! من هنوز شام نخوردم!",
+       "tr": "na! man hanuz shām nakhordam!",
+       "en": "No! I haven’t had dinner yet!",
+       "audio": "audio/tts/67a5a7b568bc.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "باشه. پس فقط از هوا حرف بزنیم.",
+       "tr": "bāshe. pas faghat az havā harf bezanim.",
+       "en": "Okay. Then let’s only talk about the weather.",
+       "audio": "audio/tts/ad8bc50385be.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هوا… خیلی خوبه!",
+       "tr": "havā… kheyli khube!",
+       "en": "The weather… is very nice!",
+       "audio": "audio/tts/01a1b9fb8820.mp3",
+       "speaker": "Mass"
+      }
+     ],
+     "instruction": "Now you’re in it. Mass speaks, then it’s your turn: say your line out loud from the English, then check yourself. Nobody’s listening, so be bad at it. Then switch and play Mass."
+    },
+    {
+     "type": "alpha",
+     "title": "All 32, in order",
+     "minutes": 5,
+     "instruction": "No cards this time. Play the recital and say it along with her, twice. Then the questions come from the whole alphabet.",
+     "letters": [
+      "ا",
+      "ب",
+      "پ",
+      "ت",
+      "ث",
+      "ج",
+      "چ",
+      "ح",
+      "خ",
+      "د",
+      "ذ",
+      "ر",
+      "ز",
+      "ژ",
+      "س",
+      "ش",
+      "ص",
+      "ض",
+      "ط",
+      "ظ",
+      "ع",
+      "غ",
+      "ف",
+      "ق",
+      "ک",
+      "گ",
+      "ل",
+      "م",
+      "ن",
+      "و",
+      "ه",
+      "ی"
+     ],
+     "questions": [
+      {
+       "type": "build",
+       "prompt": "Dictionary order: tap the words from first to last.",
+       "en": "dictionary order",
+       "tiles": [
+        {
+         "fa": "آب",
+         "tr": "āb",
+         "en": "water"
+        },
+        {
+         "fa": "خونه",
+         "tr": "khune",
+         "en": "home"
+        },
+        {
+         "fa": "صبح",
+         "tr": "sobh",
+         "en": "morning"
+        },
+        {
+         "fa": "قرمز",
+         "tr": "ghermez",
+         "en": "red"
+        },
+        {
+         "fa": "یواش",
+         "tr": "yavāsh",
+         "en": "quietly"
+        }
+       ],
+       "explain": "Go by the first letter; if it’s the same, by the second."
+      },
+      {
+       "type": "build",
+       "prompt": "Dictionary order: tap the words from first to last.",
+       "en": "dictionary order",
+       "tiles": [
+        {
+         "fa": "مادر",
+         "tr": "mādar",
+         "en": "mother"
+        },
+        {
+         "fa": "ماشین",
+         "tr": "māshin",
+         "en": "car"
+        },
+        {
+         "fa": "مریض",
+         "tr": "mariz",
+         "en": "sick"
+        },
+        {
+         "fa": "من",
+         "tr": "man",
+         "en": "I"
+        }
+       ],
+       "explain": "Go by the first letter; if it’s the same, by the second."
+      }
+     ]
+    },
+    {
+     "type": "checkup",
+     "title": "Checkup, again",
+     "minutes": 7,
+     "per": 6,
+     "compare": true,
+     "instruction": "The same test as Day 1 with new questions. Then see the two scores side by side."
+    },
+    {
+     "type": "snapshot",
+     "title": "Record yourself: after",
+     "minutes": 3,
+     "slot": "after",
+     "lines": [
+      {
+       "fa": "سلام معصومه! من سامم.",
+       "tr": "salām ma’sume! man sāmam.",
+       "en": "Hi Massoumeh! I’m Sam.",
+       "audio": "audio/tts/2d61b1a5785d.mp3"
+      },
+      {
+       "fa": "هر روز یه کم فارسی حرف می‌زنم.",
+       "tr": "har ruz ye kam fārsi harf mizanam.",
+       "en": "I speak a little Persian every day.",
+       "audio": "audio/tts/95a072d1bffd.mp3"
+      },
+      {
+       "fa": "دیروز رفتم سرِ کار. خیلی خسته شدم.",
+       "tr": "diruz raftam sar-e kār. kheyli khaste shodam.",
+       "en": "Yesterday I went to work. I got really tired.",
+       "audio": "audio/tts/13d78144a436.mp3"
+      },
+      {
+       "fa": "امشب می‌خوام با تو شام بخورم.",
+       "tr": "emshab mikhām bā to shām bokhoram.",
+       "en": "Tonight I want to eat dinner with you.",
+       "audio": "audio/tts/935bc6878313.mp3"
+      },
+      {
+       "fa": "بعدش باید بریم همسایه رو ببینیم!",
+       "tr": "ba’desh bāyad berim hamsāye ro bebinim!",
+       "en": "After that we have to go see the neighbor!",
+       "audio": "audio/tts/df0d52d3dc02.mp3"
+      }
+     ],
+     "instruction": "The same five lines as Day 1. Listen, record, then play the two back to back."
+    },
+    {
+     "type": "games",
+     "title": "Family game night",
+     "minutes": 0,
+     "instruction": "One game from each chapter, about five minutes each. Play them in this order: it starts loud and ends at the table. Let the girls run whichever one they know best.",
+     "games": [
+      {
+       "name": "Bābā mige",
+       "how": "Simon Says, from Chapter 1. Two minutes, everyone on their feet. Only move if you hear “Bābā mige.” The last one standing gives the next orders.",
+       "items": [
+        {
+         "fa": "بابا می‌گه بشین!",
+         "tr": "bābā mige beshin!",
+         "en": "Dad says sit!",
+         "audio": "audio/tts/b5a52d9d2472.mp3"
+        },
+        {
+         "fa": "بابا می‌گه بلند شو!",
+         "tr": "bābā mige boland sho!",
+         "en": "Dad says get up!",
+         "audio": "audio/tts/6db7dd5c5094.mp3"
+        },
+        {
+         "fa": "بیا!",
+         "tr": "biyā!",
+         "en": "Come! (a trap: nobody said Bābā mige)",
+         "audio": "audio/tts/61e66f306857.mp3"
+        }
+       ]
+      },
+      {
+       "name": "Sā’at chande, āghā gorge?",
+       "how": "What’s the time, Mr. Wolf, from Chapter 2. Play it down the hallway. Count the steps out loud in Persian.",
+       "items": [
+        {
+         "fa": "ساعت چنده، آقا گرگه؟",
+         "tr": "sā’at chande, āghā gorge?",
+         "en": "What time is it, Mr. Wolf?",
+         "audio": "audio/tts/ca2b451f3518.mp3"
+        },
+        {
+         "fa": "ساعتِ چهاره.",
+         "tr": "sā’at-e chāhāre.",
+         "en": "It’s four o’clock.",
+         "audio": "audio/tts/edad00112b76.mp3"
+        },
+        {
+         "fa": "وقتِ شامه!",
+         "tr": "vaght-e shāme!",
+         "en": "It’s dinner time!",
+         "audio": "audio/tts/e945d71ff299.mp3"
+        }
+       ]
+      },
+      {
+       "name": "Raftam bāzār",
+       "how": "The memory game from Chapter 3, at the dinner table. Each person repeats the list and adds one thing. English is fine for words nobody knows.",
+       "items": [
+        {
+         "fa": "رفتم بازار، یه سیب خریدم.",
+         "tr": "raftam bāzār, ye sib kharidam.",
+         "en": "I went to the market and bought an apple.",
+         "audio": "audio/tts/5213b9467bb4.mp3"
+        },
+        {
+         "fa": "نوبتِ توئه!",
+         "tr": "nowbat-e to-e!",
+         "en": "It’s your turn!",
+         "audio": "audio/tts/3f3b1b6fcbe4.mp3"
+        }
+       ]
+      },
+      {
+       "name": "Pārk yā khune?",
+       "how": "From Chapter 4. Offer two choices, as silly as you like. They have to answer with a whole sentence that starts with mikhām.",
+       "items": [
+        {
+         "fa": "پارک یا خونه؟",
+         "tr": "pārk yā khune?",
+         "en": "The park or home?",
+         "audio": "audio/tts/caa6533bf3d0.mp3"
+        },
+        {
+         "fa": "می‌خوام برم پارک!",
+         "tr": "mikhām beram pārk!",
+         "en": "I want to go to the park!",
+         "audio": "audio/tts/da21613c0289.mp3"
+        },
+        {
+         "fa": "بریم!",
+         "tr": "berim!",
+         "en": "Let’s go!",
+         "audio": "audio/tts/8f705ff1759b.mp3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Write the whole alphabet in order, from memory. Time yourself.",
+      "Write your new checkup scores beside the old ones. Under them, list the five things you most want to fix.",
+      "Write a six-line conversation between you and Mass in phonetics. Use a past, a present, a mikhām, and a piece of gossip."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Dinner, all in Farsi",
+     "openers": [
+      {
+       "fa": "چی می‌خوای بخوری؟",
+       "tr": "chi mikhāy bokhori?",
+       "en": "What do you want to eat?",
+       "audio": "audio/tts/d44d50902e07.mp3"
+      },
+      {
+       "fa": "اون آقا رو ببین!",
+       "tr": "un āghā ro bebin!",
+       "en": "Look at that man!",
+       "audio": "audio/tts/d186ba936612.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "یواش!",
+       "tr": "yavāsh!"
+      },
+      {
+       "fa": "دیدی؟",
+       "tr": "didi?"
+      },
+      {
+       "fa": "بیچاره!",
+       "tr": "bichāre!"
+      },
+      {
+       "fa": "شاید فارسی بدونه!",
+       "tr": "shāyad fārsi bedune!"
+      },
+      {
+       "fa": "خب که چی؟",
+       "tr": "khob ke chi?"
+      }
+     ],
+     "massNote": "Try for ten minutes of dinner with no English. When Sam gets stuck, he’s allowed to point, act it out, or say “yādam raft.”"
+    }
+   ]
+  }
+ ],
+ "weekendCards": [
+  {
+   "day": "Saturday",
+   "topic": "The gossip mission",
+   "openers": [
+    {
+     "fa": "بریم بیرون!",
+     "tr": "berim birun!",
+     "en": "Let’s go out!",
+     "audio": "audio/tts/8cab516f1fa7.mp3"
+    },
+    {
+     "fa": "اون خانومو ببین.",
+     "tr": "un khānum-o bebin.",
+     "en": "Look at that woman.",
+     "audio": "audio/tts/96d4e7e52861.mp3"
+    }
+   ],
+   "practice": [
+    {
+     "fa": "یواش!",
+     "tr": "yavāsh!"
+    },
+    {
+     "fa": "نگاه نکن!",
+     "tr": "negāh nakon!"
+    },
+    {
+     "fa": "بعداً می‌گم",
+     "tr": "ba’dan migam"
+    },
+    {
+     "fa": "به کسی نگو!",
+     "tr": "be kasi nagu!"
+    }
+   ],
+   "massNote": "You and Sam each have a gossip bingo card with 16 phrases. Go somewhere with people to watch. A phrase only counts if it’s whispered about something real."
+  },
+  {
+   "day": "Sunday",
+   "topic": "Family game night",
+   "openers": [
+    {
+     "fa": "بیاین بازی کنیم!",
+     "tr": "biyāyn bāzi konim!",
+     "en": "Come on, let’s play!",
+     "audio": "audio/tts/a463794fdbbd.mp3"
+    },
+    {
+     "fa": "نوبتِ کیه؟",
+     "tr": "nowbat-e kie?",
+     "en": "Whose turn is it?",
+     "audio": "audio/tts/c316e6e1db7d.mp3"
+    }
+   ],
+   "practice": [
+    {
+     "fa": "بابا می‌گه",
+     "tr": "bābā mige"
+    },
+    {
+     "fa": "نوبتِ توئه",
+     "tr": "nowbat-e to-e"
+    },
+    {
+     "fa": "دوباره!",
+     "tr": "dobāre!"
+    }
+   ],
+   "massNote": "Four quick games in Farsi with the girls. You’re the judge, and your word is final."
+  }
+ ]
+}
