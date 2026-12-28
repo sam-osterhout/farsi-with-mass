@@ -707,7 +707,7 @@ def chapter():
     return {
         'number': 5,
         'season': 1,
-        'week': '2026-12-14',
+        'week': '2027-01-04',
         'title': P('عکسای خانواده', 'aksā-ye khānevāde', 'Family photos', w='عکس‌های خانواده', wtr='akshā-ye khānevāde'),
         'description': 'Whose mother, whose eyes, whose pomegranate. Possession both ways, dāshtan in every tense, a new story, and your first unscripted minutes of Farsi.',
         'objectives': [

@@ -35,7 +35,7 @@ A course for Sam to learn spoken Persian (Farsi) well enough to hold real conver
 
 ## Course shape
 
-`data/course.json` is the map: 30 chapters in four seasons (house; out in the world; spring; summer), from the week of Nov 16, 2026 to June 2027, with milestones. Keep it current when chapters change. Every chapter runs six tracks:
+`data/course.json` is the map: 30 chapters in four seasons (house; out in the world; spring; summer), from the week of Nov 16, 2026 to early July 2027, with milestones. The dates were reworked on Dec 28, 2026: Review 1 is the week of Dec 28, Chapter 5 starts Jan 4, and Nowruz (now Chapter 15) must stay in the week of Mar 15. There are no spare weeks before it; if one is missed, move Errands (Chapter 10) to after Nowruz. Keep it current when chapters change. Every chapter runs six tracks:
 
 - **Talk.** One household scene per day (audio first, English hidden until tapped), a conversation card for Mass each day, and two weekend cards. Topics: schedules, work, this week and last week, plans and travel, food and the kitchen, family and in-laws, feelings and arguments, gossip in public.
 - **Verb lab.** Full tables for every verb taught: present, past, subjunctive (from Chapter 4), and command, all six persons (man, to, u, mā, shomā, unā), with a negative toggle and written forms on request. Compounds share a table with tabs (boland shodan / bidār shodan / shodan), so Sam sees that only the light verb changes. Each verb has a short "story" for a writer: stems, quirks, etymology. Tenses are added to the tables as the course reaches them.
