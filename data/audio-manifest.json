@@ -10465,5 +10465,1899 @@
  "audio/tts/c316e6e1db7d.mp3": {
   "text": "نوبتِ کیه؟",
   "voice": "f"
+ },
+ "audio/tts/c50f365f6b24.mp3": {
+  "text": "آلبومو بیار!",
+  "voice": "d"
+ },
+ "audio/tts/a03d191358b6.mp3": {
+  "text": "آلبوم",
+  "voice": "f"
+ },
+ "audio/tts/bcf9f262d76f.mp3": {
+  "text": "عروسیِ ما خیلی خوش گذشت.",
+  "voice": "d"
+ },
+ "audio/tts/1792ce2a5036.mp3": {
+  "text": "عروسی",
+  "voice": "f"
+ },
+ "audio/tts/c0ba50d40dc7.mp3": {
+  "text": "من اون وسطم.",
+  "voice": "d"
+ },
+ "audio/tts/516b4d8ff8b1.mp3": {
+  "text": "یادش بخیر، چه جشنی بود!",
+  "voice": "d"
+ },
+ "audio/tts/6312d0542b9f.mp3": {
+  "text": "یادش بخیر",
+  "voice": "f"
+ },
+ "audio/tts/f6d83e67f5b4.mp3": {
+  "text": "این مالِ منه.",
+  "voice": "d"
+ },
+ "audio/tts/3d5647f7607a.mp3": {
+  "text": "مالِ",
+  "voice": "f"
+ },
+ "audio/tts/e9587e29fc2c.mp3": {
+  "text": "انار دوست داری؟",
+  "voice": "d"
+ },
+ "audio/tts/dde93b8a7dd3.mp3": {
+  "text": "انار",
+  "voice": "f"
+ },
+ "audio/tts/bf61c670a2d0.mp3": {
+  "text": "هندونه شیرینه.",
+  "voice": "d"
+ },
+ "audio/tts/900d12779449.mp3": {
+  "text": "هندونه",
+  "voice": "f"
+ },
+ "audio/tts/3cc3e6fd6e45.mp3": {
+  "text": "یه کم آجیل بخور.",
+  "voice": "d"
+ },
+ "audio/tts/b38c77eb2b2c.mp3": {
+  "text": "آجیل",
+  "voice": "f"
+ },
+ "audio/tts/409da66184b0.mp3": {
+  "text": "چشماش قهوه‌ایه.",
+  "voice": "d"
+ },
+ "audio/tts/39f909d1ee76.mp3": {
+  "text": "چشم",
+  "voice": "f"
+ },
+ "audio/tts/6e0974d06f20.mp3": {
+  "text": "موهات قشنگه.",
+  "voice": "d"
+ },
+ "audio/tts/b9d6b8212894.mp3": {
+  "text": "مو",
+  "voice": "f"
+ },
+ "audio/tts/c4f84081842b.mp3": {
+  "text": "این عکسِ بچگیِ منه.",
+  "voice": "d"
+ },
+ "audio/tts/91fa9266a48c.mp3": {
+  "text": "بچگی",
+  "voice": "f"
+ },
+ "audio/tts/730eec013121.mp3": {
+  "text": "مثلِ بابات حرف می‌زنی.",
+  "voice": "d"
+ },
+ "audio/tts/c2015d61e561.mp3": {
+  "text": "مثلِ",
+  "voice": "f"
+ },
+ "audio/tts/056ad3de38e9.mp3": {
+  "text": "ببینش! قربونش برم!",
+  "voice": "d"
+ },
+ "audio/tts/de6d9c26abe6.mp3": {
+  "text": "قربونش برم",
+  "voice": "f"
+ },
+ "audio/tts/a897538464b7.mp3": {
+  "text": "فالت خوب بود!",
+  "voice": "d"
+ },
+ "audio/tts/19357df3f383.mp3": {
+  "text": "فال",
+  "voice": "f"
+ },
+ "audio/tts/43afb94ede80.mp3": {
+  "text": "اول نیت کن!",
+  "voice": "d"
+ },
+ "audio/tts/fd1548f02bcc.mp3": {
+  "text": "نیت",
+  "voice": "f"
+ },
+ "audio/tts/09b6c4b7cf0c.mp3": {
+  "text": "مادرزنم ایرانیه.",
+  "voice": "d"
+ },
+ "audio/tts/89500f625a3a.mp3": {
+  "text": "مادرزن",
+  "voice": "f"
+ },
+ "audio/tts/5738c7cd28b2.mp3": {
+  "text": "مادرشوهرت زنگ زد.",
+  "voice": "d"
+ },
+ "audio/tts/609d729f0087.mp3": {
+  "text": "مادرشوهر",
+  "voice": "f"
+ },
+ "audio/tts/7edc162cf911.mp3": {
+  "text": "عکس",
+  "voice": "d"
+ },
+ "audio/tts/d90447a23f6f.mp3": {
+  "text": "خاله",
+  "voice": "f"
+ },
+ "audio/tts/b592877c3127.mp3": {
+  "text": "عمو",
+  "voice": "d"
+ },
+ "audio/tts/4ce3e1606e0e.mp3": {
+  "text": "خانواده",
+  "voice": "f"
+ },
+ "audio/tts/9b057413c2db.mp3": {
+  "text": "بچه",
+  "voice": "d"
+ },
+ "audio/tts/3b9e0fce77f9.mp3": {
+  "text": "دختر",
+  "voice": "f"
+ },
+ "audio/tts/8468f6081cd6.mp3": {
+  "text": "پسر",
+  "voice": "d"
+ },
+ "audio/tts/a5747cb29399.mp3": {
+  "text": "پنجره",
+  "voice": "d"
+ },
+ "audio/tts/03ff49d825dc.mp3": {
+  "text": "مهمون",
+  "voice": "f"
+ },
+ "audio/tts/758dcd3a837d.mp3": {
+  "text": "مهربون",
+  "voice": "d"
+ },
+ "audio/tts/eb06d5010471.mp3": {
+  "text": "دنیا",
+  "voice": "f"
+ },
+ "audio/tts/d657ad478a41.mp3": {
+  "text": "مادربزرگ",
+  "voice": "d"
+ },
+ "audio/tts/ab0f03560915.mp3": {
+  "text": "شناختن",
+  "voice": "d"
+ },
+ "audio/tts/623bb5cc9939.mp3": {
+  "text": "شناختن",
+  "voice": "f"
+ },
+ "audio/tts/d78e08606e32.mp3": {
+  "text": "می‌شناسم",
+  "voice": "d"
+ },
+ "audio/tts/9feaa47657c8.mp3": {
+  "text": "می‌شناسی",
+  "voice": "f"
+ },
+ "audio/tts/51ece1ff6353.mp3": {
+  "text": "می‌شناسه",
+  "voice": "d"
+ },
+ "audio/tts/6069b0253a12.mp3": {
+  "text": "می‌شناسیم",
+  "voice": "f"
+ },
+ "audio/tts/3ecd3cf6fa70.mp3": {
+  "text": "می‌شناسین",
+  "voice": "d"
+ },
+ "audio/tts/9ff9d6512f61.mp3": {
+  "text": "می‌شناسن",
+  "voice": "f"
+ },
+ "audio/tts/5ae84c27075e.mp3": {
+  "text": "شناختم",
+  "voice": "d"
+ },
+ "audio/tts/58fe86cdc30f.mp3": {
+  "text": "شناختی",
+  "voice": "f"
+ },
+ "audio/tts/88a3e790aa7e.mp3": {
+  "text": "شناخت",
+  "voice": "d"
+ },
+ "audio/tts/87bad9caa1c5.mp3": {
+  "text": "شناختیم",
+  "voice": "f"
+ },
+ "audio/tts/0fbaf82e0ee4.mp3": {
+  "text": "شناختین",
+  "voice": "d"
+ },
+ "audio/tts/28cde47d7dd5.mp3": {
+  "text": "نمی‌شناسم",
+  "voice": "d"
+ },
+ "audio/tts/92b9c4834d48.mp3": {
+  "text": "نمی‌شناسی",
+  "voice": "f"
+ },
+ "audio/tts/28b3bcfa2e48.mp3": {
+  "text": "نمی‌شناسه",
+  "voice": "d"
+ },
+ "audio/tts/e6cf3a7115fb.mp3": {
+  "text": "نمی‌شناسیم",
+  "voice": "f"
+ },
+ "audio/tts/0b55e70644b9.mp3": {
+  "text": "نمی‌شناسین",
+  "voice": "d"
+ },
+ "audio/tts/0bbddafec7ed.mp3": {
+  "text": "نمی‌شناسن",
+  "voice": "f"
+ },
+ "audio/tts/8290f17a9c5b.mp3": {
+  "text": "نشناختم",
+  "voice": "d"
+ },
+ "audio/tts/9faac935cedf.mp3": {
+  "text": "نشناختی",
+  "voice": "f"
+ },
+ "audio/tts/8ecb6d75bf42.mp3": {
+  "text": "نشناخت",
+  "voice": "d"
+ },
+ "audio/tts/04112fed5a5b.mp3": {
+  "text": "نشناختیم",
+  "voice": "f"
+ },
+ "audio/tts/6c9740862ab9.mp3": {
+  "text": "نشناختین",
+  "voice": "d"
+ },
+ "audio/tts/1be532f4e263.mp3": {
+  "text": "نشناختن",
+  "voice": "f"
+ },
+ "audio/tts/d7ebf7834f88.mp3": {
+  "text": "خندیدن",
+  "voice": "d"
+ },
+ "audio/tts/470803efd930.mp3": {
+  "text": "خندیدن",
+  "voice": "f"
+ },
+ "audio/tts/774f24158427.mp3": {
+  "text": "می‌خندم",
+  "voice": "d"
+ },
+ "audio/tts/d71c24b72706.mp3": {
+  "text": "می‌خندی",
+  "voice": "f"
+ },
+ "audio/tts/ec322ccc3a50.mp3": {
+  "text": "می‌خنده",
+  "voice": "d"
+ },
+ "audio/tts/3109f9457042.mp3": {
+  "text": "می‌خندیم",
+  "voice": "f"
+ },
+ "audio/tts/ae06d8717e81.mp3": {
+  "text": "می‌خندین",
+  "voice": "d"
+ },
+ "audio/tts/5282c4646357.mp3": {
+  "text": "می‌خندن",
+  "voice": "f"
+ },
+ "audio/tts/d66b35c4f8d4.mp3": {
+  "text": "خندیدم",
+  "voice": "d"
+ },
+ "audio/tts/7979d625624b.mp3": {
+  "text": "خندیدی",
+  "voice": "f"
+ },
+ "audio/tts/ff4aa1b39e36.mp3": {
+  "text": "خندید",
+  "voice": "d"
+ },
+ "audio/tts/c2708a627dd2.mp3": {
+  "text": "خندیدیم",
+  "voice": "f"
+ },
+ "audio/tts/30ecf4646308.mp3": {
+  "text": "خندیدین",
+  "voice": "d"
+ },
+ "audio/tts/8d7c45d1d47f.mp3": {
+  "text": "نمی‌خندم",
+  "voice": "d"
+ },
+ "audio/tts/20edd2337b4d.mp3": {
+  "text": "نمی‌خندی",
+  "voice": "f"
+ },
+ "audio/tts/7ab91a27dd94.mp3": {
+  "text": "نمی‌خنده",
+  "voice": "d"
+ },
+ "audio/tts/83f97fed71ca.mp3": {
+  "text": "نمی‌خندیم",
+  "voice": "f"
+ },
+ "audio/tts/e7949e116e37.mp3": {
+  "text": "نمی‌خندین",
+  "voice": "d"
+ },
+ "audio/tts/c3aef57743e2.mp3": {
+  "text": "نمی‌خندن",
+  "voice": "f"
+ },
+ "audio/tts/32ed71efbdf2.mp3": {
+  "text": "نخندیدم",
+  "voice": "d"
+ },
+ "audio/tts/7d87204e90d4.mp3": {
+  "text": "نخندیدی",
+  "voice": "f"
+ },
+ "audio/tts/83681acd3f63.mp3": {
+  "text": "نخندید",
+  "voice": "d"
+ },
+ "audio/tts/1114712963dd.mp3": {
+  "text": "نخندیدیم",
+  "voice": "f"
+ },
+ "audio/tts/31ebfde8a92a.mp3": {
+  "text": "نخندیدین",
+  "voice": "d"
+ },
+ "audio/tts/fa973aa3be32.mp3": {
+  "text": "نخندیدن",
+  "voice": "f"
+ },
+ "audio/tts/c0a6343b45de.mp3": {
+  "text": "بخند",
+  "voice": "d"
+ },
+ "audio/tts/e3b8ebb3d68f.mp3": {
+  "text": "بخندین",
+  "voice": "f"
+ },
+ "audio/tts/34dd4e0aaa5a.mp3": {
+  "text": "نخند",
+  "voice": "d"
+ },
+ "audio/tts/f28ce06b47b8.mp3": {
+  "text": "نخندین",
+  "voice": "f"
+ },
+ "audio/tts/8fee701c58bb.mp3": {
+  "text": "عکس گرفتن",
+  "voice": "d"
+ },
+ "audio/tts/9935fb909873.mp3": {
+  "text": "عکس می‌گیرم",
+  "voice": "f"
+ },
+ "audio/tts/f8e377fa8f4b.mp3": {
+  "text": "عکس می‌گیری",
+  "voice": "d"
+ },
+ "audio/tts/59f7c6bf5f3f.mp3": {
+  "text": "عکس می‌گیره",
+  "voice": "f"
+ },
+ "audio/tts/71e483ed664e.mp3": {
+  "text": "عکس می‌گیریم",
+  "voice": "d"
+ },
+ "audio/tts/07471767a1cf.mp3": {
+  "text": "عکس می‌گیرین",
+  "voice": "f"
+ },
+ "audio/tts/2410322c5f24.mp3": {
+  "text": "عکس می‌گیرن",
+  "voice": "d"
+ },
+ "audio/tts/a26dde65bdc4.mp3": {
+  "text": "عکس گرفتم",
+  "voice": "f"
+ },
+ "audio/tts/e7c491ed89e0.mp3": {
+  "text": "عکس گرفتی",
+  "voice": "d"
+ },
+ "audio/tts/fcc30ce666e7.mp3": {
+  "text": "عکس گرفت",
+  "voice": "f"
+ },
+ "audio/tts/c28dbe88d173.mp3": {
+  "text": "عکس گرفتیم",
+  "voice": "d"
+ },
+ "audio/tts/2bacb3a9c958.mp3": {
+  "text": "عکس گرفتین",
+  "voice": "f"
+ },
+ "audio/tts/9631517ef09c.mp3": {
+  "text": "عکس نمی‌گیرم",
+  "voice": "f"
+ },
+ "audio/tts/354feefc6f2d.mp3": {
+  "text": "عکس نمی‌گیری",
+  "voice": "d"
+ },
+ "audio/tts/8026f55b9771.mp3": {
+  "text": "عکس نمی‌گیره",
+  "voice": "f"
+ },
+ "audio/tts/8c898388058c.mp3": {
+  "text": "عکس نمی‌گیریم",
+  "voice": "d"
+ },
+ "audio/tts/ae156c05108b.mp3": {
+  "text": "عکس نمی‌گیرین",
+  "voice": "f"
+ },
+ "audio/tts/e6d03686c738.mp3": {
+  "text": "عکس نمی‌گیرن",
+  "voice": "d"
+ },
+ "audio/tts/43a647bdd234.mp3": {
+  "text": "عکس نگرفتم",
+  "voice": "f"
+ },
+ "audio/tts/7d7472e4d06c.mp3": {
+  "text": "عکس نگرفتی",
+  "voice": "d"
+ },
+ "audio/tts/6a92ff4004d0.mp3": {
+  "text": "عکس نگرفت",
+  "voice": "f"
+ },
+ "audio/tts/aa171f7eb48a.mp3": {
+  "text": "عکس نگرفتیم",
+  "voice": "d"
+ },
+ "audio/tts/59f1c5885261.mp3": {
+  "text": "عکس نگرفتین",
+  "voice": "f"
+ },
+ "audio/tts/fddb95f1f6a0.mp3": {
+  "text": "عکس نگرفتن",
+  "voice": "d"
+ },
+ "audio/tts/1c2f9af0a5bf.mp3": {
+  "text": "عکس بگیر",
+  "voice": "f"
+ },
+ "audio/tts/192c02b56b06.mp3": {
+  "text": "عکس بگیرین",
+  "voice": "d"
+ },
+ "audio/tts/72e70f1caf8b.mp3": {
+  "text": "عکس نگیر",
+  "voice": "f"
+ },
+ "audio/tts/53a1b71cf594.mp3": {
+  "text": "عکس نگیرین",
+  "voice": "d"
+ },
+ "audio/tts/55db2324597c.mp3": {
+  "text": "فال گرفتن",
+  "voice": "f"
+ },
+ "audio/tts/bd2bf1e0acf9.mp3": {
+  "text": "فال می‌گیرم",
+  "voice": "d"
+ },
+ "audio/tts/538ee96f5769.mp3": {
+  "text": "فال می‌گیری",
+  "voice": "f"
+ },
+ "audio/tts/951ace4cc883.mp3": {
+  "text": "فال می‌گیره",
+  "voice": "d"
+ },
+ "audio/tts/a5837361c1d7.mp3": {
+  "text": "فال می‌گیریم",
+  "voice": "f"
+ },
+ "audio/tts/3c6f01789684.mp3": {
+  "text": "فال می‌گیرین",
+  "voice": "d"
+ },
+ "audio/tts/a067281acdee.mp3": {
+  "text": "فال می‌گیرن",
+  "voice": "f"
+ },
+ "audio/tts/0eab583cf53f.mp3": {
+  "text": "فال گرفتم",
+  "voice": "d"
+ },
+ "audio/tts/232b3164595d.mp3": {
+  "text": "فال گرفتی",
+  "voice": "f"
+ },
+ "audio/tts/ed053d34896f.mp3": {
+  "text": "فال گرفت",
+  "voice": "d"
+ },
+ "audio/tts/bf1af90c7f51.mp3": {
+  "text": "فال گرفتیم",
+  "voice": "f"
+ },
+ "audio/tts/a153a46b0488.mp3": {
+  "text": "فال گرفتین",
+  "voice": "d"
+ },
+ "audio/tts/5f3fcd9f3414.mp3": {
+  "text": "فال نمی‌گیرم",
+  "voice": "d"
+ },
+ "audio/tts/b97b8a27769f.mp3": {
+  "text": "فال نمی‌گیری",
+  "voice": "f"
+ },
+ "audio/tts/1d77db41a89a.mp3": {
+  "text": "فال نمی‌گیره",
+  "voice": "d"
+ },
+ "audio/tts/09942531724c.mp3": {
+  "text": "فال نمی‌گیریم",
+  "voice": "f"
+ },
+ "audio/tts/72065e166882.mp3": {
+  "text": "فال نمی‌گیرین",
+  "voice": "d"
+ },
+ "audio/tts/64aa97e0aab1.mp3": {
+  "text": "فال نمی‌گیرن",
+  "voice": "f"
+ },
+ "audio/tts/f5b8db3898a9.mp3": {
+  "text": "فال نگرفتم",
+  "voice": "d"
+ },
+ "audio/tts/8ff17c6d1ec3.mp3": {
+  "text": "فال نگرفتی",
+  "voice": "f"
+ },
+ "audio/tts/ad69bfe1a581.mp3": {
+  "text": "فال نگرفت",
+  "voice": "d"
+ },
+ "audio/tts/0ddaf6ce293d.mp3": {
+  "text": "فال نگرفتیم",
+  "voice": "f"
+ },
+ "audio/tts/ab820e740030.mp3": {
+  "text": "فال نگرفتین",
+  "voice": "d"
+ },
+ "audio/tts/74f65e465885.mp3": {
+  "text": "فال نگرفتن",
+  "voice": "f"
+ },
+ "audio/tts/a997ca1182ab.mp3": {
+  "text": "فال بگیر",
+  "voice": "d"
+ },
+ "audio/tts/370e9ab95b21.mp3": {
+  "text": "فال بگیرین",
+  "voice": "f"
+ },
+ "audio/tts/e9b80b91ebd3.mp3": {
+  "text": "فال نگیر",
+  "voice": "d"
+ },
+ "audio/tts/8cbbe563abbe.mp3": {
+  "text": "فال نگیرین",
+  "voice": "f"
+ },
+ "audio/tts/9382bb5a79c9.mp3": {
+  "text": "داشته باشم",
+  "voice": "d"
+ },
+ "audio/tts/f414b02abbc3.mp3": {
+  "text": "داشته باشی",
+  "voice": "f"
+ },
+ "audio/tts/c0910893cca7.mp3": {
+  "text": "داشته باشه",
+  "voice": "d"
+ },
+ "audio/tts/f64d3dd60ca8.mp3": {
+  "text": "داشته باشیم",
+  "voice": "f"
+ },
+ "audio/tts/780c56e6f06b.mp3": {
+  "text": "داشته باشین",
+  "voice": "d"
+ },
+ "audio/tts/c8545481c40e.mp3": {
+  "text": "داشته باشن",
+  "voice": "f"
+ },
+ "audio/tts/4c42654db685.mp3": {
+  "text": "نداشته باشم",
+  "voice": "d"
+ },
+ "audio/tts/f4f7ffd1625f.mp3": {
+  "text": "نداشته باشی",
+  "voice": "f"
+ },
+ "audio/tts/55d8fe4a1abd.mp3": {
+  "text": "نداشته باشه",
+  "voice": "d"
+ },
+ "audio/tts/9b357851a069.mp3": {
+  "text": "نداشته باشیم",
+  "voice": "f"
+ },
+ "audio/tts/217418de0753.mp3": {
+  "text": "نداشته باشین",
+  "voice": "d"
+ },
+ "audio/tts/f0c5d098f5a6.mp3": {
+  "text": "نداشته باشن",
+  "voice": "f"
+ },
+ "audio/tts/b7bdc2920804.mp3": {
+  "text": "دوست داشته باشم",
+  "voice": "d"
+ },
+ "audio/tts/84db8d4caf60.mp3": {
+  "text": "دوست داشته باشی",
+  "voice": "f"
+ },
+ "audio/tts/5e46d923debc.mp3": {
+  "text": "دوست داشته باشه",
+  "voice": "d"
+ },
+ "audio/tts/3d4d5fec18cb.mp3": {
+  "text": "دوست داشته باشیم",
+  "voice": "f"
+ },
+ "audio/tts/61c563a2ad34.mp3": {
+  "text": "دوست داشته باشین",
+  "voice": "d"
+ },
+ "audio/tts/7359fbc9c133.mp3": {
+  "text": "دوست داشته باشن",
+  "voice": "f"
+ },
+ "audio/tts/fa9d5449e921.mp3": {
+  "text": "دوست نداشته باشم",
+  "voice": "d"
+ },
+ "audio/tts/e7f6b5511ecc.mp3": {
+  "text": "دوست نداشته باشی",
+  "voice": "f"
+ },
+ "audio/tts/b159dafec45f.mp3": {
+  "text": "دوست نداشته باشه",
+  "voice": "d"
+ },
+ "audio/tts/681139ac0be1.mp3": {
+  "text": "دوست نداشته باشیم",
+  "voice": "f"
+ },
+ "audio/tts/4aa85dcb4b2d.mp3": {
+  "text": "دوست نداشته باشین",
+  "voice": "d"
+ },
+ "audio/tts/a9883b9773dc.mp3": {
+  "text": "دوست نداشته باشن",
+  "voice": "f"
+ },
+ "audio/tts/9210e51e5739.mp3": {
+  "text": "بشناسم",
+  "voice": "d"
+ },
+ "audio/tts/48b3c6825bcf.mp3": {
+  "text": "بشناسی",
+  "voice": "f"
+ },
+ "audio/tts/1a063c8f5e55.mp3": {
+  "text": "بشناسه",
+  "voice": "d"
+ },
+ "audio/tts/6950c892c43c.mp3": {
+  "text": "بشناسیم",
+  "voice": "f"
+ },
+ "audio/tts/bae135a6f452.mp3": {
+  "text": "بشناسین",
+  "voice": "d"
+ },
+ "audio/tts/32d5143955ce.mp3": {
+  "text": "بشناسن",
+  "voice": "f"
+ },
+ "audio/tts/d5087c3e9e0e.mp3": {
+  "text": "نشناسم",
+  "voice": "d"
+ },
+ "audio/tts/52e89dc00687.mp3": {
+  "text": "نشناسی",
+  "voice": "f"
+ },
+ "audio/tts/a2ecd480a9aa.mp3": {
+  "text": "نشناسه",
+  "voice": "d"
+ },
+ "audio/tts/fd61ef5d2f69.mp3": {
+  "text": "نشناسیم",
+  "voice": "f"
+ },
+ "audio/tts/9704f6e9bd06.mp3": {
+  "text": "نشناسین",
+  "voice": "d"
+ },
+ "audio/tts/2b438ccaebe9.mp3": {
+  "text": "نشناسن",
+  "voice": "f"
+ },
+ "audio/tts/18275daa39f6.mp3": {
+  "text": "بخندم",
+  "voice": "d"
+ },
+ "audio/tts/2a486204da81.mp3": {
+  "text": "بخندی",
+  "voice": "f"
+ },
+ "audio/tts/53c8213472b1.mp3": {
+  "text": "بخنده",
+  "voice": "d"
+ },
+ "audio/tts/9bbb28706a4e.mp3": {
+  "text": "بخندیم",
+  "voice": "f"
+ },
+ "audio/tts/73fd6273fe86.mp3": {
+  "text": "بخندین",
+  "voice": "d"
+ },
+ "audio/tts/50df49561979.mp3": {
+  "text": "بخندن",
+  "voice": "f"
+ },
+ "audio/tts/066c65b1db60.mp3": {
+  "text": "نخندم",
+  "voice": "d"
+ },
+ "audio/tts/741a54a3e829.mp3": {
+  "text": "نخندی",
+  "voice": "f"
+ },
+ "audio/tts/eac413969e1d.mp3": {
+  "text": "نخنده",
+  "voice": "d"
+ },
+ "audio/tts/2a94f37beba3.mp3": {
+  "text": "نخندیم",
+  "voice": "f"
+ },
+ "audio/tts/67123c656663.mp3": {
+  "text": "نخندین",
+  "voice": "d"
+ },
+ "audio/tts/bf04283222ef.mp3": {
+  "text": "نخندن",
+  "voice": "f"
+ },
+ "audio/tts/e91902375c0b.mp3": {
+  "text": "عکس بگیرم",
+  "voice": "d"
+ },
+ "audio/tts/2e66fc931697.mp3": {
+  "text": "عکس بگیری",
+  "voice": "f"
+ },
+ "audio/tts/ece8d9b83aa8.mp3": {
+  "text": "عکس بگیره",
+  "voice": "d"
+ },
+ "audio/tts/bb7ca10eb992.mp3": {
+  "text": "عکس بگیریم",
+  "voice": "f"
+ },
+ "audio/tts/9dbd9e306765.mp3": {
+  "text": "عکس بگیرن",
+  "voice": "f"
+ },
+ "audio/tts/123f41f7723e.mp3": {
+  "text": "عکس نگیرم",
+  "voice": "d"
+ },
+ "audio/tts/3a5a3a37ec58.mp3": {
+  "text": "عکس نگیری",
+  "voice": "f"
+ },
+ "audio/tts/fd0e8fc13734.mp3": {
+  "text": "عکس نگیره",
+  "voice": "d"
+ },
+ "audio/tts/425f757054af.mp3": {
+  "text": "عکس نگیریم",
+  "voice": "f"
+ },
+ "audio/tts/f083dd60ab22.mp3": {
+  "text": "عکس نگیرن",
+  "voice": "f"
+ },
+ "audio/tts/ec12e9189271.mp3": {
+  "text": "فال بگیرم",
+  "voice": "d"
+ },
+ "audio/tts/aed95f47d74c.mp3": {
+  "text": "فال بگیری",
+  "voice": "f"
+ },
+ "audio/tts/0fd93dd557ae.mp3": {
+  "text": "فال بگیره",
+  "voice": "d"
+ },
+ "audio/tts/86347044cd9c.mp3": {
+  "text": "فال بگیریم",
+  "voice": "f"
+ },
+ "audio/tts/1780eaa512dd.mp3": {
+  "text": "فال بگیرین",
+  "voice": "d"
+ },
+ "audio/tts/e84b378062c2.mp3": {
+  "text": "فال بگیرن",
+  "voice": "f"
+ },
+ "audio/tts/8b117bf16a62.mp3": {
+  "text": "فال نگیرم",
+  "voice": "d"
+ },
+ "audio/tts/4848d6c280c5.mp3": {
+  "text": "فال نگیری",
+  "voice": "f"
+ },
+ "audio/tts/052bb86632da.mp3": {
+  "text": "فال نگیره",
+  "voice": "d"
+ },
+ "audio/tts/c84c2f02fa30.mp3": {
+  "text": "فال نگیریم",
+  "voice": "f"
+ },
+ "audio/tts/37d3546d5ece.mp3": {
+  "text": "فال نگیرین",
+  "voice": "d"
+ },
+ "audio/tts/9c0468ff6336.mp3": {
+  "text": "فال نگیرن",
+  "voice": "f"
+ },
+ "audio/tts/0f7bd2fd7348.mp3": {
+  "text": "آلبومِ عروسیمونو پیدا کردم!",
+  "voice": "f"
+ },
+ "audio/tts/044b67a3ea78.mp3": {
+  "text": "وای، یادش بخیر! بذار ببینم.",
+  "voice": "d"
+ },
+ "audio/tts/003b65a84e7a.mp3": {
+  "text": "این کیه؟ این آقا، وسط.",
+  "voice": "f"
+ },
+ "audio/tts/792ceda7c86a.mp3": {
+  "text": "عموی توئه! یادت رفت؟",
+  "voice": "d"
+ },
+ "audio/tts/f078ff4fa0e8.mp3": {
+  "text": "راست می‌گی! پس این خانوم کیه؟",
+  "voice": "f"
+ },
+ "audio/tts/7e3924d302aa.mp3": {
+  "text": "خاله‌مه! خیلی رقصید!",
+  "voice": "d"
+ },
+ "audio/tts/7ebc2ec62bf6.mp3": {
+  "text": "مامانم کجاست؟",
+  "voice": "f"
+ },
+ "audio/tts/3a77ae1550b1.mp3": {
+  "text": "مامانت داره عکس می‌گیره!",
+  "voice": "d"
+ },
+ "audio/tts/scene_399434b1a957.mp3": {
+  "concat": [
+   "audio/tts/0f7bd2fd7348.mp3",
+   "audio/tts/044b67a3ea78.mp3",
+   "audio/tts/003b65a84e7a.mp3",
+   "audio/tts/792ceda7c86a.mp3",
+   "audio/tts/f078ff4fa0e8.mp3",
+   "audio/tts/7e3924d302aa.mp3",
+   "audio/tts/7ebc2ec62bf6.mp3",
+   "audio/tts/3a77ae1550b1.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/ba150b8a6190.mp3": {
+  "text": "این کیه؟",
+  "voice": "d"
+ },
+ "audio/tts/0c53b1175ed4.mp3": {
+  "text": "مامان",
+  "voice": "f"
+ },
+ "audio/tts/c87de120639f.mp3": {
+  "text": "مامانم",
+  "voice": "d"
+ },
+ "audio/tts/969515faf4a6.mp3": {
+  "text": "مامانت",
+  "voice": "f"
+ },
+ "audio/tts/0abfc51b0909.mp3": {
+  "text": "مامانش",
+  "voice": "d"
+ },
+ "audio/tts/6ce9474ad739.mp3": {
+  "text": "مامانمون",
+  "voice": "f"
+ },
+ "audio/tts/3a1bd9b3da0c.mp3": {
+  "text": "مامانتون",
+  "voice": "d"
+ },
+ "audio/tts/230fd5d6c1f1.mp3": {
+  "text": "مامانشون",
+  "voice": "f"
+ },
+ "audio/tts/0eb7fcb13c7c.mp3": {
+  "text": "مامانِ من",
+  "voice": "d"
+ },
+ "audio/tts/bc5ad9eb6f9c.mp3": {
+  "text": "مامانِ تو",
+  "voice": "f"
+ },
+ "audio/tts/79be49c39478.mp3": {
+  "text": "مامانِ اون",
+  "voice": "d"
+ },
+ "audio/tts/3a0ad93a7825.mp3": {
+  "text": "مامانِ ما",
+  "voice": "f"
+ },
+ "audio/tts/1d3d13b0a8ca.mp3": {
+  "text": "مامانِ شما",
+  "voice": "d"
+ },
+ "audio/tts/92a96a25ac40.mp3": {
+  "text": "مامانِ اونا",
+  "voice": "f"
+ },
+ "audio/tts/f9e6a3596817.mp3": {
+  "text": "بابام",
+  "voice": "f"
+ },
+ "audio/tts/b74ac4320de9.mp3": {
+  "text": "بابات",
+  "voice": "d"
+ },
+ "audio/tts/58de0d419700.mp3": {
+  "text": "باباش",
+  "voice": "f"
+ },
+ "audio/tts/d0e3888bf2e4.mp3": {
+  "text": "بابامون",
+  "voice": "d"
+ },
+ "audio/tts/a69bc26c97eb.mp3": {
+  "text": "باباتون",
+  "voice": "f"
+ },
+ "audio/tts/1c75d6a88d7d.mp3": {
+  "text": "باباشون",
+  "voice": "d"
+ },
+ "audio/tts/af761cb68ffd.mp3": {
+  "text": "بابای من",
+  "voice": "f"
+ },
+ "audio/tts/374bb470e3f5.mp3": {
+  "text": "بابای تو",
+  "voice": "d"
+ },
+ "audio/tts/40f336571a35.mp3": {
+  "text": "بابای اون",
+  "voice": "f"
+ },
+ "audio/tts/c127c7dbfb02.mp3": {
+  "text": "بابای ما",
+  "voice": "d"
+ },
+ "audio/tts/5f14f168b8f3.mp3": {
+  "text": "بابای شما",
+  "voice": "f"
+ },
+ "audio/tts/0cd566ac92f7.mp3": {
+  "text": "بابای اونا",
+  "voice": "d"
+ },
+ "audio/tts/fc792491b5bf.mp3": {
+  "text": "خونه‌م",
+  "voice": "d"
+ },
+ "audio/tts/50eb6e99de07.mp3": {
+  "text": "خونه‌ت",
+  "voice": "f"
+ },
+ "audio/tts/54e463529477.mp3": {
+  "text": "خونه‌ش",
+  "voice": "d"
+ },
+ "audio/tts/bdfbe65423d6.mp3": {
+  "text": "خونه‌مون",
+  "voice": "f"
+ },
+ "audio/tts/c0758951c14e.mp3": {
+  "text": "خونه‌تون",
+  "voice": "d"
+ },
+ "audio/tts/5cd74814437e.mp3": {
+  "text": "خونه‌شون",
+  "voice": "f"
+ },
+ "audio/tts/3d9714ffa66a.mp3": {
+  "text": "خونه‌ی من",
+  "voice": "d"
+ },
+ "audio/tts/bff6484be93b.mp3": {
+  "text": "خونه‌ی تو",
+  "voice": "f"
+ },
+ "audio/tts/ca72b9d84eca.mp3": {
+  "text": "خونه‌ی اون",
+  "voice": "d"
+ },
+ "audio/tts/c2dc48e6c9d0.mp3": {
+  "text": "خونه‌ی ما",
+  "voice": "f"
+ },
+ "audio/tts/9f706f3abbca.mp3": {
+  "text": "خونه‌ی شما",
+  "voice": "d"
+ },
+ "audio/tts/eef403d9aa0a.mp3": {
+  "text": "خونه‌ی اونا",
+  "voice": "f"
+ },
+ "audio/tts/9ef37b70fa54.mp3": {
+  "text": "خونه‌ی مامانِ دوستم",
+  "voice": "d"
+ },
+ "audio/tts/bc621fbd13f6.mp3": {
+  "text": "مامانم",
+  "voice": "f"
+ },
+ "audio/tts/44deb8f80053.mp3": {
+  "text": "مامانت",
+  "voice": "d"
+ },
+ "audio/tts/79d3b96f853f.mp3": {
+  "text": "باباش",
+  "voice": "d"
+ },
+ "audio/tts/bcc6fad914c8.mp3": {
+  "text": "باباشون",
+  "voice": "f"
+ },
+ "audio/tts/62e9c9bd4011.mp3": {
+  "text": "خونه‌مون",
+  "voice": "d"
+ },
+ "audio/tts/4b91f55f5451.mp3": {
+  "text": "خونه‌تون",
+  "voice": "f"
+ },
+ "audio/tts/c0b5abbb5e4e.mp3": {
+  "text": "عکس",
+  "voice": "f"
+ },
+ "audio/tts/fab9ad4f579e.mp3": {
+  "text": "قشنگ",
+  "voice": "f"
+ },
+ "audio/tts/2bd798ff37d6.mp3": {
+  "text": "خانواده",
+  "voice": "d"
+ },
+ "audio/tts/8cb0a81f28c5.mp3": {
+  "text": "مادر",
+  "voice": "f"
+ },
+ "audio/tts/497b426ba1a6.mp3": {
+  "text": "آلبوم",
+  "voice": "d"
+ },
+ "audio/tts/a223f769abf1.mp3": {
+  "text": "شهرِ بزرگ",
+  "voice": "f"
+ },
+ "audio/tts/c1a82335d314.mp3": {
+  "text": "این عکسِ عروسیمونه.",
+  "voice": "f"
+ },
+ "audio/tts/db73aed05f97.mp3": {
+  "text": "این آقا عمومه.",
+  "voice": "f"
+ },
+ "audio/tts/ca985f1f0c13.mp3": {
+  "text": "این خانوم خاله‌ی معصومه‌ست.",
+  "voice": "f"
+ },
+ "audio/tts/134f1941fb85.mp3": {
+  "text": "همه خوشحالن!",
+  "voice": "f"
+ },
+ "audio/tts/936807da2505.mp3": {
+  "text": "مامانت داره عکس می‌گیره",
+  "voice": "d"
+ },
+ "audio/tts/f0d64483361d.mp3": {
+  "text": "این کیه؟",
+  "voice": "f"
+ },
+ "audio/tts/dff74e4c5f7e.mp3": {
+  "text": "خاله‌م",
+  "voice": "d"
+ },
+ "audio/tts/ed17c88905ec.mp3": {
+  "text": "این عکسو کی گرفت؟",
+  "voice": "f"
+ },
+ "audio/tts/e095aa5702ff.mp3": {
+  "text": "اینجا کجاست؟",
+  "voice": "d"
+ },
+ "audio/tts/bf433461b946.mp3": {
+  "text": "این منم!",
+  "voice": "d"
+ },
+ "audio/tts/820045fdec5a.mp3": {
+  "text": "این مامانه!",
+  "voice": "f"
+ },
+ "audio/tts/7f444f21e074.mp3": {
+  "text": "این خواهرمه!",
+  "voice": "d"
+ },
+ "audio/tts/06e15ff3590e.mp3": {
+  "text": "بخند!",
+  "voice": "f"
+ },
+ "audio/tts/8b3892d114ba.mp3": {
+  "text": "این انار مالِ کیه؟",
+  "voice": "d"
+ },
+ "audio/tts/0e51b373e18c.mp3": {
+  "text": "مالِ منه! نخورش!",
+  "voice": "f"
+ },
+ "audio/tts/8e1b62ac49cb.mp3": {
+  "text": "شبِ یلدا ده تا انار داشتیم. همه‌شو خوردی؟",
+  "voice": "d"
+ },
+ "audio/tts/67961029a17a.mp3": {
+  "text": "نه… بچه‌ها هم داشتن.",
+  "voice": "f"
+ },
+ "audio/tts/fd148da78811.mp3": {
+  "text": "هندونه چی؟ باید هندونه داشته باشیم.",
+  "voice": "d"
+ },
+ "audio/tts/2d45e681984d.mp3": {
+  "text": "هندونه نداریم. ولی آجیل داریم.",
+  "voice": "f"
+ },
+ "audio/tts/417fb204d562.mp3": {
+  "text": "آجیلِ من؟ کجاست؟",
+  "voice": "d"
+ },
+ "audio/tts/03e1e3a60bd5.mp3": {
+  "text": "داشتیم… دیگه نداریم.",
+  "voice": "f"
+ },
+ "audio/tts/scene_ec2641a6f2d0.mp3": {
+  "concat": [
+   "audio/tts/8b3892d114ba.mp3",
+   "audio/tts/0e51b373e18c.mp3",
+   "audio/tts/8e1b62ac49cb.mp3",
+   "audio/tts/67961029a17a.mp3",
+   "audio/tts/fd148da78811.mp3",
+   "audio/tts/2d45e681984d.mp3",
+   "audio/tts/417fb204d562.mp3",
+   "audio/tts/03e1e3a60bd5.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/d021bc1105c0.mp3": {
+  "text": "مالِ کیه؟",
+  "voice": "d"
+ },
+ "audio/tts/7c407c754110.mp3": {
+  "text": "مامانِ بابا",
+  "voice": "f"
+ },
+ "audio/tts/4598a02c766b.mp3": {
+  "text": "مامانِ بابا",
+  "voice": "d"
+ },
+ "audio/tts/0f5a4407726e.mp3": {
+  "text": "مامانُ بابا",
+  "voice": "d"
+ },
+ "audio/tts/c356803b44f7.mp3": {
+  "text": "مامانُ بابا",
+  "voice": "f"
+ },
+ "audio/tts/8fd8bb1e5675.mp3": {
+  "text": "پدرِ مادرم",
+  "voice": "f"
+ },
+ "audio/tts/55392bd4136a.mp3": {
+  "text": "پدرِ مادرم",
+  "voice": "d"
+ },
+ "audio/tts/6753fc915095.mp3": {
+  "text": "پدرُ مادرم",
+  "voice": "d"
+ },
+ "audio/tts/0d4f4e4d50c5.mp3": {
+  "text": "پدرُ مادرم",
+  "voice": "f"
+ },
+ "audio/tts/69f4eb86e6b4.mp3": {
+  "text": "دوستِ همسایه",
+  "voice": "f"
+ },
+ "audio/tts/498852f5a232.mp3": {
+  "text": "دوستِ همسایه",
+  "voice": "d"
+ },
+ "audio/tts/d26e0f2b0872.mp3": {
+  "text": "دوستُ همسایه",
+  "voice": "d"
+ },
+ "audio/tts/9170cc7d1552.mp3": {
+  "text": "دوستُ همسایه",
+  "voice": "f"
+ },
+ "audio/tts/a4fcec9bd907.mp3": {
+  "text": "نه، مرسی",
+  "voice": "f"
+ },
+ "audio/tts/a3a7a6ea9ec9.mp3": {
+  "text": "ساعتِ نه",
+  "voice": "d"
+ },
+ "audio/tts/fc8f0fc45be1.mp3": {
+  "text": "کی بود؟",
+  "voice": "f"
+ },
+ "audio/tts/e3c569e826b3.mp3": {
+  "text": "کی میای؟",
+  "voice": "d"
+ },
+ "audio/tts/1e6211d695e1.mp3": {
+  "text": "با تو",
+  "voice": "f"
+ },
+ "audio/tts/e8cfc4089afb.mp3": {
+  "text": "تو خونه",
+  "voice": "d"
+ },
+ "audio/tts/38390560deb4.mp3": {
+  "text": "هوا گرمه",
+  "voice": "f"
+ },
+ "audio/tts/b1c01b32c356.mp3": {
+  "text": "پنجاه گرم",
+  "voice": "d"
+ },
+ "audio/tts/32d6466c229c.mp3": {
+  "text": "نه، ساعتِ نُه میام",
+  "voice": "f"
+ },
+ "audio/tts/f2472a513617.mp3": {
+  "text": "تُو توو ماشینی؟",
+  "voice": "d"
+ },
+ "audio/tts/23fd2042339e.mp3": {
+  "text": "کِی میای خونه؟",
+  "voice": "f"
+ },
+ "audio/tts/4ead451c4ce5.mp3": {
+  "text": "کی توو آشپزخونه‌ست؟",
+  "voice": "d"
+ },
+ "audio/tts/afe8865084b6.mp3": {
+  "text": "شبِ یلدا ده تا انار داشتیم",
+  "voice": "f"
+ },
+ "audio/tts/3c84bb7fedfa.mp3": {
+  "text": "پدرُ مادرم باغ دارن.",
+  "voice": "d"
+ },
+ "audio/tts/40e6052150e7.mp3": {
+  "text": "مالِ منه",
+  "voice": "f"
+ },
+ "audio/tts/4593fa53f7d5.mp3": {
+  "text": "نه، مالِ تُو نیست",
+  "voice": "d"
+ },
+ "audio/tts/259ebbc836f5.mp3": {
+  "text": "این مالِ کیه؟",
+  "voice": "f"
+ },
+ "audio/tts/6e1ae68ba4c9.mp3": {
+  "text": "شیر داریم؟",
+  "voice": "d"
+ },
+ "audio/tts/a9d9cb95883c.mp3": {
+  "text": "چی باید داشته باشیم؟",
+  "voice": "f"
+ },
+ "audio/tts/a9347f35cc3a.mp3": {
+  "text": "وای، این عکسو ببین! قربونش برم!",
+  "voice": "d"
+ },
+ "audio/tts/c39d18c17368.mp3": {
+  "text": "این کدوم یکیه؟",
+  "voice": "f"
+ },
+ "audio/tts/9155e8f49066.mp3": {
+  "text": "دخترِ خودتو نمی‌شناسی؟!",
+  "voice": "d"
+ },
+ "audio/tts/af194755cba8.mp3": {
+  "text": "تو بچگی همه شبیهِ همن!",
+  "voice": "f"
+ },
+ "audio/tts/6ce5014d219f.mp3": {
+  "text": "چشماشو ببین. چشمای توئه.",
+  "voice": "d"
+ },
+ "audio/tts/314184757cfe.mp3": {
+  "text": "ولی موهاش مالِ توئه.",
+  "voice": "f"
+ },
+ "audio/tts/25992399ea43.mp3": {
+  "text": "ببین! مثلِ تو می‌خنده!",
+  "voice": "d"
+ },
+ "audio/tts/66cbea8a903a.mp3": {
+  "text": "بیچاره!",
+  "voice": "f"
+ },
+ "audio/tts/scene_a4c940be7d0d.mp3": {
+  "concat": [
+   "audio/tts/a9347f35cc3a.mp3",
+   "audio/tts/c39d18c17368.mp3",
+   "audio/tts/9155e8f49066.mp3",
+   "audio/tts/af194755cba8.mp3",
+   "audio/tts/6ce5014d219f.mp3",
+   "audio/tts/314184757cfe.mp3",
+   "audio/tts/25992399ea43.mp3",
+   "audio/tts/66cbea8a903a.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/c61a936393b9.mp3": {
+  "text": "مادرمان",
+  "voice": "d"
+ },
+ "audio/tts/fb9e5d1e563b.mp3": {
+  "text": "مادرمون",
+  "voice": "d"
+ },
+ "audio/tts/a49cc18719a4.mp3": {
+  "text": "خانه‌تان",
+  "voice": "f"
+ },
+ "audio/tts/538953525672.mp3": {
+  "text": "برادرشان",
+  "voice": "d"
+ },
+ "audio/tts/390d17106a6a.mp3": {
+  "text": "برادرشون",
+  "voice": "d"
+ },
+ "audio/tts/b75b149f2979.mp3": {
+  "text": "بابایم",
+  "voice": "f"
+ },
+ "audio/tts/59372d51cdb3.mp3": {
+  "text": "چشم‌هایش",
+  "voice": "d"
+ },
+ "audio/tts/8a3fc0031605.mp3": {
+  "text": "چشماش",
+  "voice": "d"
+ },
+ "audio/tts/f85784b69e89.mp3": {
+  "text": "عکس‌های ما",
+  "voice": "f"
+ },
+ "audio/tts/f819571e4392.mp3": {
+  "text": "عکسای ما",
+  "voice": "f"
+ },
+ "audio/tts/9367cb6fbfe2.mp3": {
+  "text": "دوست‌هایم",
+  "voice": "d"
+ },
+ "audio/tts/c5ffc9070e17.mp3": {
+  "text": "دوستام",
+  "voice": "d"
+ },
+ "audio/tts/eb994089de1b.mp3": {
+  "text": "شبیهِ کیه؟",
+  "voice": "d"
+ },
+ "audio/tts/23682119c82a.mp3": {
+  "text": "عکسِ مادرِ من",
+  "voice": "f"
+ },
+ "audio/tts/6b6978c829e3.mp3": {
+  "text": "دوستِ خوبِ من",
+  "voice": "d"
+ },
+ "audio/tts/f77e50038c1d.mp3": {
+  "text": "چشمای قشنگِ دخترم",
+  "voice": "d"
+ },
+ "audio/tts/05cd8a58eade.mp3": {
+  "text": "عکسِ عروسی",
+  "voice": "f"
+ },
+ "audio/tts/63584dc9b425.mp3": {
+  "text": "دخترِ همسایه",
+  "voice": "d"
+ },
+ "audio/tts/f62c7b308fbc.mp3": {
+  "text": "خواهرِ دوستِ من",
+  "voice": "f"
+ },
+ "audio/tts/5174a5f15903.mp3": {
+  "text": "موهای مامانم",
+  "voice": "d"
+ },
+ "audio/tts/36832f55d80a.mp3": {
+  "text": "دخترم شبیهِ منه.",
+  "voice": "f"
+ },
+ "audio/tts/814d14ae1a97.mp3": {
+  "text": "چشماش مثلِ چشمای منه.",
+  "voice": "f"
+ },
+ "audio/tts/dc05fc9f3f0f.mp3": {
+  "text": "ولی موهاش مثلِ موهای معصومه‌ست.",
+  "voice": "f"
+ },
+ "audio/tts/8b8e1f366424.mp3": {
+  "text": "همیشه می‌خنده!",
+  "voice": "f"
+ },
+ "audio/tts/0046315c01a9.mp3": {
+  "text": "مثلِ تو می‌خنده",
+  "voice": "f"
+ },
+ "audio/tts/01b35644dbe7.mp3": {
+  "text": "بچگی",
+  "voice": "d"
+ },
+ "audio/tts/534c83818d90.mp3": {
+  "text": "عکسِ بچگیِ من",
+  "voice": "f"
+ },
+ "audio/tts/ee6a5dadb193.mp3": {
+  "text": "چشماش مالِ کیه؟",
+  "voice": "f"
+ },
+ "audio/tts/cb5efa34432a.mp3": {
+  "text": "تو بچگی چطوری بودی؟",
+  "voice": "d"
+ },
+ "audio/tts/99d354c6485f.mp3": {
+  "text": "یکشنبه عصره. شیرین، خواهرِ همسایه، مهمونِ سام و معصومه‌ست.",
+  "voice": "d"
+ },
+ "audio/tts/3e26efa3851f.mp3": {
+  "text": "چه خونه‌ی قشنگی دارین!",
+  "voice": "d",
+  "rate": "-12%"
+ },
+ "audio/tts/d778ef7919cb.mp3": {
+  "text": "مرسی! بفرمایین، چای بخورین.",
+  "voice": "d"
+ },
+ "audio/tts/ce9ce308a975.mp3": {
+  "text": "این خانوم کیه؟",
+  "voice": "d",
+  "rate": "-12%"
+ },
+ "audio/tts/9564303bc2f4.mp3": {
+  "text": "مادرزنمه. خیلی مهربونه!",
+  "voice": "f"
+ },
+ "audio/tts/a9c3843c5fa5.mp3": {
+  "text": "آفرین!",
+  "voice": "d"
+ },
+ "audio/tts/c7d68c1ae1f5.mp3": {
+  "text": "این عکس مالِ شبِ یلداست؟",
+  "voice": "d",
+  "rate": "-12%"
+ },
+ "audio/tts/58de44f33038.mp3": {
+  "text": "آره. داریم فال می‌گیریم. ببینین، سام داره نیت می‌کنه!",
+  "voice": "d"
+ },
+ "audio/tts/31d9ed19f272.mp3": {
+  "text": "پشتِ سرتون پنجره‌ست… تو پنجره‌ی روبرو، این منم!",
+  "voice": "d",
+  "rate": "-12%"
+ },
+ "audio/tts/663888a0a3fe.mp3": {
+  "text": "شما؟! با دوربین؟!",
+  "voice": "d"
+ },
+ "audio/tts/33a46c36fd41.mp3": {
+  "text": "منم از شما عکس دارم! سام داره می‌رقصه!",
+  "voice": "d",
+  "rate": "-12%"
+ },
+ "audio/tts/f2b35d78c6c9.mp3": {
+  "text": "معصومه… حالا دو تا جاسوس داریم!",
+  "voice": "f"
+ },
+ "audio/tts/scene_733b598cfcd7.mp3": {
+  "concat": [
+   "audio/tts/99d354c6485f.mp3",
+   "audio/tts/3e26efa3851f.mp3",
+   "audio/tts/d778ef7919cb.mp3",
+   "audio/tts/ce9ce308a975.mp3",
+   "audio/tts/9564303bc2f4.mp3",
+   "audio/tts/a9c3843c5fa5.mp3",
+   "audio/tts/c7d68c1ae1f5.mp3",
+   "audio/tts/58de44f33038.mp3",
+   "audio/tts/31d9ed19f272.mp3",
+   "audio/tts/663888a0a3fe.mp3",
+   "audio/tts/33a46c36fd41.mp3",
+   "audio/tts/f2b35d78c6c9.mp3"
+  ],
+  "gap": 0.6
+ },
+ "audio/tts/163587dfb9f1.mp3": {
+  "text": "دورِ گردون گر دو روزی بر مرادِ ما نرفت",
+  "voice": "f"
+ },
+ "audio/tts/d5d6eb1aed37.mp3": {
+  "text": "دائماً یکسان نباشد حالِ دوران، غم مخور",
+  "voice": "f"
+ },
+ "audio/tts/4dbd932c9a4c.mp3": {
+  "text": "این دیگه کیه؟",
+  "voice": "f"
+ },
+ "audio/tts/27fea80c0708.mp3": {
+  "text": "شوهرش کو؟",
+  "voice": "d"
+ },
+ "audio/tts/bd06e4b741f8.mp3": {
+  "text": "فکر کنم خواهرشه.",
+  "voice": "f"
+ },
+ "audio/tts/c2fbceba6956.mp3": {
+  "text": "اصلاً شبیهِ باباش نیست!",
+  "voice": "d"
+ },
+ "audio/tts/3fc242a02eb5.mp3": {
+  "text": "می‌شناسیش؟",
+  "voice": "f"
+ },
+ "audio/tts/cf5d2c77f6a8.mp3": {
+  "text": "نخند!",
+  "voice": "d"
+ },
+ "audio/tts/83ffee883c37.mp3": {
+  "text": "تره به تخمش می‌ره، حسنی به باباش",
+  "voice": "d"
+ },
+ "audio/tts/198ab0b2778a.mp3": {
+  "text": "منم از شما عکس دارم",
+  "voice": "f"
+ },
+ "audio/tts/5f4439edc078.mp3": {
+  "text": "شبِ یلدا فال گرفتیم",
+  "voice": "d"
+ },
+ "audio/tts/a0f1b0178f14.mp3": {
+  "text": "شبِ یلدا چطور بود؟",
+  "voice": "f"
+ },
+ "audio/tts/33f191091714.mp3": {
+  "text": "فالِ تو چی بود؟",
+  "voice": "d"
+ },
+ "audio/tts/2e5a6a4ea509.mp3": {
+  "text": "نیتت چی بود؟",
+  "voice": "f"
+ },
+ "audio/tts/0de6bd5c3dbf.mp3": {
+  "text": "عروسیِ ما",
+  "voice": "d"
+ },
+ "audio/tts/079848d319cd.mp3": {
+  "text": "این منم، وسط!",
+  "voice": "f"
+ },
+ "audio/tts/4db42a46e730.mp3": {
+  "text": "خونه‌ی مادربزرگم",
+  "voice": "d"
+ },
+ "audio/tts/cf524d0644a9.mp3": {
+  "text": "بابام با موهای بلند!",
+  "voice": "f"
+ },
+ "audio/tts/a2cfb0461012.mp3": {
+  "text": "مامانُ خاله‌م",
+  "voice": "d"
+ },
+ "audio/tts/a1c5eab9fcc2.mp3": {
+  "text": "دخترم می‌خنده",
+  "voice": "f"
+ },
+ "audio/tts/54d8a7c93da7.mp3": {
+  "text": "شبِ یلدا: انار، آجیل، فال",
+  "voice": "d"
+ },
+ "audio/tts/e31d61144925.mp3": {
+  "text": "خانواده‌ی من",
+  "voice": "d"
+ },
+ "audio/tts/f56ddf758d7e.mp3": {
+  "text": "مامانِ بابام فردا میاد خونه‌مون",
+  "voice": "f",
+  "rate": "+25%"
+ },
+ "audio/tts/c9e3774239bc.mp3": {
+  "text": "عکسای عروسیشونو دیدی؟",
+  "voice": "d",
+  "rate": "+25%"
+ },
+ "audio/tts/02b9e6d16bc7.mp3": {
+  "text": "دخترِ خاله‌م شوهرتو می‌شناسه",
+  "voice": "f",
+  "rate": "+25%"
+ },
+ "audio/tts/eef73d5d4fec.mp3": {
+  "text": "چشماش مثلِ مامانشه، موهاش مثلِ باباش",
+  "voice": "d",
+  "rate": "+25%"
+ },
+ "audio/tts/1308f62046df.mp3": {
+  "text": "شاید مادرزنت ماشین داشته باشه",
+  "voice": "f",
+  "rate": "+25%"
+ },
+ "audio/tts/2914cf5b90e6.mp3": {
+  "text": "خستگی",
+  "voice": "f"
+ },
+ "audio/tts/336fe0bfcaa6.mp3": {
+  "text": "گشنگی",
+  "voice": "d"
+ },
+ "audio/tts/36ea64024297.mp3": {
+  "text": "زندگی",
+  "voice": "f"
+ },
+ "audio/tts/fd89a7aa48ce.mp3": {
+  "text": "خانوادگی",
+  "voice": "d"
+ },
+ "audio/tts/b70e12f36b93.mp3": {
+  "text": "من سامم. این خانواده‌ی منه.",
+  "voice": "f"
+ },
+ "audio/tts/a51c7af8ca1b.mp3": {
+  "text": "خانومم معصومه‌ست. تو تهران به دنیا اومد.",
+  "voice": "f"
+ },
+ "audio/tts/841eb2ebf815.mp3": {
+  "text": "دخترام همیشه می‌خندن.",
+  "voice": "f"
+ },
+ "audio/tts/1ce4b615e381.mp3": {
+  "text": "مامانم خوب آشپزی می‌کنه.",
+  "voice": "f"
+ },
+ "audio/tts/86f900fe8210.mp3": {
+  "text": "یه همسایه هم داریم که همیشه خسته‌س!",
+  "voice": "f"
+ },
+ "audio/tts/8d92542db400.mp3": {
+  "text": "این عکسِ بچگیِ منه",
+  "voice": "f"
+ },
+ "audio/tts/d6a6fba6612d.mp3": {
+  "text": "خونه‌ی مادرِ دوستم",
+  "voice": "d"
+ },
+ "audio/tts/b7a5cdb020fc.mp3": {
+  "text": "از بچگیت بگو!",
+  "voice": "d"
+ },
+ "audio/tts/27f241f26091.mp3": {
+  "text": "خونه‌تون چطور بود؟",
+  "voice": "f"
+ },
+ "audio/tts/cef411c863d0.mp3": {
+  "text": "مامانت چی می‌گفت؟",
+  "voice": "d"
+ },
+ "audio/tts/5d93af080aff.mp3": {
+  "text": "مالِ کیه؟",
+  "voice": "f"
+ },
+ "audio/tts/e6bb15d064b3.mp3": {
+  "text": "مالِ منه!",
+  "voice": "d"
+ },
+ "audio/tts/7a72410b8150.mp3": {
+  "text": "مالِ تو نیست!",
+  "voice": "f"
+ },
+ "audio/tts/4d45b3a0e3cf.mp3": {
+  "text": "مالِ باباست!",
+  "voice": "d"
+ },
+ "audio/tts/81f790b4e227.mp3": {
+  "text": "مالِ سگه‌ست!",
+  "voice": "f"
+ },
+ "audio/tts/efd3b1d3ecb8.mp3": {
+  "text": "یادش بخیر!",
+  "voice": "f"
+ },
+ "audio/tts/0512bd94f3b8.mp3": {
+  "text": "باید داشته باشیم.",
+  "voice": "f"
+ },
+ "audio/tts/f73c9f90ea62.mp3": {
+  "text": "شبیهِ باباشه.",
+  "voice": "d"
+ },
+ "audio/tts/6af2c6fa7e1c.mp3": {
+  "text": "قربونش برم!",
+  "voice": "f"
+ },
+ "audio/tts/b70dba825af7.mp3": {
+  "text": "نمی‌شناسمش.",
+  "voice": "d"
+ },
+ "audio/tts/fa8ffe9eaa65.mp3": {
+  "text": "مامانمُ خاله‌م",
+  "voice": "f"
+ },
+ "audio/tts/fbfbf8a133f6.mp3": {
+  "text": "خانواده‌ی ما",
+  "voice": "d"
+ },
+ "audio/tts/5454d39eb517.mp3": {
+  "text": "عکسِ عروسیمون",
+  "voice": "f"
+ },
+ "audio/tts/b4efc436ac53.mp3": {
+  "text": "یادش بخیر",
+  "voice": "d"
+ },
+ "audio/tts/a417b99a6064.mp3": {
+  "text": "مالِ مامانه!",
+  "voice": "f"
+ },
+ "audio/tts/0015770175fd.mp3": {
+  "text": "مالِ همه",
+  "voice": "d"
+ },
+ "audio/tts/64257ac01c24.mp3": {
+  "text": "آجیل",
+  "voice": "d"
+ },
+ "audio/tts/a9919f31bcf1.mp3": {
+  "text": "اتاقِ دخترا",
+  "voice": "d"
+ },
+ "audio/tts/44e7cfad6f9b.mp3": {
+  "text": "چشمات قشنگه!",
+  "voice": "f"
+ },
+ "audio/tts/3659e0f6aae2.mp3": {
+  "text": "بخند!",
+  "voice": "d"
+ },
+ "audio/tts/5c433345ea5b.mp3": {
+  "text": "این عکسِ کیه؟",
+  "voice": "f"
+ },
+ "audio/tts/550dd058171b.mp3": {
+  "text": "چند سالت بود؟",
+  "voice": "d"
+ },
+ "audio/tts/524cde0f34d0.mp3": {
+  "text": "اون بچه مالِ کیه؟",
+  "voice": "d"
+ },
+ "audio/tts/701c5a6a402d.mp3": {
+  "text": "می‌شناسیش؟",
+  "voice": "d"
+ },
+ "audio/tts/2b4901820387.mp3": {
+  "text": "عکسای خانواده",
+  "voice": "f"
+ },
+ "audio/tts/025be02c1e7e.mp3": {
+  "text": "ساعتِ نُه",
+  "voice": "d"
+ },
+ "audio/tts/87599890604c.mp3": {
+  "text": "کِی میای؟",
+  "voice": "d"
+ },
+ "audio/tts/0b9908c226fb.mp3": {
+  "text": "با تُو",
+  "voice": "f"
+ },
+ "audio/tts/1f93f7a689fb.mp3": {
+  "text": "توو خونه",
+  "voice": "d"
+ },
+ "audio/tts/52dd67a8756c.mp3": {
+  "text": "پنجاه گِرَم",
+  "voice": "d"
  }
 }

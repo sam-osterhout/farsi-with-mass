@@ -15205,7 +15205,7 @@
     "present": "dār-"
    },
    "irregular": true,
-   "story": "Have. The one everyday verb that refuses mi- in the present: dāram, never midāram. It also runs the “right now” tense: dāram miram, literally “I have going,” means I’m on my way (Day 4). With dust (friend) in front it’s how Persian likes and loves: dust dāram, I like it; dustet dāram, I love you, literally “I have you as a friend.”",
+   "story": "Have. The one everyday verb that refuses mi- in the present: dāram, never midāram. It also runs the “right now” tense: dāram miram, literally “I have going,” means I’m on my way (Day 4). With dust (friend) in front it’s how Persian likes and loves: dust dāram, I like it; dustet dāram, I love you, literally “I have you as a friend.” The subjunctive, dāshte bāsham, is built from two words; that’s Chapter 5.",
    "noImp": "No everyday command. To say “keep it,” Persian switches verbs: negah dār (hold).",
    "variants": [
     {
@@ -15669,8 +15669,238 @@
        "audio": "audio/tts/ea14650312be.mp3"
       }
      ],
-     "subjunctive": [],
-     "neg_subjunctive": []
+     "subjunctive": [
+      {
+       "fa": "داشته باشم",
+       "tr": "dāshte bāsham",
+       "trp": [
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I have",
+       "audio": "audio/tts/9382bb5a79c9.mp3"
+      },
+      {
+       "fa": "داشته باشی",
+       "tr": "dāshte bāshi",
+       "trp": [
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you have",
+       "audio": "audio/tts/f414b02abbc3.mp3"
+      },
+      {
+       "fa": "داشته باشه",
+       "tr": "dāshte bāshe",
+       "trp": [
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she have",
+       "w": "داشته باشد",
+       "wtr": "dāshte bāshad",
+       "audio": "audio/tts/c0910893cca7.mp3"
+      },
+      {
+       "fa": "داشته باشیم",
+       "tr": "dāshte bāshim",
+       "trp": [
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we have",
+       "audio": "audio/tts/f64d3dd60ca8.mp3"
+      },
+      {
+       "fa": "داشته باشین",
+       "tr": "dāshte bāshin",
+       "trp": [
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) have",
+       "w": "داشته باشید",
+       "wtr": "dāshte bāshid",
+       "audio": "audio/tts/780c56e6f06b.mp3"
+      },
+      {
+       "fa": "داشته باشن",
+       "tr": "dāshte bāshan",
+       "trp": [
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they have",
+       "w": "داشته باشند",
+       "wtr": "dāshte bāshand",
+       "audio": "audio/tts/c8545481c40e.mp3"
+      }
+     ],
+     "neg_subjunctive": [
+      {
+       "fa": "نداشته باشم",
+       "tr": "nadāshte bāsham",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I don’t have",
+       "audio": "audio/tts/4c42654db685.mp3"
+      },
+      {
+       "fa": "نداشته باشی",
+       "tr": "nadāshte bāshi",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you don’t have",
+       "audio": "audio/tts/f4f7ffd1625f.mp3"
+      },
+      {
+       "fa": "نداشته باشه",
+       "tr": "nadāshte bāshe",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she not have",
+       "w": "نداشته باشد",
+       "wtr": "nadāshte bāshad",
+       "audio": "audio/tts/55d8fe4a1abd.mp3"
+      },
+      {
+       "fa": "نداشته باشیم",
+       "tr": "nadāshte bāshim",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we don’t have",
+       "audio": "audio/tts/9b357851a069.mp3"
+      },
+      {
+       "fa": "نداشته باشین",
+       "tr": "nadāshte bāshin",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) don’t have",
+       "w": "نداشته باشید",
+       "wtr": "nadāshte bāshid",
+       "audio": "audio/tts/217418de0753.mp3"
+      },
+      {
+       "fa": "نداشته باشن",
+       "tr": "nadāshte bāshan",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they don’t have",
+       "w": "نداشته باشند",
+       "wtr": "nadāshte bāshand",
+       "audio": "audio/tts/f0c5d098f5a6.mp3"
+      }
+     ]
     },
     {
      "id": "dust_dashtan",
@@ -16229,11 +16459,289 @@
        "audio": "audio/tts/bbdc5cc6906d.mp3"
       }
      ],
-     "subjunctive": [],
-     "neg_subjunctive": []
+     "subjunctive": [
+      {
+       "fa": "دوست داشته باشم",
+       "tr": "dust dāshte bāsham",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I like",
+       "audio": "audio/tts/b7bdc2920804.mp3"
+      },
+      {
+       "fa": "دوست داشته باشی",
+       "tr": "dust dāshte bāshi",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you like",
+       "audio": "audio/tts/84db8d4caf60.mp3"
+      },
+      {
+       "fa": "دوست داشته باشه",
+       "tr": "dust dāshte bāshe",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she like",
+       "w": "دوست داشته باشد",
+       "wtr": "dust dāshte bāshad",
+       "audio": "audio/tts/5e46d923debc.mp3"
+      },
+      {
+       "fa": "دوست داشته باشیم",
+       "tr": "dust dāshte bāshim",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we like",
+       "audio": "audio/tts/3d4d5fec18cb.mp3"
+      },
+      {
+       "fa": "دوست داشته باشین",
+       "tr": "dust dāshte bāshin",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) like",
+       "w": "دوست داشته باشید",
+       "wtr": "dust dāshte bāshid",
+       "audio": "audio/tts/61c563a2ad34.mp3"
+      },
+      {
+       "fa": "دوست داشته باشن",
+       "tr": "dust dāshte bāshan",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they like",
+       "w": "دوست داشته باشند",
+       "wtr": "dust dāshte bāshand",
+       "audio": "audio/tts/7359fbc9c133.mp3"
+      }
+     ],
+     "neg_subjunctive": [
+      {
+       "fa": "دوست نداشته باشم",
+       "tr": "dust nadāshte bāsham",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I don’t like",
+       "audio": "audio/tts/fa9d5449e921.mp3"
+      },
+      {
+       "fa": "دوست نداشته باشی",
+       "tr": "dust nadāshte bāshi",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you don’t like",
+       "audio": "audio/tts/e7f6b5511ecc.mp3"
+      },
+      {
+       "fa": "دوست نداشته باشه",
+       "tr": "dust nadāshte bāshe",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she not like",
+       "w": "دوست نداشته باشد",
+       "wtr": "dust nadāshte bāshad",
+       "audio": "audio/tts/b159dafec45f.mp3"
+      },
+      {
+       "fa": "دوست نداشته باشیم",
+       "tr": "dust nadāshte bāshim",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we don’t like",
+       "audio": "audio/tts/681139ac0be1.mp3"
+      },
+      {
+       "fa": "دوست نداشته باشین",
+       "tr": "dust nadāshte bāshin",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) don’t like",
+       "w": "دوست نداشته باشید",
+       "wtr": "dust nadāshte bāshid",
+       "audio": "audio/tts/4aa85dcb4b2d.mp3"
+      },
+      {
+       "fa": "دوست نداشته باشن",
+       "tr": "dust nadāshte bāshan",
+       "trp": [
+        [
+         "w",
+         "dust "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "dāshte bāsh"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they don’t like",
+       "w": "دوست نداشته باشند",
+       "wtr": "dust nadāshte bāshand",
+       "audio": "audio/tts/a9883b9773dc.mp3"
+      }
+     ]
     }
    ],
-   "noSubj": "The subjunctive of dāshtan is dāshte bāsham, and it’s rare. You won’t need it yet."
+   "subjFrom": 5
   },
   "khastan": {
    "inf": {
@@ -27507,6 +28015,1966 @@
        "audio": "audio/tts/ee354d8814a6.mp3"
       }
      ]
+    },
+    {
+     "id": "aks_gereftan",
+     "from": 5,
+     "label": {
+      "fa": "عکس گرفتن",
+      "tr": "aks gereftan",
+      "en": "to take a picture",
+      "audio": "audio/tts/8fee701c58bb.mp3"
+     },
+     "present": [
+      {
+       "fa": "عکس می‌گیرم",
+       "tr": "aks migiram",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I take a picture",
+       "audio": "audio/tts/9935fb909873.mp3"
+      },
+      {
+       "fa": "عکس می‌گیری",
+       "tr": "aks migiri",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you take a picture",
+       "audio": "audio/tts/f8e377fa8f4b.mp3"
+      },
+      {
+       "fa": "عکس می‌گیره",
+       "tr": "aks migire",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "he/she takes a picture",
+       "w": "عکس می‌گیرد",
+       "wtr": "aks migirad",
+       "audio": "audio/tts/59f7c6bf5f3f.mp3"
+      },
+      {
+       "fa": "عکس می‌گیریم",
+       "tr": "aks migirim",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we take a picture",
+       "audio": "audio/tts/71e483ed664e.mp3"
+      },
+      {
+       "fa": "عکس می‌گیرین",
+       "tr": "aks migirin",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) take a picture",
+       "w": "عکس می‌گیرید",
+       "wtr": "aks migirid",
+       "audio": "audio/tts/07471767a1cf.mp3"
+      },
+      {
+       "fa": "عکس می‌گیرن",
+       "tr": "aks migiran",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they take a picture",
+       "w": "عکس می‌گیرند",
+       "wtr": "aks migirand",
+       "audio": "audio/tts/2410322c5f24.mp3"
+      }
+     ],
+     "past": [
+      {
+       "fa": "عکس گرفتم",
+       "tr": "aks gereftam",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I took a picture",
+       "audio": "audio/tts/a26dde65bdc4.mp3"
+      },
+      {
+       "fa": "عکس گرفتی",
+       "tr": "aks gerefti",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you took a picture",
+       "audio": "audio/tts/e7c491ed89e0.mp3"
+      },
+      {
+       "fa": "عکس گرفت",
+       "tr": "aks gereft",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "s",
+         "gereft"
+        ]
+       ],
+       "en": "he/she took a picture",
+       "audio": "audio/tts/fcc30ce666e7.mp3"
+      },
+      {
+       "fa": "عکس گرفتیم",
+       "tr": "aks gereftim",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we took a picture",
+       "audio": "audio/tts/c28dbe88d173.mp3"
+      },
+      {
+       "fa": "عکس گرفتین",
+       "tr": "aks gereftin",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) took a picture",
+       "w": "عکس گرفتید",
+       "wtr": "aks gereftid",
+       "audio": "audio/tts/2bacb3a9c958.mp3"
+      },
+      {
+       "fa": "عکس گرفتن",
+       "tr": "aks gereftan",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they took a picture",
+       "w": "عکس گرفتند",
+       "wtr": "aks gereftand",
+       "audio": "audio/tts/8fee701c58bb.mp3"
+      }
+     ],
+     "imperative": [
+      {
+       "fa": "عکس بگیر",
+       "tr": "aks begir",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ]
+       ],
+       "en": "take a picture!",
+       "audio": "audio/tts/1c2f9af0a5bf.mp3"
+      },
+      {
+       "fa": "عکس بگیرین",
+       "tr": "aks begirin",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "take a picture! (polite, or to more than one)",
+       "w": "عکس بگیرید",
+       "wtr": "aks begirid",
+       "audio": "audio/tts/192c02b56b06.mp3"
+      },
+      {
+       "fa": "عکس نگیر",
+       "tr": "aks nagir",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ]
+       ],
+       "en": "don’t take a picture!",
+       "audio": "audio/tts/72e70f1caf8b.mp3"
+      },
+      {
+       "fa": "عکس نگیرین",
+       "tr": "aks nagirin",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "don’t take a picture! (polite, or to more than one)",
+       "w": "عکس نگیرید",
+       "wtr": "aks nagirid",
+       "audio": "audio/tts/53a1b71cf594.mp3"
+      }
+     ],
+     "neg_present": [
+      {
+       "fa": "عکس نمی‌گیرم",
+       "tr": "aks nemigiram",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I don’t take a picture",
+       "audio": "audio/tts/9631517ef09c.mp3"
+      },
+      {
+       "fa": "عکس نمی‌گیری",
+       "tr": "aks nemigiri",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you don’t take a picture",
+       "audio": "audio/tts/354feefc6f2d.mp3"
+      },
+      {
+       "fa": "عکس نمی‌گیره",
+       "tr": "aks nemigire",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "he/she doesn’t take a picture",
+       "w": "عکس نمی‌گیرد",
+       "wtr": "aks nemigirad",
+       "audio": "audio/tts/8026f55b9771.mp3"
+      },
+      {
+       "fa": "عکس نمی‌گیریم",
+       "tr": "aks nemigirim",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we don’t take a picture",
+       "audio": "audio/tts/8c898388058c.mp3"
+      },
+      {
+       "fa": "عکس نمی‌گیرین",
+       "tr": "aks nemigirin",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) don’t take a picture",
+       "w": "عکس نمی‌گیرید",
+       "wtr": "aks nemigirid",
+       "audio": "audio/tts/ae156c05108b.mp3"
+      },
+      {
+       "fa": "عکس نمی‌گیرن",
+       "tr": "aks nemigiran",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they don’t take a picture",
+       "w": "عکس نمی‌گیرند",
+       "wtr": "aks nemigirand",
+       "audio": "audio/tts/e6d03686c738.mp3"
+      }
+     ],
+     "neg_past": [
+      {
+       "fa": "عکس نگرفتم",
+       "tr": "aks nagereftam",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I didn’t take a picture",
+       "audio": "audio/tts/43a647bdd234.mp3"
+      },
+      {
+       "fa": "عکس نگرفتی",
+       "tr": "aks nagerefti",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you didn’t take a picture",
+       "audio": "audio/tts/7d7472e4d06c.mp3"
+      },
+      {
+       "fa": "عکس نگرفت",
+       "tr": "aks nagereft",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ]
+       ],
+       "en": "he/she didn’t take a picture",
+       "audio": "audio/tts/6a92ff4004d0.mp3"
+      },
+      {
+       "fa": "عکس نگرفتیم",
+       "tr": "aks nagereftim",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we didn’t take a picture",
+       "audio": "audio/tts/aa171f7eb48a.mp3"
+      },
+      {
+       "fa": "عکس نگرفتین",
+       "tr": "aks nagereftin",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) didn’t take a picture",
+       "w": "عکس نگرفتید",
+       "wtr": "aks nagereftid",
+       "audio": "audio/tts/59f1c5885261.mp3"
+      },
+      {
+       "fa": "عکس نگرفتن",
+       "tr": "aks nagereftan",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they didn’t take a picture",
+       "w": "عکس نگرفتند",
+       "wtr": "aks nagereftand",
+       "audio": "audio/tts/fddb95f1f6a0.mp3"
+      }
+     ],
+     "subjunctive": [
+      {
+       "fa": "عکس بگیرم",
+       "tr": "aks begiram",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I take a picture",
+       "audio": "audio/tts/e91902375c0b.mp3"
+      },
+      {
+       "fa": "عکس بگیری",
+       "tr": "aks begiri",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you take a picture",
+       "audio": "audio/tts/2e66fc931697.mp3"
+      },
+      {
+       "fa": "عکس بگیره",
+       "tr": "aks begire",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she take a picture",
+       "w": "عکس بگیرد",
+       "wtr": "aks begirad",
+       "audio": "audio/tts/ece8d9b83aa8.mp3"
+      },
+      {
+       "fa": "عکس بگیریم",
+       "tr": "aks begirim",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we take a picture",
+       "audio": "audio/tts/bb7ca10eb992.mp3"
+      },
+      {
+       "fa": "عکس بگیرین",
+       "tr": "aks begirin",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) take a picture",
+       "w": "عکس بگیرید",
+       "wtr": "aks begirid",
+       "audio": "audio/tts/192c02b56b06.mp3"
+      },
+      {
+       "fa": "عکس بگیرن",
+       "tr": "aks begiran",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they take a picture",
+       "w": "عکس بگیرند",
+       "wtr": "aks begirand",
+       "audio": "audio/tts/9dbd9e306765.mp3"
+      }
+     ],
+     "neg_subjunctive": [
+      {
+       "fa": "عکس نگیرم",
+       "tr": "aks nagiram",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I don’t take a picture",
+       "audio": "audio/tts/123f41f7723e.mp3"
+      },
+      {
+       "fa": "عکس نگیری",
+       "tr": "aks nagiri",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you don’t take a picture",
+       "audio": "audio/tts/3a5a3a37ec58.mp3"
+      },
+      {
+       "fa": "عکس نگیره",
+       "tr": "aks nagire",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she not take a picture",
+       "w": "عکس نگیرد",
+       "wtr": "aks nagirad",
+       "audio": "audio/tts/fd0e8fc13734.mp3"
+      },
+      {
+       "fa": "عکس نگیریم",
+       "tr": "aks nagirim",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we don’t take a picture",
+       "audio": "audio/tts/425f757054af.mp3"
+      },
+      {
+       "fa": "عکس نگیرین",
+       "tr": "aks nagirin",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) don’t take a picture",
+       "w": "عکس نگیرید",
+       "wtr": "aks nagirid",
+       "audio": "audio/tts/53a1b71cf594.mp3"
+      },
+      {
+       "fa": "عکس نگیرن",
+       "tr": "aks nagiran",
+       "trp": [
+        [
+         "w",
+         "aks "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they don’t take a picture",
+       "w": "عکس نگیرند",
+       "wtr": "aks nagirand",
+       "audio": "audio/tts/f083dd60ab22.mp3"
+      }
+     ]
+    },
+    {
+     "id": "fal_gereftan",
+     "from": 5,
+     "label": {
+      "fa": "فال گرفتن",
+      "tr": "fāl gereftan",
+      "en": "to draw a fāl",
+      "audio": "audio/tts/55db2324597c.mp3"
+     },
+     "present": [
+      {
+       "fa": "فال می‌گیرم",
+       "tr": "fāl migiram",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I draw a fāl",
+       "audio": "audio/tts/bd2bf1e0acf9.mp3"
+      },
+      {
+       "fa": "فال می‌گیری",
+       "tr": "fāl migiri",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you draw a fāl",
+       "audio": "audio/tts/538ee96f5769.mp3"
+      },
+      {
+       "fa": "فال می‌گیره",
+       "tr": "fāl migire",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "he/she draws a fāl",
+       "w": "فال می‌گیرد",
+       "wtr": "fāl migirad",
+       "audio": "audio/tts/951ace4cc883.mp3"
+      },
+      {
+       "fa": "فال می‌گیریم",
+       "tr": "fāl migirim",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we draw a fāl",
+       "audio": "audio/tts/a5837361c1d7.mp3"
+      },
+      {
+       "fa": "فال می‌گیرین",
+       "tr": "fāl migirin",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) draw a fāl",
+       "w": "فال می‌گیرید",
+       "wtr": "fāl migirid",
+       "audio": "audio/tts/3c6f01789684.mp3"
+      },
+      {
+       "fa": "فال می‌گیرن",
+       "tr": "fāl migiran",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they draw a fāl",
+       "w": "فال می‌گیرند",
+       "wtr": "fāl migirand",
+       "audio": "audio/tts/a067281acdee.mp3"
+      }
+     ],
+     "past": [
+      {
+       "fa": "فال گرفتم",
+       "tr": "fāl gereftam",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I drew a fāl",
+       "audio": "audio/tts/0eab583cf53f.mp3"
+      },
+      {
+       "fa": "فال گرفتی",
+       "tr": "fāl gerefti",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you drew a fāl",
+       "audio": "audio/tts/232b3164595d.mp3"
+      },
+      {
+       "fa": "فال گرفت",
+       "tr": "fāl gereft",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "s",
+         "gereft"
+        ]
+       ],
+       "en": "he/she drew a fāl",
+       "audio": "audio/tts/ed053d34896f.mp3"
+      },
+      {
+       "fa": "فال گرفتیم",
+       "tr": "fāl gereftim",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we drew a fāl",
+       "audio": "audio/tts/bf1af90c7f51.mp3"
+      },
+      {
+       "fa": "فال گرفتین",
+       "tr": "fāl gereftin",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) drew a fāl",
+       "w": "فال گرفتید",
+       "wtr": "fāl gereftid",
+       "audio": "audio/tts/a153a46b0488.mp3"
+      },
+      {
+       "fa": "فال گرفتن",
+       "tr": "fāl gereftan",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they drew a fāl",
+       "w": "فال گرفتند",
+       "wtr": "fāl gereftand",
+       "audio": "audio/tts/55db2324597c.mp3"
+      }
+     ],
+     "imperative": [
+      {
+       "fa": "فال بگیر",
+       "tr": "fāl begir",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ]
+       ],
+       "en": "draw a fāl!",
+       "audio": "audio/tts/a997ca1182ab.mp3"
+      },
+      {
+       "fa": "فال بگیرین",
+       "tr": "fāl begirin",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "draw a fāl! (polite, or to more than one)",
+       "w": "فال بگیرید",
+       "wtr": "fāl begirid",
+       "audio": "audio/tts/370e9ab95b21.mp3"
+      },
+      {
+       "fa": "فال نگیر",
+       "tr": "fāl nagir",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ]
+       ],
+       "en": "don’t draw a fāl!",
+       "audio": "audio/tts/e9b80b91ebd3.mp3"
+      },
+      {
+       "fa": "فال نگیرین",
+       "tr": "fāl nagirin",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "don’t draw a fāl! (polite, or to more than one)",
+       "w": "فال نگیرید",
+       "wtr": "fāl nagirid",
+       "audio": "audio/tts/8cbbe563abbe.mp3"
+      }
+     ],
+     "neg_present": [
+      {
+       "fa": "فال نمی‌گیرم",
+       "tr": "fāl nemigiram",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I don’t draw a fāl",
+       "audio": "audio/tts/5f3fcd9f3414.mp3"
+      },
+      {
+       "fa": "فال نمی‌گیری",
+       "tr": "fāl nemigiri",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you don’t draw a fāl",
+       "audio": "audio/tts/b97b8a27769f.mp3"
+      },
+      {
+       "fa": "فال نمی‌گیره",
+       "tr": "fāl nemigire",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "he/she doesn’t draw a fāl",
+       "w": "فال نمی‌گیرد",
+       "wtr": "fāl nemigirad",
+       "audio": "audio/tts/1d77db41a89a.mp3"
+      },
+      {
+       "fa": "فال نمی‌گیریم",
+       "tr": "fāl nemigirim",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we don’t draw a fāl",
+       "audio": "audio/tts/09942531724c.mp3"
+      },
+      {
+       "fa": "فال نمی‌گیرین",
+       "tr": "fāl nemigirin",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) don’t draw a fāl",
+       "w": "فال نمی‌گیرید",
+       "wtr": "fāl nemigirid",
+       "audio": "audio/tts/72065e166882.mp3"
+      },
+      {
+       "fa": "فال نمی‌گیرن",
+       "tr": "fāl nemigiran",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they don’t draw a fāl",
+       "w": "فال نمی‌گیرند",
+       "wtr": "fāl nemigirand",
+       "audio": "audio/tts/64aa97e0aab1.mp3"
+      }
+     ],
+     "neg_past": [
+      {
+       "fa": "فال نگرفتم",
+       "tr": "fāl nagereftam",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I didn’t draw a fāl",
+       "audio": "audio/tts/f5b8db3898a9.mp3"
+      },
+      {
+       "fa": "فال نگرفتی",
+       "tr": "fāl nagerefti",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you didn’t draw a fāl",
+       "audio": "audio/tts/8ff17c6d1ec3.mp3"
+      },
+      {
+       "fa": "فال نگرفت",
+       "tr": "fāl nagereft",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ]
+       ],
+       "en": "he/she didn’t draw a fāl",
+       "audio": "audio/tts/ad69bfe1a581.mp3"
+      },
+      {
+       "fa": "فال نگرفتیم",
+       "tr": "fāl nagereftim",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we didn’t draw a fāl",
+       "audio": "audio/tts/0ddaf6ce293d.mp3"
+      },
+      {
+       "fa": "فال نگرفتین",
+       "tr": "fāl nagereftin",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) didn’t draw a fāl",
+       "w": "فال نگرفتید",
+       "wtr": "fāl nagereftid",
+       "audio": "audio/tts/ab820e740030.mp3"
+      },
+      {
+       "fa": "فال نگرفتن",
+       "tr": "fāl nagereftan",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gereft"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they didn’t draw a fāl",
+       "w": "فال نگرفتند",
+       "wtr": "fāl nagereftand",
+       "audio": "audio/tts/74f65e465885.mp3"
+      }
+     ],
+     "subjunctive": [
+      {
+       "fa": "فال بگیرم",
+       "tr": "fāl begiram",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I draw a fāl",
+       "audio": "audio/tts/ec12e9189271.mp3"
+      },
+      {
+       "fa": "فال بگیری",
+       "tr": "fāl begiri",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you draw a fāl",
+       "audio": "audio/tts/aed95f47d74c.mp3"
+      },
+      {
+       "fa": "فال بگیره",
+       "tr": "fāl begire",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she draw a fāl",
+       "w": "فال بگیرد",
+       "wtr": "fāl begirad",
+       "audio": "audio/tts/0fd93dd557ae.mp3"
+      },
+      {
+       "fa": "فال بگیریم",
+       "tr": "fāl begirim",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we draw a fāl",
+       "audio": "audio/tts/86347044cd9c.mp3"
+      },
+      {
+       "fa": "فال بگیرین",
+       "tr": "fāl begirin",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) draw a fāl",
+       "w": "فال بگیرید",
+       "wtr": "fāl begirid",
+       "audio": "audio/tts/1780eaa512dd.mp3"
+      },
+      {
+       "fa": "فال بگیرن",
+       "tr": "fāl begiran",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they draw a fāl",
+       "w": "فال بگیرند",
+       "wtr": "fāl begirand",
+       "audio": "audio/tts/e84b378062c2.mp3"
+      }
+     ],
+     "neg_subjunctive": [
+      {
+       "fa": "فال نگیرم",
+       "tr": "fāl nagiram",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I don’t draw a fāl",
+       "audio": "audio/tts/8b117bf16a62.mp3"
+      },
+      {
+       "fa": "فال نگیری",
+       "tr": "fāl nagiri",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you don’t draw a fāl",
+       "audio": "audio/tts/4848d6c280c5.mp3"
+      },
+      {
+       "fa": "فال نگیره",
+       "tr": "fāl nagire",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she not draw a fāl",
+       "w": "فال نگیرد",
+       "wtr": "fāl nagirad",
+       "audio": "audio/tts/052bb86632da.mp3"
+      },
+      {
+       "fa": "فال نگیریم",
+       "tr": "fāl nagirim",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we don’t draw a fāl",
+       "audio": "audio/tts/c84c2f02fa30.mp3"
+      },
+      {
+       "fa": "فال نگیرین",
+       "tr": "fāl nagirin",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) don’t draw a fāl",
+       "w": "فال نگیرید",
+       "wtr": "fāl nagirid",
+       "audio": "audio/tts/37d3546d5ece.mp3"
+      },
+      {
+       "fa": "فال نگیرن",
+       "tr": "fāl nagiran",
+       "trp": [
+        [
+         "w",
+         "fāl "
+        ],
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "gir"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they don’t draw a fāl",
+       "w": "فال نگیرند",
+       "wtr": "fāl nagirand",
+       "audio": "audio/tts/9c0468ff6336.mp3"
+      }
+     ]
     }
    ]
   },
@@ -32663,6 +35131,1624 @@
        "w": "نپوشند",
        "wtr": "napushand",
        "audio": "audio/tts/3ca4d244ad64.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "shenakhtan": {
+   "inf": {
+    "fa": "شناختن",
+    "tr": "shenākhtan",
+    "en": "to know (a person), to recognize",
+    "audio": "audio/tts/ab0f03560915.mp3"
+   },
+   "stems": {
+    "past": "shenākht-",
+    "present": "shnās- (written shenās-)"
+   },
+   "irregular": true,
+   "story": "Know a person, or a place, or a song when you hear it. English uses one verb where Persian, like French and German, uses two: midunam is knowing a fact, mishnāsam is knowing someone. In the past it usually means “recognized”: nashenākhtamesh, I didn’t recognize him. The present stem makes experts: zamin-shenās, an earth-knower, is a geologist, and ravān-shenās, a soul-knower, is a psychologist.",
+   "noImp": "No everyday command. You can’t order someone to know a person.",
+   "variants": [
+    {
+     "id": "shenakhtan",
+     "label": {
+      "fa": "شناختن",
+      "tr": "shenākhtan",
+      "en": "to know (a person)",
+      "audio": "audio/tts/623bb5cc9939.mp3"
+     },
+     "present": [
+      {
+       "fa": "می‌شناسم",
+       "tr": "mishnāsam",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I know (a person)",
+       "w": "می‌شناسم",
+       "wtr": "mishenāsam",
+       "audio": "audio/tts/d78e08606e32.mp3"
+      },
+      {
+       "fa": "می‌شناسی",
+       "tr": "mishnāsi",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you know (a person)",
+       "w": "می‌شناسی",
+       "wtr": "mishenāsi",
+       "audio": "audio/tts/9feaa47657c8.mp3"
+      },
+      {
+       "fa": "می‌شناسه",
+       "tr": "mishnāse",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "he/she knows (a person)",
+       "w": "می‌شناسد",
+       "wtr": "mishenāsad",
+       "audio": "audio/tts/51ece1ff6353.mp3"
+      },
+      {
+       "fa": "می‌شناسیم",
+       "tr": "mishnāsim",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we know (a person)",
+       "w": "می‌شناسیم",
+       "wtr": "mishenāsim",
+       "audio": "audio/tts/6069b0253a12.mp3"
+      },
+      {
+       "fa": "می‌شناسین",
+       "tr": "mishnāsin",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) know (a person)",
+       "w": "می‌شناسید",
+       "wtr": "mishenāsid",
+       "audio": "audio/tts/3ecd3cf6fa70.mp3"
+      },
+      {
+       "fa": "می‌شناسن",
+       "tr": "mishnāsan",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they know (a person)",
+       "w": "می‌شناسند",
+       "wtr": "mishenāsand",
+       "audio": "audio/tts/9ff9d6512f61.mp3"
+      }
+     ],
+     "past": [
+      {
+       "fa": "شناختم",
+       "tr": "shenākhtam",
+       "trp": [
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I knew (a person)",
+       "audio": "audio/tts/5ae84c27075e.mp3"
+      },
+      {
+       "fa": "شناختی",
+       "tr": "shenākhti",
+       "trp": [
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you knew (a person)",
+       "audio": "audio/tts/58fe86cdc30f.mp3"
+      },
+      {
+       "fa": "شناخت",
+       "tr": "shenākht",
+       "trp": [
+        [
+         "s",
+         "shenākht"
+        ]
+       ],
+       "en": "he/she knew (a person)",
+       "audio": "audio/tts/88a3e790aa7e.mp3"
+      },
+      {
+       "fa": "شناختیم",
+       "tr": "shenākhtim",
+       "trp": [
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we knew (a person)",
+       "audio": "audio/tts/87bad9caa1c5.mp3"
+      },
+      {
+       "fa": "شناختین",
+       "tr": "shenākhtin",
+       "trp": [
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) knew (a person)",
+       "w": "شناختید",
+       "wtr": "shenākhtid",
+       "audio": "audio/tts/0fbaf82e0ee4.mp3"
+      },
+      {
+       "fa": "شناختن",
+       "tr": "shenākhtan",
+       "trp": [
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they knew (a person)",
+       "w": "شناختند",
+       "wtr": "shenākhtand",
+       "audio": "audio/tts/623bb5cc9939.mp3"
+      }
+     ],
+     "imperative": [],
+     "neg_present": [
+      {
+       "fa": "نمی‌شناسم",
+       "tr": "nemishnāsam",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I don’t know (a person)",
+       "w": "نمی‌شناسم",
+       "wtr": "nemishenāsam",
+       "audio": "audio/tts/28cde47d7dd5.mp3"
+      },
+      {
+       "fa": "نمی‌شناسی",
+       "tr": "nemishnāsi",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you don’t know (a person)",
+       "w": "نمی‌شناسی",
+       "wtr": "nemishenāsi",
+       "audio": "audio/tts/92b9c4834d48.mp3"
+      },
+      {
+       "fa": "نمی‌شناسه",
+       "tr": "nemishnāse",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "he/she doesn’t know (a person)",
+       "w": "نمی‌شناسد",
+       "wtr": "nemishenāsad",
+       "audio": "audio/tts/28b3bcfa2e48.mp3"
+      },
+      {
+       "fa": "نمی‌شناسیم",
+       "tr": "nemishnāsim",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we don’t know (a person)",
+       "w": "نمی‌شناسیم",
+       "wtr": "nemishenāsim",
+       "audio": "audio/tts/e6cf3a7115fb.mp3"
+      },
+      {
+       "fa": "نمی‌شناسین",
+       "tr": "nemishnāsin",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) don’t know (a person)",
+       "w": "نمی‌شناسید",
+       "wtr": "nemishenāsid",
+       "audio": "audio/tts/0b55e70644b9.mp3"
+      },
+      {
+       "fa": "نمی‌شناسن",
+       "tr": "nemishnāsan",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they don’t know (a person)",
+       "w": "نمی‌شناسند",
+       "wtr": "nemishenāsand",
+       "audio": "audio/tts/0bbddafec7ed.mp3"
+      }
+     ],
+     "neg_past": [
+      {
+       "fa": "نشناختم",
+       "tr": "nashenākhtam",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I didn’t know (a person)",
+       "audio": "audio/tts/8290f17a9c5b.mp3"
+      },
+      {
+       "fa": "نشناختی",
+       "tr": "nashenākhti",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you didn’t know (a person)",
+       "audio": "audio/tts/9faac935cedf.mp3"
+      },
+      {
+       "fa": "نشناخت",
+       "tr": "nashenākht",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shenākht"
+        ]
+       ],
+       "en": "he/she didn’t know (a person)",
+       "audio": "audio/tts/8ecb6d75bf42.mp3"
+      },
+      {
+       "fa": "نشناختیم",
+       "tr": "nashenākhtim",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we didn’t know (a person)",
+       "audio": "audio/tts/04112fed5a5b.mp3"
+      },
+      {
+       "fa": "نشناختین",
+       "tr": "nashenākhtin",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) didn’t know (a person)",
+       "w": "نشناختید",
+       "wtr": "nashenākhtid",
+       "audio": "audio/tts/6c9740862ab9.mp3"
+      },
+      {
+       "fa": "نشناختن",
+       "tr": "nashenākhtan",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shenākht"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they didn’t know (a person)",
+       "w": "نشناختند",
+       "wtr": "nashenākhtand",
+       "audio": "audio/tts/1be532f4e263.mp3"
+      }
+     ],
+     "subjunctive": [
+      {
+       "fa": "بشناسم",
+       "tr": "beshnāsam",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I know (a person)",
+       "w": "بشناسم",
+       "wtr": "beshenāsam",
+       "audio": "audio/tts/9210e51e5739.mp3"
+      },
+      {
+       "fa": "بشناسی",
+       "tr": "beshnāsi",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you know (a person)",
+       "w": "بشناسی",
+       "wtr": "beshenāsi",
+       "audio": "audio/tts/48b3c6825bcf.mp3"
+      },
+      {
+       "fa": "بشناسه",
+       "tr": "beshnāse",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she know (a person)",
+       "w": "بشناسد",
+       "wtr": "beshenāsad",
+       "audio": "audio/tts/1a063c8f5e55.mp3"
+      },
+      {
+       "fa": "بشناسیم",
+       "tr": "beshnāsim",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we know (a person)",
+       "w": "بشناسیم",
+       "wtr": "beshenāsim",
+       "audio": "audio/tts/6950c892c43c.mp3"
+      },
+      {
+       "fa": "بشناسین",
+       "tr": "beshnāsin",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) know (a person)",
+       "w": "بشناسید",
+       "wtr": "beshenāsid",
+       "audio": "audio/tts/bae135a6f452.mp3"
+      },
+      {
+       "fa": "بشناسن",
+       "tr": "beshnāsan",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they know (a person)",
+       "w": "بشناسند",
+       "wtr": "beshenāsand",
+       "audio": "audio/tts/32d5143955ce.mp3"
+      }
+     ],
+     "neg_subjunctive": [
+      {
+       "fa": "نشناسم",
+       "tr": "nashnāsam",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I don’t know (a person)",
+       "w": "نشناسم",
+       "wtr": "nashenāsam",
+       "audio": "audio/tts/d5087c3e9e0e.mp3"
+      },
+      {
+       "fa": "نشناسی",
+       "tr": "nashnāsi",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you don’t know (a person)",
+       "w": "نشناسی",
+       "wtr": "nashenāsi",
+       "audio": "audio/tts/52e89dc00687.mp3"
+      },
+      {
+       "fa": "نشناسه",
+       "tr": "nashnāse",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she not know (a person)",
+       "w": "نشناسد",
+       "wtr": "nashenāsad",
+       "audio": "audio/tts/a2ecd480a9aa.mp3"
+      },
+      {
+       "fa": "نشناسیم",
+       "tr": "nashnāsim",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we don’t know (a person)",
+       "w": "نشناسیم",
+       "wtr": "nashenāsim",
+       "audio": "audio/tts/fd61ef5d2f69.mp3"
+      },
+      {
+       "fa": "نشناسین",
+       "tr": "nashnāsin",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) don’t know (a person)",
+       "w": "نشناسید",
+       "wtr": "nashenāsid",
+       "audio": "audio/tts/9704f6e9bd06.mp3"
+      },
+      {
+       "fa": "نشناسن",
+       "tr": "nashnāsan",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "shnās"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they don’t know (a person)",
+       "w": "نشناسند",
+       "wtr": "nashenāsand",
+       "audio": "audio/tts/2b438ccaebe9.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "khandidan": {
+   "inf": {
+    "fa": "خندیدن",
+    "tr": "khandidan",
+    "en": "to laugh",
+    "audio": "audio/tts/d7ebf7834f88.mp3"
+   },
+   "stems": {
+    "past": "khandid-",
+    "present": "khand-"
+   },
+   "irregular": false,
+   "story": "Laugh. Regular from end to end. The noun is khande, a laugh, and labkhand (lab, lip + khand) is a smile: a laugh that stops at the lips. Bekhand! is what you say when you’re holding the camera, and nakhand! is what you whisper when you’re gossiping.",
+   "variants": [
+    {
+     "id": "khandidan",
+     "label": {
+      "fa": "خندیدن",
+      "tr": "khandidan",
+      "en": "to laugh",
+      "audio": "audio/tts/470803efd930.mp3"
+     },
+     "present": [
+      {
+       "fa": "می‌خندم",
+       "tr": "mikhandam",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I laugh",
+       "audio": "audio/tts/774f24158427.mp3"
+      },
+      {
+       "fa": "می‌خندی",
+       "tr": "mikhandi",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you laugh",
+       "audio": "audio/tts/d71c24b72706.mp3"
+      },
+      {
+       "fa": "می‌خنده",
+       "tr": "mikhande",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "he/she laughs",
+       "w": "می‌خندد",
+       "wtr": "mikhandad",
+       "audio": "audio/tts/ec322ccc3a50.mp3"
+      },
+      {
+       "fa": "می‌خندیم",
+       "tr": "mikhandim",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we laugh",
+       "audio": "audio/tts/3109f9457042.mp3"
+      },
+      {
+       "fa": "می‌خندین",
+       "tr": "mikhandin",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) laugh",
+       "w": "می‌خندید",
+       "wtr": "mikhandid",
+       "audio": "audio/tts/ae06d8717e81.mp3"
+      },
+      {
+       "fa": "می‌خندن",
+       "tr": "mikhandan",
+       "trp": [
+        [
+         "p",
+         "mi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they laugh",
+       "w": "می‌خندند",
+       "wtr": "mikhandand",
+       "audio": "audio/tts/5282c4646357.mp3"
+      }
+     ],
+     "past": [
+      {
+       "fa": "خندیدم",
+       "tr": "khandidam",
+       "trp": [
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I laughed",
+       "audio": "audio/tts/d66b35c4f8d4.mp3"
+      },
+      {
+       "fa": "خندیدی",
+       "tr": "khandidi",
+       "trp": [
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you laughed",
+       "audio": "audio/tts/7979d625624b.mp3"
+      },
+      {
+       "fa": "خندید",
+       "tr": "khandid",
+       "trp": [
+        [
+         "s",
+         "khandid"
+        ]
+       ],
+       "en": "he/she laughed",
+       "audio": "audio/tts/ff4aa1b39e36.mp3"
+      },
+      {
+       "fa": "خندیدیم",
+       "tr": "khandidim",
+       "trp": [
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we laughed",
+       "audio": "audio/tts/c2708a627dd2.mp3"
+      },
+      {
+       "fa": "خندیدین",
+       "tr": "khandidin",
+       "trp": [
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) laughed",
+       "w": "خندیدید",
+       "wtr": "khandidid",
+       "audio": "audio/tts/30ecf4646308.mp3"
+      },
+      {
+       "fa": "خندیدن",
+       "tr": "khandidan",
+       "trp": [
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they laughed",
+       "w": "خندیدند",
+       "wtr": "khandidand",
+       "audio": "audio/tts/470803efd930.mp3"
+      }
+     ],
+     "imperative": [
+      {
+       "fa": "بخند",
+       "tr": "bekhand",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "khand"
+        ]
+       ],
+       "en": "laugh!",
+       "audio": "audio/tts/c0a6343b45de.mp3"
+      },
+      {
+       "fa": "بخندین",
+       "tr": "bekhandin",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "laugh! (polite, or to more than one)",
+       "w": "بخندید",
+       "wtr": "bekhandid",
+       "audio": "audio/tts/e3b8ebb3d68f.mp3"
+      },
+      {
+       "fa": "نخند",
+       "tr": "nakhand",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khand"
+        ]
+       ],
+       "en": "don’t laugh!",
+       "audio": "audio/tts/34dd4e0aaa5a.mp3"
+      },
+      {
+       "fa": "نخندین",
+       "tr": "nakhandin",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "don’t laugh! (polite, or to more than one)",
+       "w": "نخندید",
+       "wtr": "nakhandid",
+       "audio": "audio/tts/f28ce06b47b8.mp3"
+      }
+     ],
+     "neg_present": [
+      {
+       "fa": "نمی‌خندم",
+       "tr": "nemikhandam",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I don’t laugh",
+       "audio": "audio/tts/8d7c45d1d47f.mp3"
+      },
+      {
+       "fa": "نمی‌خندی",
+       "tr": "nemikhandi",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you don’t laugh",
+       "audio": "audio/tts/20edd2337b4d.mp3"
+      },
+      {
+       "fa": "نمی‌خنده",
+       "tr": "nemikhande",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "he/she doesn’t laugh",
+       "w": "نمی‌خندد",
+       "wtr": "nemikhandad",
+       "audio": "audio/tts/7ab91a27dd94.mp3"
+      },
+      {
+       "fa": "نمی‌خندیم",
+       "tr": "nemikhandim",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we don’t laugh",
+       "audio": "audio/tts/83f97fed71ca.mp3"
+      },
+      {
+       "fa": "نمی‌خندین",
+       "tr": "nemikhandin",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) don’t laugh",
+       "w": "نمی‌خندید",
+       "wtr": "nemikhandid",
+       "audio": "audio/tts/e7949e116e37.mp3"
+      },
+      {
+       "fa": "نمی‌خندن",
+       "tr": "nemikhandan",
+       "trp": [
+        [
+         "p",
+         "nemi"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they don’t laugh",
+       "w": "نمی‌خندند",
+       "wtr": "nemikhandand",
+       "audio": "audio/tts/c3aef57743e2.mp3"
+      }
+     ],
+     "neg_past": [
+      {
+       "fa": "نخندیدم",
+       "tr": "nakhandidam",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "I didn’t laugh",
+       "audio": "audio/tts/32ed71efbdf2.mp3"
+      },
+      {
+       "fa": "نخندیدی",
+       "tr": "nakhandidi",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "you didn’t laugh",
+       "audio": "audio/tts/7d87204e90d4.mp3"
+      },
+      {
+       "fa": "نخندید",
+       "tr": "nakhandid",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khandid"
+        ]
+       ],
+       "en": "he/she didn’t laugh",
+       "audio": "audio/tts/83681acd3f63.mp3"
+      },
+      {
+       "fa": "نخندیدیم",
+       "tr": "nakhandidim",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "we didn’t laugh",
+       "audio": "audio/tts/1114712963dd.mp3"
+      },
+      {
+       "fa": "نخندیدین",
+       "tr": "nakhandidin",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "you (polite/plural) didn’t laugh",
+       "w": "نخندیدید",
+       "wtr": "nakhandidid",
+       "audio": "audio/tts/31ebfde8a92a.mp3"
+      },
+      {
+       "fa": "نخندیدن",
+       "tr": "nakhandidan",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khandid"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "they didn’t laugh",
+       "w": "نخندیدند",
+       "wtr": "nakhandidand",
+       "audio": "audio/tts/fa973aa3be32.mp3"
+      }
+     ],
+     "subjunctive": [
+      {
+       "fa": "بخندم",
+       "tr": "bekhandam",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I laugh",
+       "audio": "audio/tts/18275daa39f6.mp3"
+      },
+      {
+       "fa": "بخندی",
+       "tr": "bekhandi",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you laugh",
+       "audio": "audio/tts/2a486204da81.mp3"
+      },
+      {
+       "fa": "بخنده",
+       "tr": "bekhande",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she laugh",
+       "w": "بخندد",
+       "wtr": "bekhandad",
+       "audio": "audio/tts/53c8213472b1.mp3"
+      },
+      {
+       "fa": "بخندیم",
+       "tr": "bekhandim",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we laugh",
+       "audio": "audio/tts/9bbb28706a4e.mp3"
+      },
+      {
+       "fa": "بخندین",
+       "tr": "bekhandin",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) laugh",
+       "w": "بخندید",
+       "wtr": "bekhandid",
+       "audio": "audio/tts/73fd6273fe86.mp3"
+      },
+      {
+       "fa": "بخندن",
+       "tr": "bekhandan",
+       "trp": [
+        [
+         "p",
+         "be"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they laugh",
+       "w": "بخندند",
+       "wtr": "bekhandand",
+       "audio": "audio/tts/50df49561979.mp3"
+      }
+     ],
+     "neg_subjunctive": [
+      {
+       "fa": "نخندم",
+       "tr": "nakhandam",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "am"
+        ]
+       ],
+       "en": "(that) I don’t laugh",
+       "audio": "audio/tts/066c65b1db60.mp3"
+      },
+      {
+       "fa": "نخندی",
+       "tr": "nakhandi",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "i"
+        ]
+       ],
+       "en": "(that) you don’t laugh",
+       "audio": "audio/tts/741a54a3e829.mp3"
+      },
+      {
+       "fa": "نخنده",
+       "tr": "nakhande",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "e"
+        ]
+       ],
+       "en": "(that) he/she not laugh",
+       "w": "نخندد",
+       "wtr": "nakhandad",
+       "audio": "audio/tts/eac413969e1d.mp3"
+      },
+      {
+       "fa": "نخندیم",
+       "tr": "nakhandim",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "im"
+        ]
+       ],
+       "en": "(that) we don’t laugh",
+       "audio": "audio/tts/2a94f37beba3.mp3"
+      },
+      {
+       "fa": "نخندین",
+       "tr": "nakhandin",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "in"
+        ]
+       ],
+       "en": "(that) you (polite/plural) don’t laugh",
+       "w": "نخندید",
+       "wtr": "nakhandid",
+       "audio": "audio/tts/67123c656663.mp3"
+      },
+      {
+       "fa": "نخندن",
+       "tr": "nakhandan",
+       "trp": [
+        [
+         "p",
+         "na"
+        ],
+        [
+         "s",
+         "khand"
+        ],
+        [
+         "e",
+         "an"
+        ]
+       ],
+       "en": "(that) they don’t laugh",
+       "w": "نخندند",
+       "wtr": "nakhandand",
+       "audio": "audio/tts/bf04283222ef.mp3"
       }
      ]
     }

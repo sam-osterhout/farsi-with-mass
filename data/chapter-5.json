@@ -1,0 +1,5100 @@
+{
+ "number": 5,
+ "season": 1,
+ "week": "2026-12-14",
+ "title": {
+  "fa": "عکسای خانواده",
+  "tr": "aksā-ye khānevāde",
+  "en": "Family photos",
+  "w": "عکس‌های خانواده",
+  "wtr": "akshā-ye khānevāde",
+  "audio": "audio/tts/2b4901820387.mp3"
+ },
+ "description": "Whose mother, whose eyes, whose pomegranate. Possession both ways, dāshtan in every tense, a new story, and your first unscripted minutes of Farsi.",
+ "objectives": [
+  "Say who’s who in any family photo, and put my, your, his, our, and their on any noun.",
+  "Use dāshtan (have) in the present, past, and subjunctive, and say whose something is with māl-e.",
+  "Conjugate two new verbs (know a person, laugh) and take pictures and draw fāls with gereftan.",
+  "Hear one owner from another at Mass’s speed, tell “of” from “and,” and clap the rhythm of Hafez.",
+  "Read words and phrases with no vowels and no ezafe showing.",
+  "Talk for a full minute about your family with no script."
+ ],
+ "letters": [],
+ "words": [
+  {
+   "id": 1072,
+   "isNew": true,
+   "fa": "آلبوم",
+   "tr": "ālbom",
+   "en": "photo album",
+   "audio": "audio/tts/a03d191358b6.mp3",
+   "root": "From French album, like so much of early photography in Iran. Nāser al-Din Shah, the fourth Qajar king, got so hooked on the camera that he took pictures and captioned them himself.",
+   "example": {
+    "fa": "آلبومو بیار!",
+    "tr": "ālbomo biyār!",
+    "en": "Bring the album!",
+    "audio": "audio/tts/c50f365f6b24.mp3"
+   }
+  },
+  {
+   "id": 1073,
+   "isNew": true,
+   "fa": "عروسی",
+   "tr": "arusi",
+   "en": "wedding",
+   "audio": "audio/tts/1792ce2a5036.mp3",
+   "root": "arus (bride) + -i: the bride thing. The groom, dāmād, doesn’t get a mention. Dāmād also means son-in-law: that’s you.",
+   "example": {
+    "fa": "عروسیِ ما خیلی خوش گذشت.",
+    "tr": "arusi-ye mā kheyli khosh gozasht.",
+    "en": "Our wedding was a great time.",
+    "audio": "audio/tts/bcf9f262d76f.mp3"
+   }
+  },
+  {
+   "id": 1074,
+   "isNew": true,
+   "fa": "وسط",
+   "tr": "vasat",
+   "en": "the middle; in the middle",
+   "audio": "audio/tts/3664dd0e9732.mp3",
+   "example": {
+    "fa": "من اون وسطم.",
+    "tr": "man un vasatam.",
+    "en": "I’m there in the middle.",
+    "audio": "audio/tts/c0ba50d40dc7.mp3"
+   }
+  },
+  {
+   "id": 1075,
+   "isNew": true,
+   "fa": "یادش بخیر",
+   "tr": "yādesh bekheyr",
+   "en": "those were the days",
+   "audio": "audio/tts/6312d0542b9f.mp3",
+   "root": "yād (memory) + -esh (its) + bekheyr (in goodness): may its memory be good. The same bekheyr as in sobh bekheyr. Say it with a sigh, over any old photo.",
+   "example": {
+    "fa": "یادش بخیر، چه جشنی بود!",
+    "tr": "yādesh bekheyr, che jashni bud!",
+    "en": "Those were the days. What a party!",
+    "audio": "audio/tts/516b4d8ff8b1.mp3"
+   }
+  },
+  {
+   "id": 1076,
+   "isNew": true,
+   "fa": "مالِ",
+   "tr": "māl-e",
+   "en": "belonging to; (someone’s) own",
+   "audio": "audio/tts/3d5647f7607a.mp3",
+   "root": "māl (property) + the ezafe. Māl-e man, “property of me,” is the way to say “mine.” It never stands alone: it always needs an owner after it.",
+   "example": {
+    "fa": "این مالِ منه.",
+    "tr": "in māl-e mane.",
+    "en": "This is mine.",
+    "audio": "audio/tts/f6d83e67f5b4.mp3"
+   }
+  },
+  {
+   "id": 1077,
+   "isNew": true,
+   "fa": "انار",
+   "tr": "anār",
+   "en": "pomegranate",
+   "audio": "audio/tts/dde93b8a7dd3.mp3",
+   "root": "The red heart of the Yalda table, native to Iran. You’ve had the word since Mango, inside robb-e anār, pomegranate paste.",
+   "example": {
+    "fa": "انار دوست داری؟",
+    "tr": "anār dust dāri?",
+    "en": "Do you like pomegranate?",
+    "audio": "audio/tts/e9587e29fc2c.mp3"
+   }
+  },
+  {
+   "id": 1078,
+   "isNew": true,
+   "fa": "هندونه",
+   "tr": "hendune",
+   "en": "watermelon",
+   "w": "هندوانه",
+   "wtr": "hendevāne",
+   "audio": "audio/tts/900d12779449.mp3",
+   "root": "From Hend, India: the Indian fruit. One slice on Yalda night is supposed to protect you from the heat of next summer.",
+   "example": {
+    "fa": "هندونه شیرینه.",
+    "tr": "hendune shirine.",
+    "en": "The watermelon is sweet.",
+    "audio": "audio/tts/bf61c670a2d0.mp3"
+   }
+  },
+  {
+   "id": 1079,
+   "isNew": true,
+   "fa": "آجیل",
+   "tr": "ājil",
+   "en": "mixed nuts and dried fruit",
+   "audio": "audio/tts/b38c77eb2b2c.mp3",
+   "example": {
+    "fa": "یه کم آجیل بخور.",
+    "tr": "ye kam ājil bokhor.",
+    "en": "Have some nuts.",
+    "audio": "audio/tts/3cc3e6fd6e45.mp3"
+   }
+  },
+  {
+   "id": 1080,
+   "isNew": true,
+   "fa": "چشم",
+   "tr": "cheshm",
+   "en": "eye",
+   "audio": "audio/tts/39f909d1ee76.mp3",
+   "root": "Written chashm, said cheshm. Said the old way, chashm! is also an answer: “on my eye,” meaning yes, right away. It’s what a polite child says, or a wise husband.",
+   "example": {
+    "fa": "چشماش قهوه‌ایه.",
+    "tr": "cheshmāsh ghahve’ie.",
+    "en": "Her eyes are brown.",
+    "audio": "audio/tts/409da66184b0.mp3"
+   }
+  },
+  {
+   "id": 1081,
+   "isNew": true,
+   "fa": "مو",
+   "tr": "mu",
+   "en": "hair",
+   "audio": "audio/tts/b9d6b8212894.mp3",
+   "example": {
+    "fa": "موهات قشنگه.",
+    "tr": "muhāt ghashange.",
+    "en": "Your hair is pretty.",
+    "audio": "audio/tts/6e0974d06f20.mp3"
+   }
+  },
+  {
+   "id": 1082,
+   "isNew": true,
+   "fa": "بچگی",
+   "tr": "bachchegi",
+   "en": "childhood",
+   "audio": "audio/tts/91fa9266a48c.mp3",
+   "root": "bachche (child) + -gi (-ness). The g isn’t decoration; it’s a letter that died a thousand years ago and comes back only here. The story is on Day 5.",
+   "example": {
+    "fa": "این عکسِ بچگیِ منه.",
+    "tr": "in aks-e bachchegi-ye mane.",
+    "en": "This is a picture of me as a kid.",
+    "audio": "audio/tts/c4f84081842b.mp3"
+   }
+  },
+  {
+   "id": 1083,
+   "isNew": true,
+   "fa": "مثلِ",
+   "tr": "mesl-e",
+   "en": "like, the same as",
+   "audio": "audio/tts/c2015d61e561.mp3",
+   "root": "From Arabic mesl (likeness). Masalan (for example), which you know, is its cousin: “by way of likeness.”",
+   "example": {
+    "fa": "مثلِ بابات حرف می‌زنی.",
+    "tr": "mesl-e bābāt harf mizani.",
+    "en": "You talk like your dad.",
+    "audio": "audio/tts/730eec013121.mp3"
+   }
+  },
+  {
+   "id": 1084,
+   "isNew": true,
+   "fa": "قربونش برم",
+   "tr": "ghorbunesh beram",
+   "en": "I adore her / him; (over a cute baby) I could eat her up",
+   "w": "قربانش بروم",
+   "wtr": "ghorbānash beravam",
+   "audio": "audio/tts/de6d9c26abe6.mp3",
+   "root": "ghorbun (sacrifice) + -esh (her) + beram (that I go): may I go be her sacrifice. It’s your Chapter 4 subjunctive, making a wish. To Mass, in person, it’s ghorbunet beram.",
+   "example": {
+    "fa": "ببینش! قربونش برم!",
+    "tr": "bebinesh! ghorbunesh beram!",
+    "en": "Look at her! I could eat her up!",
+    "audio": "audio/tts/056ad3de38e9.mp3"
+   }
+  },
+  {
+   "id": 1085,
+   "isNew": true,
+   "fa": "فال",
+   "tr": "fāl",
+   "en": "a fortune, an omen",
+   "audio": "audio/tts/19357df3f383.mp3",
+   "root": "An omen, a sign. You “take” one: fāl gereftan. Fāl-e Hafez is a page of poems; fāl-e ghahve is the coffee grounds at the bottom of your cup.",
+   "example": {
+    "fa": "فالت خوب بود!",
+    "tr": "fālet khub bud!",
+    "en": "Your fāl was a good one!",
+    "audio": "audio/tts/a897538464b7.mp3"
+   }
+  },
+  {
+   "id": 1086,
+   "isNew": true,
+   "fa": "نیت",
+   "tr": "niyyat",
+   "en": "a silent wish; an intention",
+   "audio": "audio/tts/fd1548f02bcc.mp3",
+   "root": "From Arabic. Niyyat kon! is the first step of every fāl: hold one wish in your head, and keep it to yourself.",
+   "example": {
+    "fa": "اول نیت کن!",
+    "tr": "avval niyyat kon!",
+    "en": "First make a wish!",
+    "audio": "audio/tts/43afb94ede80.mp3"
+   }
+  },
+  {
+   "id": 1087,
+   "isNew": true,
+   "fa": "مادرزن",
+   "tr": "mādarzan",
+   "en": "mother-in-law (your wife’s mother)",
+   "audio": "audio/tts/89500f625a3a.mp3",
+   "root": "mādar (mother) + zan (wife, woman). No ezafe: the two words have fused into one. Persian does this with the whole family: pedarzan, khāharzan, barādarzan.",
+   "example": {
+    "fa": "مادرزنم ایرانیه.",
+    "tr": "mādarzanam irānie.",
+    "en": "My mother-in-law is Iranian.",
+    "audio": "audio/tts/09b6c4b7cf0c.mp3"
+   }
+  },
+  {
+   "id": 1088,
+   "isNew": true,
+   "fa": "مادرشوهر",
+   "tr": "mādarshohar",
+   "en": "mother-in-law (your husband’s mother)",
+   "audio": "audio/tts/609d729f0087.mp3",
+   "root": "mādar + shohar (husband). Where English has one mother-in-law, Persian has two, and half of all Iranian television is about this one.",
+   "example": {
+    "fa": "مادرشوهرت زنگ زد.",
+    "tr": "mādarshoharet zang zad.",
+    "en": "Your mother-in-law called.",
+    "audio": "audio/tts/5738c7cd28b2.mp3"
+   }
+  },
+  {
+   "id": 283,
+   "isNew": false,
+   "fa": "عکس",
+   "tr": "aks",
+   "en": "picture, photo",
+   "audio": "audio/tts/7edc162cf911.mp3"
+  },
+  {
+   "id": 297,
+   "isNew": false,
+   "fa": "خاله",
+   "tr": "khāle",
+   "en": "aunt (mother’s sister)",
+   "audio": "audio/tts/d90447a23f6f.mp3"
+  },
+  {
+   "id": 312,
+   "isNew": false,
+   "fa": "عمو",
+   "tr": "amu",
+   "en": "uncle (father’s brother)",
+   "audio": "audio/tts/b592877c3127.mp3"
+  },
+  {
+   "id": 299,
+   "isNew": false,
+   "fa": "خانواده",
+   "tr": "khānevāde",
+   "en": "family",
+   "audio": "audio/tts/4ce3e1606e0e.mp3"
+  },
+  {
+   "id": 334,
+   "isNew": false,
+   "fa": "بچه",
+   "tr": "bachche",
+   "en": "child",
+   "audio": "audio/tts/9b057413c2db.mp3"
+  },
+  {
+   "id": 319,
+   "isNew": false,
+   "fa": "دختر",
+   "tr": "dokhtar",
+   "en": "daughter; girl",
+   "audio": "audio/tts/3b9e0fce77f9.mp3"
+  },
+  {
+   "id": 317,
+   "isNew": false,
+   "fa": "پسر",
+   "tr": "pesar",
+   "en": "son; boy",
+   "audio": "audio/tts/8468f6081cd6.mp3"
+  },
+  {
+   "id": 714,
+   "isNew": false,
+   "fa": "دوربین",
+   "tr": "durbin",
+   "en": "camera; binoculars",
+   "audio": "audio/tts/d4719f0d9be3.mp3"
+  },
+  {
+   "id": 364,
+   "isNew": false,
+   "fa": "پنجره",
+   "tr": "panjere",
+   "en": "window",
+   "audio": "audio/tts/a5747cb29399.mp3"
+  },
+  {
+   "id": 482,
+   "isNew": false,
+   "fa": "مهمون",
+   "tr": "mehmun",
+   "en": "guest",
+   "w": "مهمان",
+   "wtr": "mehmān",
+   "audio": "audio/tts/03ff49d825dc.mp3"
+  },
+  {
+   "id": 313,
+   "isNew": false,
+   "fa": "مهربون",
+   "tr": "mehrabun",
+   "en": "kind",
+   "w": "مهربان",
+   "wtr": "mehrabān",
+   "audio": "audio/tts/758dcd3a837d.mp3"
+  },
+  {
+   "id": 751,
+   "isNew": false,
+   "fa": "دنیا",
+   "tr": "donyā",
+   "en": "world",
+   "audio": "audio/tts/eb06d5010471.mp3"
+  },
+  {
+   "id": 306,
+   "isNew": false,
+   "fa": "مادربزرگ",
+   "tr": "mādarbozorg",
+   "en": "grandmother",
+   "audio": "audio/tts/d657ad478a41.mp3"
+  }
+ ],
+ "days": [
+  {
+   "number": 1,
+   "title": {
+    "fa": "این کیه؟",
+    "tr": "in kie?",
+    "en": "Who’s this?",
+    "audio": "audio/tts/ba150b8a6190.mp3"
+   },
+   "subtitle": "My, your, his, ours: the endings that own things",
+   "objective": "Say who’s who in a photo, put my, your, and his on any noun, read words with no vowels showing, and speak for 30 seconds with no script.",
+   "newWordIds": [
+    1072,
+    1073,
+    1074,
+    1075
+   ],
+   "reviewWordIds": [
+    283,
+    297,
+    312,
+    299
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "New chapter. Old words first."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_399434b1a957.mp3",
+     "instruction": "Sam has found the wedding album. Play it twice before you look. The English is hidden: tap a line to reveal it.",
+     "lines": [
+      {
+       "fa": "آلبومِ عروسیمونو پیدا کردم!",
+       "tr": "ālbom-e arusimuno peydā kardam!",
+       "en": "I found our wedding album!",
+       "audio": "audio/tts/0f7bd2fd7348.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "وای، یادش بخیر! بذار ببینم.",
+       "tr": "vāy, yādesh bekheyr! bezār bebinam.",
+       "en": "Oh, those were the days! Let me see.",
+       "audio": "audio/tts/044b67a3ea78.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "این کیه؟ این آقا، وسط.",
+       "tr": "in kie? in āghā, vasat.",
+       "en": "Who’s this? This man, in the middle.",
+       "audio": "audio/tts/003b65a84e7a.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "عموی توئه! یادت رفت؟",
+       "tr": "amu-ye to-e! yādet raft?",
+       "en": "He’s your uncle! Did you forget?",
+       "audio": "audio/tts/792ceda7c86a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "راست می‌گی! پس این خانوم کیه؟",
+       "tr": "rāst migi! pas in khānum kie?",
+       "en": "You’re right! Then who’s this lady?",
+       "audio": "audio/tts/f078ff4fa0e8.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "خاله‌مه! خیلی رقصید!",
+       "tr": "khālame! kheyli raghsid!",
+       "en": "That’s my aunt! She danced so much!",
+       "audio": "audio/tts/7e3924d302aa.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "مامانم کجاست؟",
+       "tr": "māmānam kojāst?",
+       "en": "Where’s my mom?",
+       "audio": "audio/tts/7ebc2ec62bf6.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "مامانت داره عکس می‌گیره!",
+       "tr": "māmānet dāre aks migire!",
+       "en": "Your mom’s taking the picture!",
+       "audio": "audio/tts/3a77ae1550b1.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 3,
+     "instruction": "Four words for turning pages and sighing."
+    },
+    {
+     "type": "possess",
+     "title": "Word lab: my, your, his",
+     "minutes": 8,
+     "intro": "<b>Two ways to own something.</b> The long way is the <b>ezafe</b>, the little -e from Chapter 3: thing + -e + owner. <b>māmān-e man</b> is “the mom of me.” The short way is an <b>ending</b> on the thing itself: <b>māmānam</b>, my mom.<br><br>The first ending, <b>-am</b>, looks just like the one on your verbs. The rest are their own set: <b>-et</b>, <b>-esh</b>, <b>-emun</b>, <b>-etun</b>, <b>-eshun</b>. You’ve been using them since Chapter 1: hāl<b>et</b> chetore? (how is <i>your</i> state?), ākhar<b>esh</b> (the end of <i>it</i>), lebās<b>et</b> ghashange.<br><br>Which way do people choose? The ending, nearly always. The long way is for a named owner (māmān-e Sām) or for pointing a finger: māmān-e <i>man</i>, not yours.<br><br>What changes is only the join, and that depends on how the word ends: a consonant (māmān), a long vowel (bābā), or the final -e (khune).",
+     "nouns": [
+      {
+       "label": {
+        "fa": "مامان",
+        "tr": "māmān",
+        "en": "mom",
+        "audio": "audio/tts/0c53b1175ed4.mp3"
+       },
+       "note": "Ends in a consonant: the ending goes straight on. Most words work this way.",
+       "short": [
+        {
+         "fa": "مامانم",
+         "tr": "māmānam",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "am"
+          ]
+         ],
+         "en": "my mom",
+         "audio": "audio/tts/c87de120639f.mp3"
+        },
+        {
+         "fa": "مامانت",
+         "tr": "māmānet",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "et"
+          ]
+         ],
+         "en": "your mom",
+         "w": "مامانت",
+         "wtr": "māmānat",
+         "audio": "audio/tts/969515faf4a6.mp3"
+        },
+        {
+         "fa": "مامانش",
+         "tr": "māmānesh",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "esh"
+          ]
+         ],
+         "en": "his / her mom",
+         "w": "مامانش",
+         "wtr": "māmānash",
+         "audio": "audio/tts/0abfc51b0909.mp3"
+        },
+        {
+         "fa": "مامانمون",
+         "tr": "māmānemun",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "emun"
+          ]
+         ],
+         "en": "our mom",
+         "w": "مامانمان",
+         "wtr": "māmānemān",
+         "audio": "audio/tts/6ce9474ad739.mp3"
+        },
+        {
+         "fa": "مامانتون",
+         "tr": "māmānetun",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "etun"
+          ]
+         ],
+         "en": "your (polite/plural) mom",
+         "w": "مامانتان",
+         "wtr": "māmānetān",
+         "audio": "audio/tts/3a1bd9b3da0c.mp3"
+        },
+        {
+         "fa": "مامانشون",
+         "tr": "māmāneshun",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "eshun"
+          ]
+         ],
+         "en": "their mom",
+         "w": "مامانشان",
+         "wtr": "māmāneshān",
+         "audio": "audio/tts/230fd5d6c1f1.mp3"
+        }
+       ],
+       "long": [
+        {
+         "fa": "مامانِ من",
+         "tr": "māmān-e man",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "-e"
+          ],
+          [
+           "s",
+           " man"
+          ]
+         ],
+         "en": "my mom",
+         "audio": "audio/tts/0eb7fcb13c7c.mp3"
+        },
+        {
+         "fa": "مامانِ تو",
+         "tr": "māmān-e to",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "-e"
+          ],
+          [
+           "s",
+           " to"
+          ]
+         ],
+         "en": "your mom",
+         "audio": "audio/tts/bc5ad9eb6f9c.mp3"
+        },
+        {
+         "fa": "مامانِ اون",
+         "tr": "māmān-e un",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "-e"
+          ],
+          [
+           "s",
+           " un"
+          ]
+         ],
+         "en": "his / her mom",
+         "audio": "audio/tts/79be49c39478.mp3"
+        },
+        {
+         "fa": "مامانِ ما",
+         "tr": "māmān-e mā",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "-e"
+          ],
+          [
+           "s",
+           " mā"
+          ]
+         ],
+         "en": "our mom",
+         "audio": "audio/tts/3a0ad93a7825.mp3"
+        },
+        {
+         "fa": "مامانِ شما",
+         "tr": "māmān-e shomā",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "-e"
+          ],
+          [
+           "s",
+           " shomā"
+          ]
+         ],
+         "en": "your (polite/plural) mom",
+         "audio": "audio/tts/1d3d13b0a8ca.mp3"
+        },
+        {
+         "fa": "مامانِ اونا",
+         "tr": "māmān-e unā",
+         "trp": [
+          [
+           "s",
+           "māmān"
+          ],
+          [
+           "e",
+           "-e"
+          ],
+          [
+           "s",
+           " unā"
+          ]
+         ],
+         "en": "their mom",
+         "audio": "audio/tts/92a96a25ac40.mp3"
+        }
+       ]
+      },
+      {
+       "label": {
+        "fa": "بابا",
+        "tr": "bābā",
+        "en": "dad",
+        "audio": "audio/tts/c72477473ad8.mp3"
+       },
+       "note": "Ends in a long ā: the ending loses its own vowel. Every plural in -ā does the same: aksām (my photos), bachchehāmun (our kids).",
+       "short": [
+        {
+         "fa": "بابام",
+         "tr": "bābām",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "m"
+          ]
+         ],
+         "en": "my dad",
+         "w": "بابایم",
+         "wtr": "bābāyam",
+         "audio": "audio/tts/f9e6a3596817.mp3"
+        },
+        {
+         "fa": "بابات",
+         "tr": "bābāt",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "t"
+          ]
+         ],
+         "en": "your dad",
+         "w": "بابایت",
+         "wtr": "bābāyat",
+         "audio": "audio/tts/b74ac4320de9.mp3"
+        },
+        {
+         "fa": "باباش",
+         "tr": "bābāsh",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "sh"
+          ]
+         ],
+         "en": "his / her dad",
+         "w": "بابایش",
+         "wtr": "bābāyash",
+         "audio": "audio/tts/58de0d419700.mp3"
+        },
+        {
+         "fa": "بابامون",
+         "tr": "bābāmun",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "mun"
+          ]
+         ],
+         "en": "our dad",
+         "w": "بابایمان",
+         "wtr": "bābāyemān",
+         "audio": "audio/tts/d0e3888bf2e4.mp3"
+        },
+        {
+         "fa": "باباتون",
+         "tr": "bābātun",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "tun"
+          ]
+         ],
+         "en": "your (polite/plural) dad",
+         "w": "بابایتان",
+         "wtr": "bābāyetān",
+         "audio": "audio/tts/a69bc26c97eb.mp3"
+        },
+        {
+         "fa": "باباشون",
+         "tr": "bābāshun",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "shun"
+          ]
+         ],
+         "en": "their dad",
+         "w": "بابایشان",
+         "wtr": "bābāyeshān",
+         "audio": "audio/tts/1c75d6a88d7d.mp3"
+        }
+       ],
+       "long": [
+        {
+         "fa": "بابای من",
+         "tr": "bābā-ye man",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " man"
+          ]
+         ],
+         "en": "my dad",
+         "audio": "audio/tts/af761cb68ffd.mp3"
+        },
+        {
+         "fa": "بابای تو",
+         "tr": "bābā-ye to",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " to"
+          ]
+         ],
+         "en": "your dad",
+         "audio": "audio/tts/374bb470e3f5.mp3"
+        },
+        {
+         "fa": "بابای اون",
+         "tr": "bābā-ye un",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " un"
+          ]
+         ],
+         "en": "his / her dad",
+         "audio": "audio/tts/40f336571a35.mp3"
+        },
+        {
+         "fa": "بابای ما",
+         "tr": "bābā-ye mā",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " mā"
+          ]
+         ],
+         "en": "our dad",
+         "audio": "audio/tts/c127c7dbfb02.mp3"
+        },
+        {
+         "fa": "بابای شما",
+         "tr": "bābā-ye shomā",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " shomā"
+          ]
+         ],
+         "en": "your (polite/plural) dad",
+         "audio": "audio/tts/5f14f168b8f3.mp3"
+        },
+        {
+         "fa": "بابای اونا",
+         "tr": "bābā-ye unā",
+         "trp": [
+          [
+           "s",
+           "bābā"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " unā"
+          ]
+         ],
+         "en": "their dad",
+         "audio": "audio/tts/0cd566ac92f7.mp3"
+        }
+       ]
+      },
+      {
+       "label": {
+        "fa": "خونه",
+        "tr": "khune",
+        "en": "house",
+        "audio": "audio/tts/61921de82bc4.mp3"
+       },
+       "note": "Ends in the vowel e, written ه: the e melts, and a takes over the whole row. The same thing happens to khāle (khālam, my aunt) and hame (hamash, all of it).",
+       "short": [
+        {
+         "fa": "خونه‌م",
+         "tr": "khunam",
+         "trp": [
+          [
+           "s",
+           "khun"
+          ],
+          [
+           "e",
+           "am"
+          ]
+         ],
+         "en": "my house",
+         "w": "خانه‌ام",
+         "wtr": "khāne-am",
+         "audio": "audio/tts/fc792491b5bf.mp3"
+        },
+        {
+         "fa": "خونه‌ت",
+         "tr": "khunat",
+         "trp": [
+          [
+           "s",
+           "khun"
+          ],
+          [
+           "e",
+           "at"
+          ]
+         ],
+         "en": "your house",
+         "w": "خانه‌ات",
+         "wtr": "khāne-at",
+         "audio": "audio/tts/50eb6e99de07.mp3"
+        },
+        {
+         "fa": "خونه‌ش",
+         "tr": "khunash",
+         "trp": [
+          [
+           "s",
+           "khun"
+          ],
+          [
+           "e",
+           "ash"
+          ]
+         ],
+         "en": "his / her house",
+         "w": "خانه‌اش",
+         "wtr": "khāne-ash",
+         "audio": "audio/tts/54e463529477.mp3"
+        },
+        {
+         "fa": "خونه‌مون",
+         "tr": "khunamun",
+         "trp": [
+          [
+           "s",
+           "khun"
+          ],
+          [
+           "e",
+           "amun"
+          ]
+         ],
+         "en": "our house",
+         "w": "خانه‌مان",
+         "wtr": "khāne-mān",
+         "audio": "audio/tts/bdfbe65423d6.mp3"
+        },
+        {
+         "fa": "خونه‌تون",
+         "tr": "khunatun",
+         "trp": [
+          [
+           "s",
+           "khun"
+          ],
+          [
+           "e",
+           "atun"
+          ]
+         ],
+         "en": "your (polite/plural) house",
+         "w": "خانه‌تان",
+         "wtr": "khāne-tān",
+         "audio": "audio/tts/c0758951c14e.mp3"
+        },
+        {
+         "fa": "خونه‌شون",
+         "tr": "khunashun",
+         "trp": [
+          [
+           "s",
+           "khun"
+          ],
+          [
+           "e",
+           "ashun"
+          ]
+         ],
+         "en": "their house",
+         "w": "خانه‌شان",
+         "wtr": "khāne-shān",
+         "audio": "audio/tts/5cd74814437e.mp3"
+        }
+       ],
+       "long": [
+        {
+         "fa": "خونه‌ی من",
+         "tr": "khune-ye man",
+         "trp": [
+          [
+           "s",
+           "khune"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " man"
+          ]
+         ],
+         "en": "my house",
+         "w": "خانه‌ی من",
+         "wtr": "khāne-ye man",
+         "audio": "audio/tts/3d9714ffa66a.mp3"
+        },
+        {
+         "fa": "خونه‌ی تو",
+         "tr": "khune-ye to",
+         "trp": [
+          [
+           "s",
+           "khune"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " to"
+          ]
+         ],
+         "en": "your house",
+         "w": "خانه‌ی تو",
+         "wtr": "khāne-ye to",
+         "audio": "audio/tts/bff6484be93b.mp3"
+        },
+        {
+         "fa": "خونه‌ی اون",
+         "tr": "khune-ye un",
+         "trp": [
+          [
+           "s",
+           "khune"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " un"
+          ]
+         ],
+         "en": "his / her house",
+         "w": "خانه‌ی اون",
+         "wtr": "khāne-ye un",
+         "audio": "audio/tts/ca72b9d84eca.mp3"
+        },
+        {
+         "fa": "خونه‌ی ما",
+         "tr": "khune-ye mā",
+         "trp": [
+          [
+           "s",
+           "khune"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " mā"
+          ]
+         ],
+         "en": "our house",
+         "w": "خانه‌ی ما",
+         "wtr": "khāne-ye mā",
+         "audio": "audio/tts/c2dc48e6c9d0.mp3"
+        },
+        {
+         "fa": "خونه‌ی شما",
+         "tr": "khune-ye shomā",
+         "trp": [
+          [
+           "s",
+           "khune"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " shomā"
+          ]
+         ],
+         "en": "your (polite/plural) house",
+         "w": "خانه‌ی شما",
+         "wtr": "khāne-ye shomā",
+         "audio": "audio/tts/9f706f3abbca.mp3"
+        },
+        {
+         "fa": "خونه‌ی اونا",
+         "tr": "khune-ye unā",
+         "trp": [
+          [
+           "s",
+           "khune"
+          ],
+          [
+           "e",
+           "-ye"
+          ],
+          [
+           "s",
+           " unā"
+          ]
+         ],
+         "en": "their house",
+         "w": "خانه‌ی اونا",
+         "wtr": "khāne-ye unā",
+         "audio": "audio/tts/eef403d9aa0a.mp3"
+        }
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "type": "mc",
+       "prompt": "“My mom” is…",
+       "options": [
+        {
+         "fa": "مامانم",
+         "tr": "māmānam"
+        },
+        {
+         "fa": "مامانت",
+         "tr": "māmānet"
+        },
+        {
+         "fa": "مامانش",
+         "tr": "māmānesh"
+        },
+        {
+         "fa": "مامانمون",
+         "tr": "māmānemun"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "“His dad” is…",
+       "options": [
+        {
+         "fa": "باباش",
+         "tr": "bābāsh"
+        },
+        {
+         "fa": "بابات",
+         "tr": "bābāt"
+        },
+        {
+         "fa": "باباشون",
+         "tr": "bābāshun"
+        },
+        {
+         "fa": "بابام",
+         "tr": "bābām"
+        }
+       ],
+       "answer": 0,
+       "explain": "After ā, the ending drops its vowel: bābā + -esh → bābāsh."
+      },
+      {
+       "type": "mc",
+       "prompt": "“Our house” is…",
+       "options": [
+        {
+         "fa": "خونه‌مون",
+         "tr": "khunamun"
+        },
+        {
+         "fa": "خونه‌تون",
+         "tr": "khunatun"
+        },
+        {
+         "fa": "خونه‌م",
+         "tr": "khunam"
+        },
+        {
+         "fa": "خونه‌شون",
+         "tr": "khunashun"
+        }
+       ],
+       "answer": 0,
+       "explain": "khune + -emun: the e gives way, khunamun."
+      },
+      {
+       "type": "mc",
+       "prompt": "“Your aunt” (to Mass) is…",
+       "options": [
+        {
+         "fa": "خاله‌ت",
+         "tr": "khālat"
+        },
+        {
+         "fa": "خاله‌م",
+         "tr": "khālam"
+        },
+        {
+         "fa": "خاله‌ش",
+         "tr": "khālash"
+        },
+        {
+         "fa": "خاله‌تون",
+         "tr": "khālatun"
+        }
+       ],
+       "answer": 0,
+       "explain": "khāle works like khune: khālat. Khālatun would be polite, or for more than one person."
+      },
+      {
+       "type": "mc",
+       "prompt": "“Sam’s mom” is…",
+       "options": [
+        {
+         "fa": "مامانِ سام",
+         "tr": "māmān-e sām"
+        },
+        {
+         "fa": "سام مامان",
+         "tr": "sām māmān"
+        },
+        {
+         "fa": "مامانش سام",
+         "tr": "māmānesh sām"
+        },
+        {
+         "fa": "سامِ مامان",
+         "tr": "sām-e māmān"
+        }
+       ],
+       "answer": 0,
+       "explain": "Thing first, owner second, -e between them."
+      },
+      {
+       "type": "mc",
+       "prompt": "What does this mean?",
+       "options": [
+        "the house of my friend’s mother",
+        "my friend’s house and mother",
+        "my mother’s friend’s house",
+        "my friend’s mother is home"
+       ],
+       "answer": 0,
+       "explain": "An ezafe chain. Each -e means “of,” so read it left to right in the phonetics: house, of mother, of my friend.",
+       "item": {
+        "fa": "خونه‌ی مامانِ دوستم",
+        "tr": "khune-ye māmān-e dustam",
+        "audio": "audio/tts/9ef37b70fa54.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "type": "ear",
+     "title": "Ear gym: whose?",
+     "minutes": 3,
+     "instruction": "The owner is one small sound at the very end of the word, the part English ears throw away. Don’t throw it away: māmānam is my mom, māmānet is yours.",
+     "pairs": [
+      {
+       "a": {
+        "fa": "مامانم",
+        "tr": "māmānam",
+        "en": "my mom",
+        "audio": "audio/tts/bc621fbd13f6.mp3",
+        "audio2": "audio/tts/c87de120639f.mp3"
+       },
+       "b": {
+        "fa": "مامانت",
+        "tr": "māmānet",
+        "en": "your mom",
+        "audio": "audio/tts/44deb8f80053.mp3",
+        "audio2": "audio/tts/969515faf4a6.mp3"
+       },
+       "contrast": "my / your"
+      },
+      {
+       "a": {
+        "fa": "باباش",
+        "tr": "bābāsh",
+        "en": "his dad",
+        "audio": "audio/tts/58de0d419700.mp3",
+        "audio2": "audio/tts/79d3b96f853f.mp3"
+       },
+       "b": {
+        "fa": "باباشون",
+        "tr": "bābāshun",
+        "en": "their dad",
+        "audio": "audio/tts/1c75d6a88d7d.mp3",
+        "audio2": "audio/tts/bcc6fad914c8.mp3"
+       },
+       "contrast": "his / their"
+      },
+      {
+       "a": {
+        "fa": "خونه‌مون",
+        "tr": "khunamun",
+        "en": "our house",
+        "audio": "audio/tts/bdfbe65423d6.mp3",
+        "audio2": "audio/tts/62e9c9bd4011.mp3"
+       },
+       "b": {
+        "fa": "خونه‌تون",
+        "tr": "khunatun",
+        "en": "your house",
+        "audio": "audio/tts/c0758951c14e.mp3",
+        "audio2": "audio/tts/4b91f55f5451.mp3"
+       },
+       "contrast": "our / your"
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "decode",
+     "title": "Reading: the missing vowels",
+     "minutes": 5,
+     "intro": "You have all the letters. Now the catch: Persian doesn’t print a, e, or o. It prints the consonants and the long vowels, and trusts you to know the word. Iranians don’t sound words out; they recognize them. So work like this. First find any long vowels (ا, و, ی). Then say the consonants. Then ask: which word do I know that sounds like that? Try each card out loud before you tap it.",
+     "cards": [
+      {
+       "fa": "عکس",
+       "see": "’ · k · s",
+       "items": [
+        {
+         "fa": "عکس",
+         "tr": "aks",
+         "en": "picture",
+         "audio": "audio/tts/c0b5abbb5e4e.mp3"
+        }
+       ]
+      },
+      {
+       "fa": "پسر",
+       "see": "p · s · r",
+       "items": [
+        {
+         "fa": "پسر",
+         "tr": "pesar",
+         "en": "son; boy",
+         "audio": "audio/tts/8468f6081cd6.mp3"
+        }
+       ]
+      },
+      {
+       "fa": "دختر",
+       "see": "d · kh · t · r",
+       "items": [
+        {
+         "fa": "دختر",
+         "tr": "dokhtar",
+         "en": "daughter; girl",
+         "audio": "audio/tts/3b9e0fce77f9.mp3"
+        }
+       ]
+      },
+      {
+       "fa": "بزرگ",
+       "see": "b · z · r · g",
+       "items": [
+        {
+         "fa": "بزرگ",
+         "tr": "bozorg",
+         "en": "big",
+         "audio": "audio/tts/58a1f6a8ca62.mp3"
+        }
+       ]
+      },
+      {
+       "fa": "قشنگ",
+       "see": "gh · sh · n · g",
+       "items": [
+        {
+         "fa": "قشنگ",
+         "tr": "ghashang",
+         "en": "pretty",
+         "audio": "audio/tts/fab9ad4f579e.mp3"
+        }
+       ]
+      },
+      {
+       "fa": "خانواده",
+       "see": "kh · ā · n · v · ā · d · e",
+       "items": [
+        {
+         "fa": "خانواده",
+         "tr": "khānevāde",
+         "en": "family",
+         "audio": "audio/tts/2bd798ff37d6.mp3"
+        }
+       ],
+       "note": "Two long vowels showing and a final ه that says e. Only one short vowel is hiding."
+      }
+     ],
+     "questions": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "مادر",
+        "tr": "mādar",
+        "en": "mother",
+        "audio": "audio/tts/8cb0a81f28c5.mp3"
+       },
+       "options": [
+        "mādar",
+        "modar",
+        "mādor",
+        "mordā"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "پدر",
+        "tr": "pedar",
+        "en": "father",
+        "audio": "audio/tts/9e1cf7464dea.mp3"
+       },
+       "options": [
+        "pedar",
+        "podor",
+        "padir",
+        "pesar"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "کفش",
+        "tr": "kafsh",
+        "en": "shoe",
+        "audio": "audio/tts/e45fbd57e2f1.mp3"
+       },
+       "options": [
+        "kafsh",
+        "kefesh",
+        "kofosh",
+        "kif"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "آلبوم",
+        "tr": "ālbom",
+        "en": "album",
+        "audio": "audio/tts/497b426ba1a6.mp3"
+       },
+       "options": [
+        "ālbom",
+        "albam",
+        "ālubam",
+        "lebās"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "شهر بزرگ",
+        "tr": "shahr-e bozorg",
+        "en": "the big city",
+        "audio": "audio/tts/a223f769abf1.mp3"
+       },
+       "options": [
+        "shahr-e bozorg",
+        "shohar bozorg",
+        "shir bozorg",
+        "shahr-e barg"
+       ],
+       "answer": 0,
+       "explain": "sh · h · r could be shahr (city) or shohar (husband), but shohar has a و: شوهر."
+      }
+     ],
+     "aside": "English can do this too: y cn rd ths sntnc wtht mny vwls. You read the shape of a word you already know. That’s why every word you learn by ear this winter is also a word you’ll be able to read."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 3,
+     "instruction": "Land on the owner at the end of the word: arusiMUN, yāDET, māmāNAM.",
+     "lines": [
+      {
+       "fa": "وای، یادش بخیر! بذار ببینم.",
+       "tr": "vāy, yādesh bekheyr! bezār bebinam.",
+       "en": "Oh, those were the days! Let me see.",
+       "audio": "audio/tts/044b67a3ea78.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "عموی توئه! یادت رفت؟",
+       "tr": "amu-ye to-e! yādet raft?",
+       "en": "He’s your uncle! Did you forget?",
+       "audio": "audio/tts/792ceda7c86a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "خاله‌مه! خیلی رقصید!",
+       "tr": "khālame! kheyli raghsid!",
+       "en": "That’s my aunt! She danced so much!",
+       "audio": "audio/tts/7e3924d302aa.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "مامانم کجاست؟",
+       "tr": "māmānam kojāst?",
+       "en": "Where’s my mom?",
+       "audio": "audio/tts/7ebc2ec62bf6.mp3",
+       "speaker": "Sam"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Now you talk: one photo",
+     "minutes": 3,
+     "seconds": 30,
+     "instruction": "Your first speaking with no script. Nobody hears it but you: the recording stays on this page and is gone when you leave. Mistakes are fine. Silence is fine. Just don’t switch to English.",
+     "prompt": "Open the photos on your phone and pick one with family in it. Say who’s who.",
+     "ideas": [
+      "Who’s in the middle?",
+      "Whose mom, dad, or aunt is it?",
+      "Where were you?",
+      "Was it fun?"
+     ],
+     "starters": [
+      {
+       "fa": "این … ـه",
+       "tr": "in … -e",
+       "en": "this is…"
+      },
+      {
+       "fa": "مامانم",
+       "tr": "māmānam",
+       "en": "my mom"
+      },
+      {
+       "fa": "اون وسط",
+       "tr": "un vasat",
+       "en": "there in the middle"
+      },
+      {
+       "fa": "رفتیم",
+       "tr": "raftim",
+       "en": "we went"
+      },
+      {
+       "fa": "یادش بخیر",
+       "tr": "yādesh bekheyr",
+       "en": "those were the days"
+      }
+     ],
+     "sample": [
+      {
+       "fa": "این عکسِ عروسیمونه.",
+       "tr": "in aks-e arusimune.",
+       "en": "This is our wedding picture.",
+       "audio": "audio/tts/c1a82335d314.mp3"
+      },
+      {
+       "fa": "این آقا عمومه.",
+       "tr": "in āghā amume.",
+       "en": "This man is my uncle.",
+       "audio": "audio/tts/db73aed05f97.mp3"
+      },
+      {
+       "fa": "این خانوم خاله‌ی معصومه‌ست.",
+       "tr": "in khānum khāle-ye ma’sume-st.",
+       "en": "This lady is Massoumeh’s aunt.",
+       "audio": "audio/tts/ca985f1f0c13.mp3"
+      },
+      {
+       "fa": "همه خوشحالن!",
+       "tr": "hame khoshhālan!",
+       "en": "Everyone’s happy!",
+       "audio": "audio/tts/134f1941fb85.mp3"
+      }
+     ],
+     "check": [
+      "I kept going for most of the 30 seconds.",
+      "I said “my” at least once with an ending (-am).",
+      "I didn’t switch to English."
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 1 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "مامانت داره عکس می‌گیره",
+        "tr": "māmānet dāre aks migire",
+        "en": "Your mom’s taking the picture.",
+        "audio": "audio/tts/936807da2505.mp3"
+       },
+       "options": [
+        "Your mom’s taking the picture.",
+        "My mom’s taking the picture.",
+        "Your mom’s in the picture.",
+        "His mom took the picture."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "“My dad” is…",
+       "options": [
+        {
+         "fa": "بابام",
+         "tr": "bābām"
+        },
+        {
+         "fa": "بابات",
+         "tr": "bābāt"
+        },
+        {
+         "fa": "باباش",
+         "tr": "bābāsh"
+        },
+        {
+         "fa": "بابامون",
+         "tr": "bābāmun"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "“Their house” is…",
+       "options": [
+        {
+         "fa": "خونه‌شون",
+         "tr": "khunashun"
+        },
+        {
+         "fa": "خونه‌ش",
+         "tr": "khunash"
+        },
+        {
+         "fa": "خونه‌تون",
+         "tr": "khunatun"
+        },
+        {
+         "fa": "خونه‌مون",
+         "tr": "khunamun"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Mass turns a page and sighs. She says:",
+       "options": [
+        {
+         "fa": "یادش بخیر!",
+         "tr": "yādesh bekheyr!"
+        },
+        {
+         "fa": "حالشو ندارم!",
+         "tr": "hālesho nadāram!"
+        },
+        {
+         "fa": "خب که چی؟",
+         "tr": "khob ke chi?"
+        },
+        {
+         "fa": "دیر شد!",
+         "tr": "dir shod!"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What does this mean?",
+       "options": [
+        "Who’s this?",
+        "Whose is this?",
+        "What’s this?",
+        "Where is he?"
+       ],
+       "answer": 0,
+       "item": {
+        "fa": "این کیه؟",
+        "tr": "in kie?",
+        "audio": "audio/tts/f0d64483361d.mp3"
+       }
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "خاله‌م",
+        "tr": "khālam",
+        "en": "my aunt",
+        "audio": "audio/tts/dff74e4c5f7e.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "عکس",
+        "tr": "aks",
+        "en": "picture",
+        "audio": "audio/tts/c0b5abbb5e4e.mp3"
+       },
+       "options": [
+        "aks",
+        "kas",
+        "esk",
+        "aksi"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "This is Sam’s uncle.",
+       "tiles": [
+        {
+         "fa": "این",
+         "tr": "in"
+        },
+        {
+         "fa": "عموی",
+         "tr": "amu-ye"
+        },
+        {
+         "fa": "سامه",
+         "tr": "sāme"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Make a page called “Whose?” Write the six endings, then three columns from memory: māmān, bābā, khune.",
+      "Draw a small family tree. Label each person in phonetics from your point of view: māmānam, bābām, khāle-ye ma’sume…",
+      "Write عکس, پسر, دختر, بزرگ, and قشنگ in script. Above each one, pencil in the vowels you had to supply.",
+      "Write one true sentence for each owner: my, your, his, our."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Who’s this?",
+     "openers": [
+      {
+       "fa": "این کیه؟",
+       "tr": "in kie?",
+       "en": "Who’s this?",
+       "audio": "audio/tts/ba150b8a6190.mp3"
+      },
+      {
+       "fa": "این عکسو کی گرفت؟",
+       "tr": "in akso ki gereft?",
+       "en": "Who took this picture?",
+       "audio": "audio/tts/ed17c88905ec.mp3"
+      },
+      {
+       "fa": "اینجا کجاست؟",
+       "tr": "injā kojāst?",
+       "en": "Where is this?",
+       "audio": "audio/tts/e095aa5702ff.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "مامانم",
+       "tr": "māmānam"
+      },
+      {
+       "fa": "عموت",
+       "tr": "amut"
+      },
+      {
+       "fa": "خاله‌ش",
+       "tr": "khālash"
+      },
+      {
+       "fa": "وسط",
+       "tr": "vasat"
+      },
+      {
+       "fa": "یادش بخیر",
+       "tr": "yādesh bekheyr"
+      }
+     ],
+     "massNote": "Sam has learned my, your, and his. Scroll through old photos on your phone together and make him name everyone. Get one wrong on purpose and let him correct you."
+    },
+    {
+     "type": "teach",
+     "title": "Teach the girls: in kie?",
+     "game": "Flip through family photos on a phone, fast. Whoever’s turn it is points and shouts “in kie?” The others race to answer. When one of the girls turns up in the picture, she has to yell “in manam!” Finish by taking a new photo: instead of “cheese,” the word is “bekhand!”",
+     "items": [
+      {
+       "fa": "این کیه؟",
+       "tr": "in kie?",
+       "en": "Who’s this?",
+       "audio": "audio/tts/f0d64483361d.mp3"
+      },
+      {
+       "fa": "این منم!",
+       "tr": "in manam!",
+       "en": "That’s me!",
+       "audio": "audio/tts/bf433461b946.mp3"
+      },
+      {
+       "fa": "این مامانه!",
+       "tr": "in māmāne!",
+       "en": "That’s Mom!",
+       "audio": "audio/tts/820045fdec5a.mp3"
+      },
+      {
+       "fa": "این خواهرمه!",
+       "tr": "in khāhareme!",
+       "en": "That’s my sister!",
+       "audio": "audio/tts/7f444f21e074.mp3"
+      },
+      {
+       "fa": "بخند!",
+       "tr": "bekhand!",
+       "en": "Smile! (laugh!)",
+       "audio": "audio/tts/06e15ff3590e.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": {
+    "fa": "مالِ کیه؟",
+    "tr": "māl-e kie?",
+    "en": "Whose is it?",
+    "audio": "audio/tts/d021bc1105c0.mp3"
+   },
+   "subtitle": "Mine, yours, and dāshtan in every tense",
+   "objective": "Argue about whose food it is, use dāshtan in the present, past, and subjunctive, tell “of” from “and” at speed, and read words that have two readings.",
+   "newWordIds": [
+    1076,
+    1077,
+    1078,
+    1079
+   ],
+   "reviewWordIds": [
+    334
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "Yesterday’s album, and some old friends."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_ec2641a6f2d0.mp3",
+     "instruction": "The refrigerator, a few days after Yalda. Listen twice, then tap lines for the English.",
+     "lines": [
+      {
+       "fa": "این انار مالِ کیه؟",
+       "tr": "in anār māl-e kie?",
+       "en": "Whose pomegranate is this?",
+       "audio": "audio/tts/8b3892d114ba.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "مالِ منه! نخورش!",
+       "tr": "māl-e mane! nakhoresh!",
+       "en": "It’s mine! Don’t eat it!",
+       "audio": "audio/tts/0e51b373e18c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "شبِ یلدا ده تا انار داشتیم. همه‌شو خوردی؟",
+       "tr": "shab-e yaldā dah tā anār dāshtim. hamasho khordi?",
+       "en": "On Yalda night we had ten pomegranates. Did you eat them all?",
+       "audio": "audio/tts/8e1b62ac49cb.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "نه… بچه‌ها هم داشتن.",
+       "tr": "na… bachchehā ham dāshtan.",
+       "en": "No… the kids had some too.",
+       "audio": "audio/tts/67961029a17a.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هندونه چی؟ باید هندونه داشته باشیم.",
+       "tr": "hendune chi? bāyad hendune dāshte bāshim.",
+       "en": "What about watermelon? We must have watermelon.",
+       "audio": "audio/tts/fd148da78811.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "هندونه نداریم. ولی آجیل داریم.",
+       "tr": "hendune nadārim. vali ājil dārim.",
+       "en": "We don’t have watermelon. But we have nuts.",
+       "audio": "audio/tts/2d45e681984d.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آجیلِ من؟ کجاست؟",
+       "tr": "ājil-e man? kojāst?",
+       "en": "My nuts? Where are they?",
+       "audio": "audio/tts/417fb204d562.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "داشتیم… دیگه نداریم.",
+       "tr": "dāshtim… dige nadārim.",
+       "en": "We had some… We don’t anymore.",
+       "audio": "audio/tts/03e1e3a60bd5.mp3",
+       "speaker": "Sam"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 3,
+     "instruction": "One word for owning things, and the three stars of the Yalda table."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: dāshtan, all the way through",
+     "minutes": 8,
+     "verbs": [
+      "dashtan"
+     ],
+     "intro": "You’ve had <b>dāram</b> since Chapter 2. Today you get the whole verb. The past is regular: <b>dāshtam</b>, I had. The subjunctive is not. Instead of be-, it takes two words: <b>dāshte</b> (“having had”) + the <b>bāsham</b> you learned in Chapter 4. So: <b>bāyad dāshte bāshim</b>, we must have (some); <b>shāyad dāshte bāshe</b>, maybe he has one. For the negative, na- goes on the first word: <b>nadāshte bāsham</b>. You’ve heard it already, in one of the nicest things a Persian says to a stranger: <b>ruz-e khubi dāshte bāshin!</b> May you have a good day. It’s a wish, so it’s a subjunctive. <b>Dust dāshtan</b>, to like, does exactly the same thing: open its tab. And to own something without a verb, use today’s new word: <b>māl-e mane</b>, it’s mine.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "past",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "neg_past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "subjunctive",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "neg_subjunctive",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dust_dashtan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "“We have to have bread” is…",
+       "options": [
+        {
+         "fa": "باید نون داشته باشیم",
+         "tr": "bāyad nun dāshte bāshim"
+        },
+        {
+         "fa": "باید نون داریم",
+         "tr": "bāyad nun dārim"
+        },
+        {
+         "fa": "باید نون داشتیم",
+         "tr": "bāyad nun dāshtim"
+        },
+        {
+         "fa": "باید نون بداریم",
+         "tr": "bāyad nun bedārim"
+        }
+       ],
+       "answer": 0,
+       "explain": "After bāyad, the subjunctive. Dāshtan never takes be-: dāshte bāshim."
+      },
+      {
+       "type": "mc",
+       "prompt": "“It’s yours” (to Mass) is…",
+       "options": [
+        {
+         "fa": "مالِ توئه",
+         "tr": "māl-e to-e"
+        },
+        {
+         "fa": "مالِ منه",
+         "tr": "māl-e mane"
+        },
+        {
+         "fa": "مالِ ماست",
+         "tr": "māl-e māst"
+        },
+        {
+         "fa": "مالِ کیه",
+         "tr": "māl-e kie"
+        }
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "ear",
+     "title": "Ear gym: “of” or “and”?",
+     "minutes": 3,
+     "instruction": "Family talk runs on two tiny vowels. -e is “of,” and -o is “and.” Miss the difference and Dad’s mother turns into Mom and Dad.",
+     "pairs": [
+      {
+       "a": {
+        "fa": "مامانِ بابا",
+        "tr": "māmān-e bābā",
+        "en": "Dad’s mom",
+        "audio": "audio/tts/7c407c754110.mp3",
+        "audio2": "audio/tts/4598a02c766b.mp3"
+       },
+       "b": {
+        "fa": "مامان و بابا",
+        "tr": "māmān-o bābā",
+        "en": "Mom and Dad",
+        "audio": "audio/tts/0f5a4407726e.mp3",
+        "audio2": "audio/tts/c356803b44f7.mp3"
+       },
+       "contrast": "-e / -o"
+      },
+      {
+       "a": {
+        "fa": "پدرِ مادرم",
+        "tr": "pedar-e mādaram",
+        "en": "my mother’s father",
+        "audio": "audio/tts/8fd8bb1e5675.mp3",
+        "audio2": "audio/tts/55392bd4136a.mp3"
+       },
+       "b": {
+        "fa": "پدر و مادرم",
+        "tr": "pedar-o mādaram",
+        "en": "my father and mother",
+        "audio": "audio/tts/6753fc915095.mp3",
+        "audio2": "audio/tts/0d4f4e4d50c5.mp3"
+       },
+       "contrast": "-e / -o"
+      },
+      {
+       "a": {
+        "fa": "دوستِ همسایه",
+        "tr": "dust-e hamsāye",
+        "en": "the neighbor’s friend",
+        "audio": "audio/tts/69f4eb86e6b4.mp3",
+        "audio2": "audio/tts/498852f5a232.mp3"
+       },
+       "b": {
+        "fa": "دوست و همسایه",
+        "tr": "dust-o hamsāye",
+        "en": "friend and neighbor",
+        "audio": "audio/tts/d26e0f2b0872.mp3",
+        "audio2": "audio/tts/9170cc7d1552.mp3"
+       },
+       "contrast": "-e / -o"
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "decode",
+     "title": "Reading: one spelling, two words",
+     "minutes": 5,
+     "intro": "With the short vowels missing, two different words can look exactly alike. You know both words on every card here. Alone, they’re a coin toss. In a sentence, only one makes sense, so read the neighbors first. Say both readings before you tap.",
+     "cards": [
+      {
+       "fa": "نه",
+       "see": "n · h",
+       "items": [
+        {
+         "fa": "نه، مرسی",
+         "tr": "na, mersi",
+         "en": "no, thanks",
+         "audio": "audio/tts/a4fcec9bd907.mp3"
+        },
+        {
+         "fa": "ساعتِ نه",
+         "tr": "sā’at-e noh",
+         "en": "nine o’clock",
+         "audio": "audio/tts/025be02c1e7e.mp3"
+        }
+       ],
+       "note": "na, no, or noh, nine."
+      },
+      {
+       "fa": "کی",
+       "see": "k · i",
+       "items": [
+        {
+         "fa": "کی بود؟",
+         "tr": "ki bud?",
+         "en": "who was it?",
+         "audio": "audio/tts/fc8f0fc45be1.mp3"
+        },
+        {
+         "fa": "کی میای؟",
+         "tr": "key miyāy?",
+         "en": "when are you coming?",
+         "audio": "audio/tts/87599890604c.mp3"
+        }
+       ],
+       "note": "ki, who, or key, when."
+      },
+      {
+       "fa": "تو",
+       "see": "t · v",
+       "items": [
+        {
+         "fa": "با تو",
+         "tr": "bā to",
+         "en": "with you",
+         "audio": "audio/tts/0b9908c226fb.mp3"
+        },
+        {
+         "fa": "تو خونه",
+         "tr": "tu khune",
+         "en": "in the house",
+         "audio": "audio/tts/1f93f7a689fb.mp3"
+        }
+       ],
+       "note": "to, you, or tu, in."
+      },
+      {
+       "fa": "گرم",
+       "see": "g · r · m",
+       "items": [
+        {
+         "fa": "هوا گرمه",
+         "tr": "havā garme",
+         "en": "it’s warm out",
+         "audio": "audio/tts/38390560deb4.mp3"
+        },
+        {
+         "fa": "پنجاه گرم",
+         "tr": "panjāh geram",
+         "en": "fifty grams",
+         "audio": "audio/tts/52dd67a8756c.mp3"
+        }
+       ],
+       "note": "garm, warm, or geram, a gram."
+      }
+     ],
+     "questions": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "نه، ساعت نه میام",
+        "tr": "na, sā’at-e noh miyām",
+        "en": "No, I’m coming at nine",
+        "audio": "audio/tts/32d6466c229c.mp3"
+       },
+       "options": [
+        "na, sā’at-e noh miyām",
+        "noh, sā’at-e na miyām",
+        "na, sā’at-e na miyām",
+        "noh, sā’at-e noh miyām"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "تو تو ماشینی؟",
+        "tr": "to tu māshini?",
+        "en": "Are you in the car?",
+        "audio": "audio/tts/f2472a513617.mp3"
+       },
+       "options": [
+        "to tu māshini?",
+        "tu to māshini?",
+        "to to māshini?",
+        "tu tu māshini?"
+       ],
+       "answer": 0,
+       "explain": "You + in: to tu māshini? The first one is the person."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "کی میای خونه؟",
+        "tr": "key miyāy khune?",
+        "en": "When are you coming home?",
+        "audio": "audio/tts/23fd2042339e.mp3"
+       },
+       "options": [
+        "key miyāy khune?",
+        "ki miyāy khune?",
+        "kay miyā khāne?",
+        "ki miyād khune?"
+       ],
+       "answer": 0,
+       "explain": "The verb already says “you,” so it can’t be asking who."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "کی تو آشپزخونه‌ست؟",
+        "tr": "ki tu āshpazkhunast?",
+        "en": "Who’s in the kitchen?",
+        "audio": "audio/tts/4ead451c4ce5.mp3"
+       },
+       "options": [
+        "ki tu āshpazkhunast?",
+        "key tu āshpazkhunast?",
+        "ki to āshpazkhunast?",
+        "key to āshpazkhunast?"
+       ],
+       "answer": 0
+      }
+     ],
+     "aside": "Hafez plays this game for a living. In the Yalda poem, به is “to” in one line (be kan’ān) and “better” in another (hālat beh shavad). Same two letters. The line tells you which."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 3,
+     "instruction": "Sam’s last line is a confession. Pause in the middle, look at the floor, and finish it.",
+     "lines": [
+      {
+       "fa": "این انار مالِ کیه؟",
+       "tr": "in anār māl-e kie?",
+       "en": "Whose pomegranate is this?",
+       "audio": "audio/tts/8b3892d114ba.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "مالِ منه! نخورش!",
+       "tr": "māl-e mane! nakhoresh!",
+       "en": "It’s mine! Don’t eat it!",
+       "audio": "audio/tts/0e51b373e18c.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "هندونه چی؟ باید هندونه داشته باشیم.",
+       "tr": "hendune chi? bāyad hendune dāshte bāshim.",
+       "en": "What about watermelon? We must have watermelon.",
+       "audio": "audio/tts/fd148da78811.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "داشتیم… دیگه نداریم.",
+       "tr": "dāshtim… dige nadārim.",
+       "en": "We had some… We don’t anymore.",
+       "audio": "audio/tts/03e1e3a60bd5.mp3",
+       "speaker": "Sam"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 2 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "شبِ یلدا ده تا انار داشتیم",
+        "tr": "shab-e yaldā dah tā anār dāshtim",
+        "en": "On Yalda night we had ten pomegranates.",
+        "audio": "audio/tts/afe8865084b6.mp3"
+       },
+       "options": [
+        "On Yalda night we had ten pomegranates.",
+        "We have two pomegranates for Yalda night.",
+        "We must have ten pomegranates for Yalda.",
+        "On Yalda night we ate ten pomegranates."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "past",
+       "person": 5
+      },
+      {
+       "type": "mc",
+       "prompt": "Someone reaches for your last piece of watermelon. You say:",
+       "options": [
+        {
+         "fa": "مالِ منه!",
+         "tr": "māl-e mane!"
+        },
+        {
+         "fa": "مالِ توئه!",
+         "tr": "māl-e to-e!"
+        },
+        {
+         "fa": "مالِ کیه؟",
+         "tr": "māl-e kie?"
+        },
+        {
+         "fa": "منم!",
+         "tr": "manam!"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What does this mean?",
+       "options": [
+        "My parents have a garden.",
+        "My mother’s father has a garden.",
+        "My parents had a garden.",
+        "My father’s mother has a garden."
+       ],
+       "answer": 0,
+       "item": {
+        "fa": "پدر و مادرم باغ دارن.",
+        "tr": "pedar-o mādaram bāgh dāran.",
+        "audio": "audio/tts/3c84bb7fedfa.mp3"
+       }
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "مالِ منه",
+        "tr": "māl-e mane",
+        "en": "it’s mine",
+        "audio": "audio/tts/40e6052150e7.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "نه، مال تو نیست",
+        "tr": "na, māl-e to nist",
+        "en": "No, it’s not yours",
+        "audio": "audio/tts/4593fa53f7d5.mp3"
+       },
+       "options": [
+        "na, māl-e to nist",
+        "noh māl-e to nist",
+        "na, māl-e tu nist",
+        "na, mal to nist"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "Maybe they have guests.",
+       "tiles": [
+        {
+         "fa": "شاید",
+         "tr": "shāyad"
+        },
+        {
+         "fa": "مهمون",
+         "tr": "mehmun"
+        },
+        {
+         "fa": "داشته باشن",
+         "tr": "dāshte bāshan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Write all of dāshtan from memory in three columns: dāram, dāshtam, dāshte bāsham. All six persons.",
+      "Go to your kitchen and write six labels in phonetics: … māl-e mane, … māl-e to-e, … māl-e bachchehāst.",
+      "Write نه, کی, تو, and گرم in script. Beside each one, write both readings and a short sentence for each.",
+      "Write three wishes with dāshte bāshi: ruz-e khubi…, safar-e khubi (a good trip)…, shab-e khubi…"
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Whose is it?",
+     "openers": [
+      {
+       "fa": "این مالِ کیه؟",
+       "tr": "in māl-e kie?",
+       "en": "Whose is this?",
+       "audio": "audio/tts/259ebbc836f5.mp3"
+      },
+      {
+       "fa": "شیر داریم؟",
+       "tr": "shir dārim?",
+       "en": "Do we have milk?",
+       "audio": "audio/tts/6e1ae68ba4c9.mp3"
+      },
+      {
+       "fa": "چی باید داشته باشیم؟",
+       "tr": "chi bāyad dāshte bāshim?",
+       "en": "What do we need to have?",
+       "audio": "audio/tts/a9d9cb95883c.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "مالِ منه",
+       "tr": "māl-e mane"
+      },
+      {
+       "fa": "داشتیم",
+       "tr": "dāshtim"
+      },
+      {
+       "fa": "نداریم",
+       "tr": "nadārim"
+      },
+      {
+       "fa": "باید داشته باشیم",
+       "tr": "bāyad dāshte bāshim"
+      },
+      {
+       "fa": "دیگه نداریم",
+       "tr": "dige nadārim"
+      }
+     ],
+     "massNote": "Sam has the whole verb dāshtan now. Open the refrigerator together and go through it in Farsi: what you have, what you had, what you need, and who ate the rest."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": {
+    "fa": "شبیهِ کیه؟",
+    "tr": "shabih-e kie?",
+    "en": "Who does she look like?",
+    "audio": "audio/tts/eb994089de1b.mp3"
+   },
+   "subtitle": "Eyes, hair, and the verb for knowing a person",
+   "objective": "Say who looks like whom, tell mishnāsam from midunam, hear possession the way Mass says it, and read an ezafe nobody wrote down.",
+   "newWordIds": [
+    1080,
+    1081,
+    1082,
+    1083,
+    1084
+   ],
+   "reviewWordIds": [
+    319,
+    317
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 6,
+     "instruction": "Retrieval first, always."
+    },
+    {
+     "type": "listen",
+     "title": "Listen first",
+     "minutes": 3,
+     "audio": "audio/tts/scene_a4c940be7d0d.mp3",
+     "instruction": "A baby picture falls out of the album. Listen twice before reading. One phrase to catch: shabih-e, “looks like.”",
+     "lines": [
+      {
+       "fa": "وای، این عکسو ببین! قربونش برم!",
+       "tr": "vāy, in akso bebin! ghorbunesh beram!",
+       "en": "Oh, look at this picture! I could eat her up!",
+       "audio": "audio/tts/a9347f35cc3a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "این کدوم یکیه؟",
+       "tr": "in kodum yekie?",
+       "en": "Which one is this?",
+       "audio": "audio/tts/c39d18c17368.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "دخترِ خودتو نمی‌شناسی؟!",
+       "tr": "dokhtar-e khodeto nemishnāsi?!",
+       "en": "You don’t know your own daughter?!",
+       "audio": "audio/tts/9155e8f49066.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "تو بچگی همه شبیهِ همن!",
+       "tr": "tu bachchegi hame shabih-e haman!",
+       "en": "As babies, they all look alike!",
+       "audio": "audio/tts/af194755cba8.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "چشماشو ببین. چشمای توئه.",
+       "tr": "cheshmāsho bebin. cheshmā-ye to-e.",
+       "en": "Look at her eyes. They’re your eyes.",
+       "audio": "audio/tts/6ce5014d219f.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "ولی موهاش مالِ توئه.",
+       "tr": "vali muhāsh māl-e to-e.",
+       "en": "But the hair is yours.",
+       "audio": "audio/tts/314184757cfe.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "ببین! مثلِ تو می‌خنده!",
+       "tr": "bebin! mesl-e to mikhande!",
+       "en": "Look! She laughs like you!",
+       "audio": "audio/tts/25992399ea43.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "بیچاره!",
+       "tr": "bichāre!",
+       "en": "Poor thing!",
+       "audio": "audio/tts/66cbea8a903a.mp3",
+       "speaker": "Sam"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 3,
+     "instruction": "Five words for staring at baby pictures."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: know and laugh",
+     "minutes": 7,
+     "verbs": [
+      "shenakhtan",
+      "khandidan"
+     ],
+     "intro": "English “know” is two verbs in Persian. <b>midunam</b> is knowing a fact: midunam kojāst, I know where it is. <b>mishnāsam</b> is knowing a person or a place: mishnāsamesh, I know her. Mix them up and you’ll sound like you’ve memorized somebody. In the past, <b>shenākhtam</b> is usually “I recognized.” <b>khandidan</b>, to laugh, is regular in every form, so spend your effort on the first one.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "shenakhtan",
+       "variant": "shenakhtan",
+       "tense": "present",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "shenakhtan",
+       "variant": "shenakhtan",
+       "tense": "neg_present",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "shenakhtan",
+       "variant": "shenakhtan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "khandidan",
+       "variant": "khandidan",
+       "tense": "present",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "khandidan",
+       "variant": "khandidan",
+       "tense": "past",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "khandidan",
+       "variant": "khandidan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Do you know that man? Ask Mass.",
+       "options": [
+        {
+         "fa": "اون آقا رو می‌شناسی؟",
+         "tr": "un āghā ro mishnāsi?"
+        },
+        {
+         "fa": "اون آقا رو می‌دونی؟",
+         "tr": "un āghā ro miduni?"
+        },
+        {
+         "fa": "اون آقا رو شنیدی؟",
+         "tr": "un āghā ro shenidi?"
+        },
+        {
+         "fa": "اون آقا رو می‌تونی؟",
+         "tr": "un āghā ro mituni?"
+        }
+       ],
+       "answer": 0,
+       "explain": "A person, so shenākhtan: mishnāsi?"
+      },
+      {
+       "type": "mc",
+       "prompt": "“I don’t know where he is” is…",
+       "options": [
+        {
+         "fa": "نمی‌دونم کجاست",
+         "tr": "nemidunam kojāst"
+        },
+        {
+         "fa": "نمی‌شناسم کجاست",
+         "tr": "nemishnāsam kojāst"
+        },
+        {
+         "fa": "نشناختم کجاست",
+         "tr": "nashenākhtam kojāst"
+        },
+        {
+         "fa": "نمی‌تونم کجاست",
+         "tr": "nemitunam kojāst"
+        }
+       ],
+       "answer": 0,
+       "explain": "A fact, so dunestan: nemidunam."
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Ear gym: whose, contracted",
+     "minutes": 4,
+     "instruction": "Books write possession out in full. Mass doesn’t. Train your ear on both.",
+     "rules": [
+      {
+       "name": "the endings relax",
+       "text": "On the page, your is -at and his is -ash. In Tehran they lean toward e: -et, -esh. And -emān, -etān, -eshān do what every ān does: -emun, -etun, -eshun.",
+       "examples": [
+        [
+         {
+          "fa": "مادرمان",
+          "tr": "mādaremān",
+          "en": "our mother (written)",
+          "audio": "audio/tts/c61a936393b9.mp3"
+         },
+         {
+          "fa": "مادرمون",
+          "tr": "mādaremun",
+          "en": "our mother (spoken)",
+          "audio": "audio/tts/fb9e5d1e563b.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "خانه‌تان",
+          "tr": "khāne-tān",
+          "en": "your house (written)",
+          "audio": "audio/tts/a49cc18719a4.mp3"
+         },
+         {
+          "fa": "خونه‌تون",
+          "tr": "khunatun",
+          "en": "your house (spoken)",
+          "audio": "audio/tts/4b91f55f5451.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "برادرشان",
+          "tr": "barādareshān",
+          "en": "their brother (written)",
+          "audio": "audio/tts/538953525672.mp3"
+         },
+         {
+          "fa": "برادرشون",
+          "tr": "barādareshun",
+          "en": "their brother (spoken)",
+          "audio": "audio/tts/390d17106a6a.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "بابایم",
+          "tr": "bābāyam",
+          "en": "my dad (written)",
+          "audio": "audio/tts/b75b149f2979.mp3"
+         },
+         {
+          "fa": "بابام",
+          "tr": "bābām",
+          "en": "my dad (spoken)",
+          "audio": "audio/tts/f9e6a3596817.mp3"
+         }
+        ]
+       ]
+      },
+      {
+       "name": "plurals swallow the h",
+       "text": "The plural -hā drops its h after most consonants, and the owner hooks straight onto the ā. Chashm-hā-yash, three careful beats on the page, comes out as one: cheshmāsh. (After a vowel the h can stay: muhāsh.)",
+       "examples": [
+        [
+         {
+          "fa": "چشم‌هایش",
+          "tr": "chashmhāyash",
+          "en": "her eyes (written)",
+          "audio": "audio/tts/59372d51cdb3.mp3"
+         },
+         {
+          "fa": "چشماش",
+          "tr": "cheshmāsh",
+          "en": "her eyes (spoken)",
+          "audio": "audio/tts/8a3fc0031605.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "عکس‌های ما",
+          "tr": "akshā-ye mā",
+          "en": "our photos (written)",
+          "audio": "audio/tts/f85784b69e89.mp3"
+         },
+         {
+          "fa": "عکسای ما",
+          "tr": "aksā-ye mā",
+          "en": "our photos (spoken)",
+          "audio": "audio/tts/f819571e4392.mp3"
+         }
+        ],
+        [
+         {
+          "fa": "دوست‌هایم",
+          "tr": "dusthāyam",
+          "en": "my friends (written)",
+          "audio": "audio/tts/9367cb6fbfe2.mp3"
+         },
+         {
+          "fa": "دوستام",
+          "tr": "dustām",
+          "en": "my friends (spoken)",
+          "audio": "audio/tts/c5ffc9070e17.mp3"
+         }
+        ]
+       ]
+      }
+     ],
+     "rounds": 6
+    },
+    {
+     "type": "decode",
+     "title": "Reading: the ezafe nobody writes",
+     "minutes": 5,
+     "intro": "The ezafe is a short vowel, so in real Persian it isn’t printed. Until now this app has marked it with a small stroke (ِ). Not here. When two words stand side by side and no verb sits between them, try the -e and see if it means “of.” Two places do give it away: after ā or u you’ll see a ی, and after a final ه you’ll see a small ی or a hamze.",
+     "cards": [
+      {
+       "fa": "عکس مادر من",
+       "see": "aks … mādar … man",
+       "items": [
+        {
+         "fa": "عکسِ مادرِ من",
+         "tr": "aks-e mādar-e man",
+         "en": "my mother’s picture",
+         "audio": "audio/tts/23682119c82a.mp3"
+        }
+       ],
+       "note": "Two joints, two invisible -e’s."
+      },
+      {
+       "fa": "دوست خوب من",
+       "see": "dust … khub … man",
+       "items": [
+        {
+         "fa": "دوستِ خوبِ من",
+         "tr": "dust-e khub-e man",
+         "en": "my good friend",
+         "audio": "audio/tts/6b6978c829e3.mp3"
+        }
+       ],
+       "note": "The same glue sticks on adjectives."
+      },
+      {
+       "fa": "خونه‌ی ما",
+       "see": "khune-ye … mā",
+       "items": [
+        {
+         "fa": "خونه‌ی ما",
+         "tr": "khune-ye mā",
+         "en": "our house",
+         "audio": "audio/tts/c2dc48e6c9d0.mp3"
+        }
+       ],
+       "note": "After a final ه, you can see it."
+      },
+      {
+       "fa": "چشمای قشنگ دخترم",
+       "see": "cheshmā-ye … ghashang … dokhtaram",
+       "items": [
+        {
+         "fa": "چشمای قشنگِ دخترم",
+         "tr": "cheshmā-ye ghashang-e dokhtaram",
+         "en": "my daughter’s pretty eyes",
+         "audio": "audio/tts/f77e50038c1d.mp3"
+        }
+       ],
+       "note": "The first joint shows (ی). The second doesn’t."
+      }
+     ],
+     "questions": [
+      {
+       "type": "read",
+       "item": {
+        "fa": "عکس عروسی",
+        "tr": "aks-e arusi",
+        "en": "wedding picture",
+        "audio": "audio/tts/05cd8a58eade.mp3"
+       },
+       "options": [
+        "aks-e arusi",
+        "aks arus",
+        "aksi arusi",
+        "aks-o arusi"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "دختر همسایه",
+        "tr": "dokhtar-e hamsāye",
+        "en": "the neighbor’s daughter",
+        "audio": "audio/tts/63584dc9b425.mp3"
+       },
+       "options": [
+        "dokhtar-e hamsāye",
+        "dokhtar-o hamsāye",
+        "dokhtar hamishe",
+        "dokhtaram hamsāye"
+       ],
+       "answer": 0,
+       "explain": "“And” would show: دختر و همسایه."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خواهر دوست من",
+        "tr": "khāhar-e dust-e man",
+        "en": "my friend’s sister",
+        "audio": "audio/tts/f62c7b308fbc.mp3"
+       },
+       "options": [
+        "khāhar-e dust-e man",
+        "khāharam dust-e man",
+        "khāhar-o dust-e man",
+        "khāhar dustam"
+       ],
+       "answer": 0,
+       "explain": "The silent و again: خواهر is khāhar."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "موهای مامانم",
+        "tr": "muhā-ye māmānam",
+        "en": "my mom’s hair",
+        "audio": "audio/tts/5174a5f15903.mp3"
+       },
+       "options": [
+        "muhā-ye māmānam",
+        "muhā-ye māmānet",
+        "muhām māmānam",
+        "mehmunā-ye māmānam"
+       ],
+       "answer": 0
+      }
+     ],
+     "aside": "Newspapers, novels, and street signs all leave the ezafe out, and readers put it back without noticing. A sign that says بانک ملی gets read bānk-e melli. You’ll do it too, for the same reason they do: you’ve heard it said."
+    },
+    {
+     "type": "shadow",
+     "title": "Shadow the scene",
+     "minutes": 2,
+     "instruction": "Ghorbunesh beram has a melody all its own. It starts high and melts. Copy Mass exactly.",
+     "lines": [
+      {
+       "fa": "وای، این عکسو ببین! قربونش برم!",
+       "tr": "vāy, in akso bebin! ghorbunesh beram!",
+       "en": "Oh, look at this picture! I could eat her up!",
+       "audio": "audio/tts/a9347f35cc3a.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "دخترِ خودتو نمی‌شناسی؟!",
+       "tr": "dokhtar-e khodeto nemishnāsi?!",
+       "en": "You don’t know your own daughter?!",
+       "audio": "audio/tts/9155e8f49066.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "چشماشو ببین. چشمای توئه.",
+       "tr": "cheshmāsho bebin. cheshmā-ye to-e.",
+       "en": "Look at her eyes. They’re your eyes.",
+       "audio": "audio/tts/6ce5014d219f.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "ببین! مثلِ تو می‌خنده!",
+       "tr": "bebin! mesl-e to mikhande!",
+       "en": "Look! She laughs like you!",
+       "audio": "audio/tts/25992399ea43.mp3",
+       "speaker": "Mass"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Now you talk: who looks like who?",
+     "minutes": 3,
+     "seconds": 45,
+     "instruction": "No script, 45 seconds. If you run dry, say “bezār fekr konam…” It buys time, and it counts as Persian.",
+     "prompt": "Think of one person in your family. Who do they look like? Whose eyes, whose hair, whose laugh?",
+     "ideas": [
+      "Whose eyes are they?",
+      "Whose hair?",
+      "Do they laugh like someone?",
+      "Are they kind? Always tired? In a hurry?"
+     ],
+     "starters": [
+      {
+       "fa": "شبیهِ …",
+       "tr": "shabih-e …",
+       "en": "looks like…"
+      },
+      {
+       "fa": "چشماش",
+       "tr": "cheshmāsh",
+       "en": "her/his eyes"
+      },
+      {
+       "fa": "موهاش",
+       "tr": "muhāsh",
+       "en": "her/his hair"
+      },
+      {
+       "fa": "مثلِ …",
+       "tr": "mesl-e …",
+       "en": "like…"
+      },
+      {
+       "fa": "همیشه",
+       "tr": "hamishe",
+       "en": "always"
+      },
+      {
+       "fa": "ولی",
+       "tr": "vali",
+       "en": "but"
+      }
+     ],
+     "sample": [
+      {
+       "fa": "دخترم شبیهِ منه.",
+       "tr": "dokhtaram shabih-e mane.",
+       "en": "My daughter looks like me.",
+       "audio": "audio/tts/36832f55d80a.mp3"
+      },
+      {
+       "fa": "چشماش مثلِ چشمای منه.",
+       "tr": "cheshmāsh mesl-e cheshmā-ye mane.",
+       "en": "Her eyes are like my eyes.",
+       "audio": "audio/tts/814d14ae1a97.mp3"
+      },
+      {
+       "fa": "ولی موهاش مثلِ موهای معصومه‌ست.",
+       "tr": "vali muhāsh mesl-e muhā-ye ma’sume-st.",
+       "en": "But her hair is like Massoumeh’s.",
+       "audio": "audio/tts/dc05fc9f3f0f.mp3"
+      },
+      {
+       "fa": "همیشه می‌خنده!",
+       "tr": "hamishe mikhande!",
+       "en": "She’s always laughing!",
+       "audio": "audio/tts/8b8e1f366424.mp3"
+      }
+     ],
+     "check": [
+      "I kept going past 30 seconds.",
+      "I used -esh or -āsh (his, her).",
+      "I used shabih-e or mesl-e.",
+      "I got stuck and stayed in Persian anyway."
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Day 3 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "مثلِ تو می‌خنده",
+        "tr": "mesl-e to mikhande",
+        "en": "She laughs like you.",
+        "audio": "audio/tts/0046315c01a9.mp3"
+       },
+       "options": [
+        "She laughs like you.",
+        "She’s laughing at you.",
+        "You laugh like her.",
+        "She looks like you."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "conj",
+       "verb": "shenakhtan",
+       "variant": "shenakhtan",
+       "tense": "neg_present",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "khandidan",
+       "variant": "khandidan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Mass shows you a picture of a tiny baby. You say:",
+       "options": [
+        {
+         "fa": "قربونش برم!",
+         "tr": "ghorbunesh beram!"
+        },
+        {
+         "fa": "خب که چی؟",
+         "tr": "khob ke chi?"
+        },
+        {
+         "fa": "مالِ منه!",
+         "tr": "māl-e mane!"
+        },
+        {
+         "fa": "دیر می‌شه!",
+         "tr": "dir mishe!"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "“Her eyes” is…",
+       "options": [
+        {
+         "fa": "چشماش",
+         "tr": "cheshmāsh"
+        },
+        {
+         "fa": "چشمات",
+         "tr": "cheshmāt"
+        },
+        {
+         "fa": "چشمام",
+         "tr": "cheshmām"
+        },
+        {
+         "fa": "چشماشون",
+         "tr": "cheshmāshun"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "بچگی",
+        "tr": "bachchegi",
+        "en": "childhood",
+        "audio": "audio/tts/01b35644dbe7.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "عکس بچگی من",
+        "tr": "aks-e bachchegi-ye man",
+        "en": "my childhood picture",
+        "audio": "audio/tts/534c83818d90.mp3"
+       },
+       "options": [
+        "aks-e bachchegi-ye man",
+        "aks-o bachche-ye man",
+        "aks-e bachchehā-ye man",
+        "aksam bachchegi"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "Do you know my uncle?",
+       "tiles": [
+        {
+         "fa": "عمومو",
+         "tr": "amumo"
+        },
+        {
+         "fa": "می‌شناسی؟",
+         "tr": "mishnāsi?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Two columns: midunam and mishnāsam. Write four true sentences in each (nemi- counts).",
+      "Describe one person in your family in five sentences of phonetics: eyes, hair, who they’re like, what they always do.",
+      "Copy عکس مادر من, دوست خوب من, and چشمای قشنگ دخترم in script. Add the missing ezafes in another color.",
+      "Add shenākhtan and khandidan to “Verbs I own,” with both stems."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Who do they look like?",
+     "openers": [
+      {
+       "fa": "شبیهِ کیه؟",
+       "tr": "shabih-e kie?",
+       "en": "Who does she look like?",
+       "audio": "audio/tts/eb994089de1b.mp3"
+      },
+      {
+       "fa": "چشماش مالِ کیه؟",
+       "tr": "cheshmāsh māl-e kie?",
+       "en": "Whose eyes does she have?",
+       "audio": "audio/tts/ee6a5dadb193.mp3"
+      },
+      {
+       "fa": "تو بچگی چطوری بودی؟",
+       "tr": "tu bachchegi chetori budi?",
+       "en": "What were you like as a kid?",
+       "audio": "audio/tts/cb5efa34432a.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "شبیهِ توئه",
+       "tr": "shabih-e to-e"
+      },
+      {
+       "fa": "مثلِ مامانت",
+       "tr": "mesl-e māmānet"
+      },
+      {
+       "fa": "موهاش",
+       "tr": "muhāsh"
+      },
+      {
+       "fa": "می‌شناسم",
+       "tr": "mishnāsam"
+      },
+      {
+       "fa": "قربونش برم",
+       "tr": "ghorbunesh beram"
+      }
+     ],
+     "massNote": "Sam can now say who looks like whom. Go through the girls and the relatives one at a time: whose eyes, whose hair, whose temper. Disagree with him at least once."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": {
+    "fa": "مهمون",
+    "tr": "mehmun",
+    "en": "The guest",
+    "audio": "audio/tts/03ff49d825dc.mp3"
+   },
+   "subtitle": "A new story, taking pictures and drawing fāls, and the beat inside Hafez",
+   "objective": "Follow the first episode of a new story, use gereftan for photos and fāls, and clap out the rhythm of a line of Hafez.",
+   "newWordIds": [
+    1085,
+    1086,
+    1087,
+    1088
+   ],
+   "reviewWordIds": [
+    482,
+    714,
+    364,
+    313
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: what do you remember?",
+     "minutes": 2,
+     "count": 8,
+     "instruction": "Mixed: this week and older words."
+    },
+    {
+     "type": "story",
+     "title": "A new story, episode 1: The guest",
+     "minutes": 6,
+     "audio": "audio/tts/scene_733b598cfcd7.mp3",
+     "instruction": "The neighbor’s sister wanted to be friends. So Massoumeh asked her over for tea. Her name is Shirin, which means “sweet.” Listen to the whole episode before reading.",
+     "lines": [
+      {
+       "fa": "یکشنبه عصره. شیرین، خواهرِ همسایه، مهمونِ سام و معصومه‌ست.",
+       "tr": "yekshanbe asre. shirin, khāhar-e hamsāye, mehmun-e sām-o ma’sume-st.",
+       "en": "It’s Sunday afternoon. Shirin, the neighbor’s sister, is Sam and Massoumeh’s guest.",
+       "audio": "audio/tts/99d354c6485f.mp3"
+      },
+      {
+       "fa": "چه خونه‌ی قشنگی دارین!",
+       "tr": "che khune-ye ghashangi dārin!",
+       "en": "What a pretty home you have!",
+       "audio": "audio/tts/3e26efa3851f.mp3",
+       "speaker": "Shirin"
+      },
+      {
+       "fa": "مرسی! بفرمایین، چای بخورین.",
+       "tr": "mersi! befarmāyin, chāy bokhorin.",
+       "en": "Thank you! Please, have some tea.",
+       "audio": "audio/tts/d778ef7919cb.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "این خانوم کیه؟",
+       "tr": "in khānum kie?",
+       "en": "Who’s this lady?",
+       "audio": "audio/tts/ce9ce308a975.mp3",
+       "speaker": "Shirin"
+      },
+      {
+       "fa": "مادرزنمه. خیلی مهربونه!",
+       "tr": "mādarzaname. kheyli mehrabune!",
+       "en": "That’s my mother-in-law. She’s very kind!",
+       "audio": "audio/tts/9564303bc2f4.mp3",
+       "speaker": "Sam"
+      },
+      {
+       "fa": "آفرین!",
+       "tr": "āfarin!",
+       "en": "Good answer!",
+       "audio": "audio/tts/a9c3843c5fa5.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "این عکس مالِ شبِ یلداست؟",
+       "tr": "in aks māl-e shab-e yaldāst?",
+       "en": "Is this picture from Yalda night?",
+       "audio": "audio/tts/c7d68c1ae1f5.mp3",
+       "speaker": "Shirin"
+      },
+      {
+       "fa": "آره. داریم فال می‌گیریم. ببینین، سام داره نیت می‌کنه!",
+       "tr": "āre. dārim fāl migirim. bebinin, sām dāre niyyat mikone!",
+       "en": "Yes. We’re drawing fāls. Look, Sam’s making a wish!",
+       "audio": "audio/tts/58de44f33038.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "پشتِ سرتون پنجره‌ست… تو پنجره‌ی روبرو، این منم!",
+       "tr": "posht-e saretun panjere-st… tu panjere-ye ruberu, in manam!",
+       "en": "Behind you there’s the window… and in the window across the way, that’s me!",
+       "audio": "audio/tts/31d9ed19f272.mp3",
+       "speaker": "Shirin"
+      },
+      {
+       "fa": "شما؟! با دوربین؟!",
+       "tr": "shomā?! bā durbin?!",
+       "en": "You?! With binoculars?!",
+       "audio": "audio/tts/663888a0a3fe.mp3",
+       "speaker": "Mass"
+      },
+      {
+       "fa": "منم از شما عکس دارم! سام داره می‌رقصه!",
+       "tr": "manam az shomā aks dāram! sām dāre miraghse!",
+       "en": "I have pictures of you too! Sam’s dancing!",
+       "audio": "audio/tts/33a46c36fd41.mp3",
+       "speaker": "Shirin"
+      },
+      {
+       "fa": "معصومه… حالا دو تا جاسوس داریم!",
+       "tr": "ma’sume… hālā do tā jāsus dārim!",
+       "en": "Massoumeh… now we have two spies!",
+       "audio": "audio/tts/f2b35d78c6c9.mp3",
+       "speaker": "Sam"
+      }
+     ],
+     "questions": [
+      {
+       "type": "mc",
+       "prompt": "Who’s the lady in the first picture?",
+       "options": [
+        "Mass’s mother",
+        "Sam’s mother",
+        "Shirin’s mother",
+        "Mass’s aunt"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What is Sam doing in the Yalda picture?",
+       "options": [
+        "making a wish",
+        "eating watermelon",
+        "reading a poem",
+        "taking the picture"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "What’s in the background?",
+       "options": [
+        "Shirin, watching from the window across the way",
+        "the neighbor with a turkey",
+        "the girls, dancing",
+        "Sam’s mother-in-law"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "New words",
+     "minutes": 2,
+     "instruction": "Two words for Hafez, and two for the in-laws."
+    },
+    {
+     "type": "verbs",
+     "title": "Verb lab: take a picture, draw a fāl",
+     "minutes": 5,
+     "verbs": [
+      "gereftan"
+     ],
+     "intro": "In Persian you “get” a picture (<b>aks gereftan</b>) and you “get” a fāl (<b>fāl gereftan</b>). Only the first word is new. The verb is the gereftan you learned in Chapter 3, so mi-, be-, and the endings all go on it: aks <b>mi</b>giram, aks <b>be</b>girim. Persian builds thousands of verbs this way, a noun plus one hardworking verb, and Chapter 9 is all about them. Open the last two tabs.",
+     "quiz": [
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "aks_gereftan",
+       "tense": "present",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "aks_gereftan",
+       "tense": "past",
+       "person": 2
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "fal_gereftan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "aks_gereftan",
+       "tense": "imperative",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "“Who took this picture?” is…",
+       "options": [
+        {
+         "fa": "این عکسو کی گرفت؟",
+         "tr": "in akso ki gereft?"
+        },
+        {
+         "fa": "این عکسو کی می‌گیره؟",
+         "tr": "in akso ki migire?"
+        },
+        {
+         "fa": "این عکسو کی داشت؟",
+         "tr": "in akso ki dāsht?"
+        },
+        {
+         "fa": "این عکسو کی بگیره؟",
+         "tr": "in akso ki begire?"
+        }
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "rhythm",
+     "title": "Ear gym: the beat inside Hafez",
+     "minutes": 4,
+     "intro": "Persian poetry doesn’t count stresses, the way English does. It counts time. Every syllable is long or short, and a poem picks one pattern and never leaves it. A syllable is long if it has a long vowel (ā, i, u) or closes on a consonant (gom, gash). It’s short if it’s a consonant plus a, e, or o (so, be, ma). This is the pattern of your Yalda poem. Play the line, then clap it: a full beat for each big block, a quick tap for each small one.",
+     "pattern": [
+      [
+       [
+        "dum",
+        1
+       ],
+       [
+        "da",
+        0
+       ],
+       [
+        "dum",
+        1
+       ],
+       [
+        "dum",
+        1
+       ]
+      ],
+      [
+       [
+        "dum",
+        1
+       ],
+       [
+        "da",
+        0
+       ],
+       [
+        "dum",
+        1
+       ],
+       [
+        "dum",
+        1
+       ]
+      ],
+      [
+       [
+        "dum",
+        1
+       ],
+       [
+        "da",
+        0
+       ],
+       [
+        "dum",
+        1
+       ],
+       [
+        "dum",
+        1
+       ]
+      ],
+      [
+       [
+        "dum",
+        1
+       ],
+       [
+        "da",
+        0
+       ],
+       [
+        "dum",
+        1
+       ]
+      ]
+     ],
+     "lines": [
+      {
+       "fa": "یوسفِ گم‌گشته بازآید به کنعان، غم مخور",
+       "tr": "yusof-e gomgashte bāz āyad be kan’ān, gham makhor",
+       "en": "Lost Joseph will come home to Canaan. Don’t grieve.",
+       "audio": "audio/tts/f65a6116466e.mp3",
+       "feet": [
+        [
+         [
+          "yu",
+          1
+         ],
+         [
+          "so",
+          0
+         ],
+         [
+          "fe",
+          1
+         ],
+         [
+          "gom",
+          1
+         ]
+        ],
+        [
+         [
+          "gash",
+          1
+         ],
+         [
+          "te",
+          0
+         ],
+         [
+          "bā",
+          1
+         ],
+         [
+          "zā",
+          1
+         ]
+        ],
+        [
+         [
+          "yad",
+          1
+         ],
+         [
+          "be",
+          0
+         ],
+         [
+          "kan",
+          1
+         ],
+         [
+          "’ān",
+          1
+         ]
+        ],
+        [
+         [
+          "gham",
+          1
+         ],
+         [
+          "ma",
+          0
+         ],
+         [
+          "khor",
+          1
+         ]
+        ]
+       ]
+      },
+      {
+       "fa": "دورِ گردون گر دو روزی بر مرادِ ما نرفت",
+       "tr": "dowr-e gardun gar do ruzi bar morād-e mā naraft",
+       "en": "If for a day or two the turning sky didn’t go our way,",
+       "audio": "audio/tts/163587dfb9f1.mp3",
+       "feet": [
+        [
+         [
+          "dow",
+          1
+         ],
+         [
+          "re",
+          0
+         ],
+         [
+          "gar",
+          1
+         ],
+         [
+          "dun",
+          1
+         ]
+        ],
+        [
+         [
+          "gar",
+          1
+         ],
+         [
+          "do",
+          0
+         ],
+         [
+          "ru",
+          1
+         ],
+         [
+          "zi",
+          1
+         ]
+        ],
+        [
+         [
+          "bar",
+          1
+         ],
+         [
+          "mo",
+          0
+         ],
+         [
+          "rā",
+          1
+         ],
+         [
+          "de",
+          1
+         ]
+        ],
+        [
+         [
+          "mā",
+          1
+         ],
+         [
+          "na",
+          0
+         ],
+         [
+          "raft",
+          1
+         ]
+        ]
+       ]
+      },
+      {
+       "fa": "دائماً یکسان نباشد حالِ دوران، غم مخور",
+       "tr": "dā’eman yeksān nabāshad hāl-e dowrān, gham makhor",
+       "en": "the state of the times won’t stay the same forever. Don’t grieve.",
+       "audio": "audio/tts/d5d6eb1aed37.mp3",
+       "feet": [
+        [
+         [
+          "dā",
+          1
+         ],
+         [
+          "’e",
+          0
+         ],
+         [
+          "man",
+          1
+         ],
+         [
+          "yek",
+          1
+         ]
+        ],
+        [
+         [
+          "sān",
+          1
+         ],
+         [
+          "na",
+          0
+         ],
+         [
+          "bā",
+          1
+         ],
+         [
+          "shad",
+          1
+         ]
+        ],
+        [
+         [
+          "hā",
+          1
+         ],
+         [
+          "le",
+          0
+         ],
+         [
+          "dow",
+          1
+         ],
+         [
+          "rān",
+          1
+         ]
+        ],
+        [
+         [
+          "gham",
+          1
+         ],
+         [
+          "ma",
+          0
+         ],
+         [
+          "khor",
+          1
+         ]
+        ]
+       ]
+      }
+     ],
+     "note": "Two tricks of the trade. Words run together when the beat wants them to: bāz āyad becomes bā-zā-yad. And the ezafe is the poet’s wild card, short by nature but stretched when he needs a long one: yusof-E gomgashte, morād-E mā. When Persians recite Hafez, this is the tune they’re following.",
+     "quiz": [
+      {
+       "type": "mc",
+       "prompt": "What’s the pattern of a full foot in this poem?",
+       "options": [
+        "long, short, long, long",
+        "short, long, long, long",
+        "long, long, short, long",
+        "long, short, short, long"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "In “gham makhor,” which syllable is the quick one?",
+       "options": [
+        "ma",
+        "gham",
+        "khor",
+        "none of them"
+       ],
+       "answer": 0,
+       "explain": "GHAM ma KHOR. Consonant plus short a, nothing closing it: short."
+      },
+      {
+       "type": "mc",
+       "prompt": "Why is “gar” long?",
+       "options": [
+        "It closes on a consonant",
+        "It has a long vowel",
+        "It’s at the start of a line",
+        "It’s an ezafe"
+       ],
+       "answer": 0,
+       "explain": "The a is short, but the r closes the syllable, and that takes up time."
+      }
+     ]
+    },
+    {
+     "type": "verse",
+     "title": "Two more lines of the Yalda poem",
+     "minutes": 4,
+     "poet": "Hafez of Shiraz, 14th century · ghazal 255",
+     "lines": [
+      {
+       "fa": "دورِ گردون گر دو روزی بر مرادِ ما نرفت",
+       "tr": "dowr-e gardun gar do ruzi bar morād-e mā naraft",
+       "en": "If for a day or two the turning sky didn’t go our way,",
+       "audio": "audio/tts/163587dfb9f1.mp3"
+      },
+      {
+       "fa": "دائماً یکسان نباشد حالِ دوران، غم مخور",
+       "tr": "dā’eman yeksān nabāshad hāl-e dowrān, gham makhor",
+       "en": "the state of the times won’t stay the same forever. Don’t grieve.",
+       "audio": "audio/tts/d5d6eb1aed37.mp3"
+      }
+     ],
+     "gloss": [
+      {
+       "fa": "دورِ",
+       "tr": "dowr-e",
+       "en": "the turning of"
+      },
+      {
+       "fa": "گردون",
+       "tr": "gardun",
+       "en": "the turning one: the sky"
+      },
+      {
+       "fa": "گر",
+       "tr": "gar",
+       "en": "if (short for agar)"
+      },
+      {
+       "fa": "دو روزی",
+       "tr": "do ruzi",
+       "en": "a day or two"
+      },
+      {
+       "fa": "بر",
+       "tr": "bar",
+       "en": "on, according to"
+      },
+      {
+       "fa": "مرادِ ما",
+       "tr": "morād-e mā",
+       "en": "our wish"
+      },
+      {
+       "fa": "نرفت",
+       "tr": "naraft",
+       "en": "didn’t go"
+      },
+      {
+       "fa": "دائماً",
+       "tr": "dā’eman",
+       "en": "always"
+      },
+      {
+       "fa": "یکسان",
+       "tr": "yeksān",
+       "en": "the same"
+      },
+      {
+       "fa": "نباشد",
+       "tr": "nabāshad",
+       "en": "is not (Mass: nabāshe, nist)"
+      },
+      {
+       "fa": "حالِ",
+       "tr": "hāl-e",
+       "en": "the state of"
+      },
+      {
+       "fa": "دوران",
+       "tr": "dowrān",
+       "en": "the times"
+      },
+      {
+       "fa": "غم مخور",
+       "tr": "gham makhor",
+       "en": "don’t grieve"
+      }
+     ],
+     "note": "On Yalda you read this poem’s opening, where Joseph comes home. A few lines further on, Hafez looks up at the sky. Medieval astronomers put heaven on a wheel, and gardun, “the turning one,” comes from the same root as bargashtan, to turn back, and gardesh, an outing. You know more of this than you’d think: naraft is Mass’s naraft, morād-e mā is today’s “our,” and nabāshad is the written face of nabāshe. The hāl is the one in hālet chetore. He’s asking how the universe is feeling, and answering that it’ll pass."
+    },
+    {
+     "type": "gossip",
+     "title": "Gossip kit: the family edition",
+     "minutes": 3,
+     "intro": "A short extra for weddings, restaurants, and other people’s photo albums. It all runs on this week’s endings.",
+     "phrases": [
+      {
+       "fa": "این دیگه کیه؟",
+       "tr": "in dige kie?",
+       "en": "Now who’s this?",
+       "audio": "audio/tts/4dbd932c9a4c.mp3"
+      },
+      {
+       "fa": "شوهرش کو؟",
+       "tr": "shoharesh ku?",
+       "en": "Where’s her husband?",
+       "audio": "audio/tts/27fea80c0708.mp3"
+      },
+      {
+       "fa": "فکر کنم خواهرشه.",
+       "tr": "fekr konam khāhareshe.",
+       "en": "I think that’s his sister.",
+       "audio": "audio/tts/bd06e4b741f8.mp3"
+      },
+      {
+       "fa": "اصلاً شبیهِ باباش نیست!",
+       "tr": "aslan shabih-e bābāsh nist!",
+       "en": "He looks nothing like his dad!",
+       "audio": "audio/tts/c2fbceba6956.mp3"
+      },
+      {
+       "fa": "می‌شناسیش؟",
+       "tr": "mishnāsish?",
+       "en": "Do you know him?",
+       "audio": "audio/tts/3fc242a02eb5.mp3"
+      },
+      {
+       "fa": "نخند!",
+       "tr": "nakhand!",
+       "en": "Don’t laugh!",
+       "audio": "audio/tts/cf5d2c77f6a8.mp3"
+      }
+     ],
+     "proverb": {
+      "fa": "تره به تخمش می‌ره، حسنی به باباش",
+      "tr": "tare be tokhmesh mire, hasani be bābāsh",
+      "en": "The leek takes after its seed, and little Hasan after his dad. (Like father, like son.)",
+      "audio": "audio/tts/83ffee883c37.mp3"
+     },
+     "tip": "Two possessives in one proverb: tokhmesh, its seed, and bābāsh, his dad. Ku? is a slangy “where is…?” for people and things that ought to be here."
+    },
+    {
+     "type": "check",
+     "title": "Day 4 check",
+     "minutes": 4,
+     "questions": [
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "aks_gereftan",
+       "tense": "subjunctive",
+       "person": 3
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "fal_gereftan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Mass’s mother is your…",
+       "options": [
+        {
+         "fa": "مادرزن",
+         "tr": "mādarzan"
+        },
+        {
+         "fa": "مادرشوهر",
+         "tr": "mādarshohar"
+        },
+        {
+         "fa": "مادربزرگ",
+         "tr": "mādarbozorg"
+        },
+        {
+         "fa": "خاله",
+         "tr": "khāle"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "Whisper: “He looks nothing like his dad!”",
+       "options": [
+        {
+         "fa": "اصلاً شبیهِ باباش نیست!",
+         "tr": "aslan shabih-e bābāsh nist!"
+        },
+        {
+         "fa": "خیلی شبیهِ باباشه!",
+         "tr": "kheyli shabih-e bābāshe!"
+        },
+        {
+         "fa": "باباش اینجا نیست!",
+         "tr": "bābāsh injā nist!"
+        },
+        {
+         "fa": "باباشو نمی‌شناسم!",
+         "tr": "bābāsho nemishnāsam!"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "منم از شما عکس دارم",
+        "tr": "manam az shomā aks dāram",
+        "en": "I have pictures of you too.",
+        "audio": "audio/tts/198ab0b2778a.mp3"
+       },
+       "options": [
+        "I have pictures of you too.",
+        "I took your picture.",
+        "You have pictures of me too.",
+        "I don’t have a picture of you."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "شب یلدا فال گرفتیم",
+        "tr": "shab-e yaldā fāl gereftim",
+        "en": "On Yalda night we drew fāls",
+        "audio": "audio/tts/5f4439edc078.mp3"
+       },
+       "options": [
+        "shab-e yaldā fāl gereftim",
+        "shab-e yaldā fāl migirim",
+        "shab yaldā fil gereftam",
+        "shab-e yaldā fāl begirim"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "build",
+       "en": "Let’s take a picture!",
+       "tiles": [
+        {
+         "fa": "بیا",
+         "tr": "biyā"
+        },
+        {
+         "fa": "عکس",
+         "tr": "aks"
+        },
+        {
+         "fa": "بگیریم",
+         "tr": "begirim"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 10,
+     "print": true,
+     "tasks": [
+      "Copy the two new lines of Hafez in script, with phonetics underneath. Under the phonetics, mark the beat: a dash for long, a small u for short.",
+      "Read them aloud three times, tapping the table. Then recite the Joseph line from memory over the same beat.",
+      "Write the family edition of the gossip kit in phonetics. Star the two you’ll use first.",
+      "Retell the episode in four sentences of phonetics: who came, what she saw, what she had, what Sam said."
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "How was Yalda?",
+     "openers": [
+      {
+       "fa": "شبِ یلدا چطور بود؟",
+       "tr": "shab-e yaldā chetor bud?",
+       "en": "How was Yalda night?",
+       "audio": "audio/tts/a0f1b0178f14.mp3"
+      },
+      {
+       "fa": "فالِ تو چی بود؟",
+       "tr": "fāl-e to chi bud?",
+       "en": "What was your fāl?",
+       "audio": "audio/tts/33f191091714.mp3"
+      },
+      {
+       "fa": "نیتت چی بود؟",
+       "tr": "niyyatet chi bud?",
+       "en": "What was your wish?",
+       "audio": "audio/tts/2e5a6a4ea509.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "فال گرفتیم",
+       "tr": "fāl gereftim"
+      },
+      {
+       "fa": "فالم",
+       "tr": "fālam"
+      },
+      {
+       "fa": "عکس گرفتی؟",
+       "tr": "aks gerefti?"
+      },
+      {
+       "fa": "خوش گذشت",
+       "tr": "khosh gozasht"
+      },
+      {
+       "fa": "یادش بخیر",
+       "tr": "yādesh bekheyr"
+      }
+     ],
+     "massNote": "Look back at Yalda night with Sam: who got which fāl, what everyone ate, what you’d do differently next year. If you didn’t get to it, draw a fāl tonight. The app has six."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": {
+    "fa": "خانواده‌ی من",
+    "tr": "khānevāde-ye man",
+    "en": "My family",
+    "audio": "audio/tts/e31d61144925.mp3"
+   },
+   "subtitle": "Review day: an album to read, family talk at full speed, and one minute of your own",
+   "objective": "Read a page of photo captions, catch who belongs to whom at Mass’s speed, and talk about your family for one minute.",
+   "newWordIds": [],
+   "reviewWordIds": [
+    751,
+    306
+   ],
+   "steps": [
+    {
+     "type": "warmup",
+     "title": "Warm-up: the whole week",
+     "minutes": 3,
+     "count": 10,
+     "chapterOnly": true,
+     "instruction": "Ten words from this chapter, shuffled."
+    },
+    {
+     "type": "earmix",
+     "title": "Ear gym: mixed review",
+     "minutes": 3,
+     "instruction": "Whose is it, and is it “of” or “and”? All six pairs, shuffled together.",
+     "rounds": 10
+    },
+    {
+     "type": "check",
+     "title": "Family talk at Mass’s speed",
+     "minutes": 4,
+     "instruction": "Five lines at a quarter faster than usual, about how fast a family table moves. Listen for the owners. The slow button is there, but try twice without it.",
+     "questions": [
+      {
+       "type": "listen",
+       "item": {
+        "fa": "مامانِ بابام فردا میاد خونه‌مون",
+        "tr": "māmān-e bābām fardā miyād khunamun",
+        "en": "My dad’s mom is coming to our house tomorrow.",
+        "audio": "audio/tts/f56ddf758d7e.mp3"
+       },
+       "options": [
+        "My dad’s mom is coming to our house tomorrow.",
+        "My mom and dad are coming to our house tomorrow.",
+        "My dad’s mom is going home tomorrow.",
+        "My mom is coming to your house tomorrow."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "عکسای عروسیشونو دیدی؟",
+        "tr": "aksā-ye arusishuno didi?",
+        "en": "Did you see their wedding pictures?",
+        "audio": "audio/tts/c9e3774239bc.mp3"
+       },
+       "options": [
+        "Did you see their wedding pictures?",
+        "Did you see our wedding pictures?",
+        "Did they see your wedding pictures?",
+        "Do you have their wedding pictures?"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "دخترِ خاله‌م شوهرتو می‌شناسه",
+        "tr": "dokhtar-e khālam shohareto mishnāse",
+        "en": "My aunt’s daughter knows your husband.",
+        "audio": "audio/tts/02b9e6d16bc7.mp3"
+       },
+       "options": [
+        "My aunt’s daughter knows your husband.",
+        "Your aunt’s daughter knows my husband.",
+        "My daughter knows your aunt’s husband.",
+        "My aunt knows your husband’s daughter."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "چشماش مثلِ مامانشه، موهاش مثلِ باباش",
+        "tr": "cheshmāsh mesl-e māmāneshe, muhāsh mesl-e bābāsh",
+        "en": "Her eyes are like her mom’s, her hair like her dad’s.",
+        "audio": "audio/tts/eef73d5d4fec.mp3"
+       },
+       "options": [
+        "Her eyes are like her mom’s, her hair like her dad’s.",
+        "Her eyes are like her dad’s, her hair like her mom’s.",
+        "Your eyes are like your mom’s, your hair like your dad’s.",
+        "Her mom and dad have the same eyes."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "شاید مادرزنت ماشین داشته باشه",
+        "tr": "shāyad mādarzanet māshin dāshte bāshe",
+        "en": "Maybe your mother-in-law has a car.",
+        "audio": "audio/tts/1308f62046df.mp3"
+       },
+       "options": [
+        "Maybe your mother-in-law has a car.",
+        "Your mother-in-law had a car.",
+        "My mother-in-law has to have a car.",
+        "Maybe your mother-in-law is in the car."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "verbgym",
+     "title": "Verb gym: family verbs",
+     "minutes": 6,
+     "count": 14,
+     "verbs": [
+      "dashtan",
+      "dashtan",
+      "shenakhtan",
+      "khandidan",
+      "gereftan",
+      "didan",
+      "budan",
+      "amadan",
+      "goftan",
+      "mundan"
+     ],
+     "instruction": "This week’s verbs plus old friends. Dāshtan turns up most, and its subjunctive is in the mix now."
+    },
+    {
+     "type": "secret",
+     "title": "Read the album",
+     "minutes": 5,
+     "instruction": "A real page from a family album: captions, no vowels, no ezafe marks. Read each one out loud and put back what’s missing. Then tap to check.",
+     "items": [
+      {
+       "fa": "عروسی ما",
+       "tr": "arusi-ye mā",
+       "en": "our wedding",
+       "audio": "audio/tts/0de6bd5c3dbf.mp3"
+      },
+      {
+       "fa": "این منم، وسط!",
+       "tr": "in manam, vasat!",
+       "en": "That’s me, in the middle!",
+       "audio": "audio/tts/079848d319cd.mp3"
+      },
+      {
+       "fa": "خونه‌ی مادربزرگم",
+       "tr": "khune-ye mādarbozorgam",
+       "en": "my grandmother’s house",
+       "audio": "audio/tts/4db42a46e730.mp3"
+      },
+      {
+       "fa": "بابام با موهای بلند!",
+       "tr": "bābām bā muhā-ye boland!",
+       "en": "My dad, with long hair!",
+       "audio": "audio/tts/cf524d0644a9.mp3"
+      },
+      {
+       "fa": "مامان و خاله‌م",
+       "tr": "māmān-o khālam",
+       "en": "Mom and my aunt",
+       "audio": "audio/tts/a2cfb0461012.mp3"
+      },
+      {
+       "fa": "دخترم می‌خنده",
+       "tr": "dokhtaram mikhande",
+       "en": "my daughter, laughing",
+       "audio": "audio/tts/a1c5eab9fcc2.mp3"
+      },
+      {
+       "fa": "شب یلدا: انار، آجیل، فال",
+       "tr": "shab-e yaldā: anār, ājil, fāl",
+       "en": "Yalda night: pomegranate, nuts, a fāl",
+       "audio": "audio/tts/54d8a7c93da7.mp3"
+      },
+      {
+       "fa": "یادش بخیر",
+       "tr": "yādesh bekheyr",
+       "en": "those were the days",
+       "audio": "audio/tts/6312d0542b9f.mp3"
+      }
+     ]
+    },
+    {
+     "type": "roots",
+     "title": "Word stories: the ghost g",
+     "minutes": 4,
+     "intro": "Take a word that ends in -e and add -i, the “-ness” ending, and a g appears from nowhere: bachche, bachchegi. It isn’t nowhere. A thousand and some years ago, in the Persian of the Sasanian kings, these words ended in -ag. Persian wore the g off the end of the word, but wherever an ending protected it, it’s still there.",
+     "items": [
+      {
+       "word": {
+        "fa": "بچگی",
+        "tr": "bachchegi",
+        "en": "childhood",
+        "audio": "audio/tts/01b35644dbe7.mp3"
+       },
+       "parts": [
+        {
+         "fa": "بچه",
+         "tr": "bachche",
+         "en": "child"
+        },
+        {
+         "fa": "ـگی",
+         "tr": "-gi",
+         "en": "-ness"
+        }
+       ],
+       "story": "Childhood. The formal plural keeps the ghost too: bachchegān, children."
+      },
+      {
+       "word": {
+        "fa": "خستگی",
+        "tr": "khastegi",
+        "en": "tiredness",
+        "audio": "audio/tts/2914cf5b90e6.mp3"
+       },
+       "parts": [
+        {
+         "fa": "خسته",
+         "tr": "khaste",
+         "en": "tired"
+        },
+        {
+         "fa": "ـگی",
+         "tr": "-gi",
+         "en": "-ness"
+        }
+       ],
+       "story": "The neighbor’s condition."
+      },
+      {
+       "word": {
+        "fa": "گشنگی",
+        "tr": "goshnegi",
+        "en": "hunger",
+        "audio": "audio/tts/336fe0bfcaa6.mp3"
+       },
+       "parts": [
+        {
+         "fa": "گشنه",
+         "tr": "goshne",
+         "en": "hungry"
+        },
+        {
+         "fa": "ـگی",
+         "tr": "-gi",
+         "en": "-ness"
+        }
+       ],
+       "story": "Az goshnegi mordam! “I’ve died of hunger!” is how you ask when dinner is."
+      },
+      {
+       "word": {
+        "fa": "زندگی",
+        "tr": "zendegi",
+        "en": "life",
+        "audio": "audio/tts/36ea64024297.mp3"
+       },
+       "parts": [
+        {
+         "fa": "زنده",
+         "tr": "zende",
+         "en": "alive"
+        },
+        {
+         "fa": "ـگی",
+         "tr": "-gi",
+         "en": "-ness"
+        }
+       ],
+       "story": "Aliveness. You’ve had it since Mango, in zendegi kardan, to live."
+      },
+      {
+       "word": {
+        "fa": "خانوادگی",
+        "tr": "khānevādegi",
+        "en": "family (as in “a family photo”)",
+        "audio": "audio/tts/fd89a7aa48ce.mp3"
+       },
+       "parts": [
+        {
+         "fa": "خانواده",
+         "tr": "khānevāde",
+         "en": "family"
+        },
+        {
+         "fa": "ـگی",
+         "tr": "-gi",
+         "en": "of the kind"
+        }
+       ],
+       "story": "Aks-e khānevādegi, a family photo. Here the -i makes an adjective, but the ghost turns up all the same."
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Now you talk: one minute",
+     "minutes": 4,
+     "seconds": 60,
+     "instruction": "The big one. One minute about your family, no script, no English. Do it, listen to it, then do it again: the second take is always better.",
+     "prompt": "Introduce your family to Shirin. She knows nobody. Who are they, what do they look like, what do they always do?",
+     "ideas": [
+      "Names: who’s who?",
+      "Where was Mass born?",
+      "Who’s funny, kind, always late?",
+      "What did you all do last week?",
+      "What do you want to do this year?"
+     ],
+     "starters": [
+      {
+       "fa": "این خانواده‌ی منه",
+       "tr": "in khānevāde-ye mane",
+       "en": "this is my family"
+      },
+      {
+       "fa": "خانومم",
+       "tr": "khānumam",
+       "en": "my wife"
+      },
+      {
+       "fa": "دخترام",
+       "tr": "dokhtarām",
+       "en": "my daughters"
+      },
+      {
+       "fa": "به دنیا اومد",
+       "tr": "be donyā umad",
+       "en": "was born (came to the world)"
+      },
+      {
+       "fa": "هفته‌ی پیش",
+       "tr": "hafte-ye pish",
+       "en": "last week"
+      },
+      {
+       "fa": "می‌خوایم",
+       "tr": "mikhāym",
+       "en": "we want"
+      }
+     ],
+     "sample": [
+      {
+       "fa": "من سامم. این خانواده‌ی منه.",
+       "tr": "man sāmam. in khānevāde-ye mane.",
+       "en": "I’m Sam. This is my family.",
+       "audio": "audio/tts/b70e12f36b93.mp3"
+      },
+      {
+       "fa": "خانومم معصومه‌ست. تو تهران به دنیا اومد.",
+       "tr": "khānumam ma’sume-st. tu tehrān be donyā umad.",
+       "en": "My wife is Massoumeh. She was born in Tehran.",
+       "audio": "audio/tts/a51c7af8ca1b.mp3"
+      },
+      {
+       "fa": "دخترام همیشه می‌خندن.",
+       "tr": "dokhtarām hamishe mikhandan.",
+       "en": "My daughters are always laughing.",
+       "audio": "audio/tts/841eb2ebf815.mp3"
+      },
+      {
+       "fa": "مامانم خوب آشپزی می‌کنه.",
+       "tr": "māmānam khub āshpazi mikone.",
+       "en": "My mom cooks well.",
+       "audio": "audio/tts/1ce4b615e381.mp3"
+      },
+      {
+       "fa": "یه همسایه هم داریم که همیشه خسته‌س!",
+       "tr": "ye hamsāye ham dārim ke hamishe khastas!",
+       "en": "And we have a neighbor who’s always tired!",
+       "audio": "audio/tts/86f900fe8210.mp3"
+      }
+     ],
+     "check": [
+      "I talked for most of a minute.",
+      "I used at least three different owners (my, her, our…).",
+      "I used one past and one present.",
+      "I did a second take."
+     ]
+    },
+    {
+     "type": "check",
+     "title": "Chapter 5 check",
+     "minutes": 5,
+     "questions": [
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "subjunctive",
+       "person": 1
+      },
+      {
+       "type": "conj",
+       "verb": "dashtan",
+       "variant": "dashtan",
+       "tense": "past",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "shenakhtan",
+       "variant": "shenakhtan",
+       "tense": "present",
+       "person": 0
+      },
+      {
+       "type": "conj",
+       "verb": "khandidan",
+       "variant": "khandidan",
+       "tense": "past",
+       "person": 5
+      },
+      {
+       "type": "conj",
+       "verb": "gereftan",
+       "variant": "aks_gereftan",
+       "tense": "subjunctive",
+       "person": 0
+      },
+      {
+       "type": "mc",
+       "prompt": "“Our kids’ photos” is…",
+       "options": [
+        {
+         "fa": "عکسای بچه‌هامون",
+         "tr": "aksā-ye bachchehāmun"
+        },
+        {
+         "fa": "بچه‌های عکسامون",
+         "tr": "bachchehā-ye aksāmun"
+        },
+        {
+         "fa": "عکسامون بچه‌ها",
+         "tr": "aksāmun bachchehā"
+        },
+        {
+         "fa": "عکسای بچه‌هاتون",
+         "tr": "aksā-ye bachchehātun"
+        }
+       ],
+       "answer": 0,
+       "explain": "Thing first, then owner: aksā-ye + bachchehā + -mun."
+      },
+      {
+       "type": "mc",
+       "prompt": "You recognize a face across the room. To Mass:",
+       "options": [
+        {
+         "fa": "می‌شناسمش!",
+         "tr": "mishnāsamesh!"
+        },
+        {
+         "fa": "می‌دونمش!",
+         "tr": "midunamesh!"
+        },
+        {
+         "fa": "شبیهشم!",
+         "tr": "shabiheshem!"
+        },
+        {
+         "fa": "مالِ منه!",
+         "tr": "māl-e mane!"
+        }
+       ],
+       "answer": 0
+      },
+      {
+       "type": "listen",
+       "item": {
+        "fa": "این عکسِ بچگیِ منه",
+        "tr": "in aks-e bachchegi-ye mane",
+        "en": "This is a picture of me as a kid.",
+        "audio": "audio/tts/8d92542db400.mp3"
+       },
+       "options": [
+        "This is a picture of me as a kid.",
+        "This is a picture of my kid.",
+        "This is my kid’s picture book.",
+        "This picture belongs to the kids."
+       ],
+       "answer": 0
+      },
+      {
+       "type": "read",
+       "item": {
+        "fa": "خونه‌ی مادر دوستم",
+        "tr": "khune-ye mādar-e dustam",
+        "en": "my friend’s mother’s house",
+        "audio": "audio/tts/d6a6fba6612d.mp3"
+       },
+       "options": [
+        "khune-ye mādar-e dustam",
+        "khune-ye mādaram",
+        "khune-ye mādar-o dustam",
+        "khunam mādar-e dust"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "item": {
+        "fa": "یادش بخیر",
+        "tr": "yādesh bekheyr",
+        "en": "those were the days",
+        "audio": "audio/tts/6312d0542b9f.mp3"
+       },
+       "prompt": "Type what you hear, in English letters."
+      },
+      {
+       "type": "build",
+       "en": "We must have a picture of him.",
+       "tiles": [
+        {
+         "fa": "باید",
+         "tr": "bāyad"
+        },
+        {
+         "fa": "عکسشو",
+         "tr": "aksesho"
+        },
+        {
+         "fa": "داشته باشیم",
+         "tr": "dāshte bāshim"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "title": "In your notebook",
+     "minutes": 12,
+     "print": true,
+     "tasks": [
+      "Print or sketch one family photo and tape it in. Write captions around it in script, with phonetics under each. Leave out the vowels, like a real one.",
+      "From memory: the six endings on māmān, bābā, and khune, then dāshtan in three tenses.",
+      "Listen to your one-minute recording and write down the three words you were missing. Ask Mass for them, and log them in the app.",
+      "Add the ghost g family to “Word stories.” Find one more: what would you call “weekly,” from hafte?"
+     ]
+    },
+    {
+     "type": "talk",
+     "title": "Talk with Mass",
+     "topic": "Tell me about your family",
+     "openers": [
+      {
+       "fa": "از بچگیت بگو!",
+       "tr": "az bachchegit begu!",
+       "en": "Tell me about your childhood!",
+       "audio": "audio/tts/b7a5cdb020fc.mp3"
+      },
+      {
+       "fa": "خونه‌تون چطور بود؟",
+       "tr": "khunatun chetor bud?",
+       "en": "What was your house like?",
+       "audio": "audio/tts/27f241f26091.mp3"
+      },
+      {
+       "fa": "مامانت چی می‌گفت؟",
+       "tr": "māmānet chi migoft?",
+       "en": "What did your mom used to say?",
+       "audio": "audio/tts/cef411c863d0.mp3"
+      }
+     ],
+     "practice": [
+      {
+       "fa": "بچگیت",
+       "tr": "bachchegit"
+      },
+      {
+       "fa": "خونه‌تون",
+       "tr": "khunatun"
+      },
+      {
+       "fa": "داشتین؟",
+       "tr": "dāshtin?"
+      },
+      {
+       "fa": "شبیهِ کی بودی؟",
+       "tr": "shabih-e ki budi?"
+      },
+      {
+       "fa": "یادش بخیر",
+       "tr": "yādesh bekheyr"
+      }
+     ],
+     "massNote": "Tell Sam one short story from when you were little, at your normal speed: the house, the street, who was there. He’s allowed three questions, all in Farsi. Then he tells you one of his."
+    },
+    {
+     "type": "teach",
+     "title": "Teach the girls: māl-e kie?",
+     "game": "The laundry game. Dump the clean socks on the floor, hold one up, and call “māl-e kie?” The owner has to yell “māl-e mane!” and grab it. Hold up one of yours and wait for “māl-e bābāst!” Anything nobody claims belongs to the dog, whether or not you have one.",
+     "items": [
+      {
+       "fa": "مالِ کیه؟",
+       "tr": "māl-e kie?",
+       "en": "Whose is it?",
+       "audio": "audio/tts/5d93af080aff.mp3"
+      },
+      {
+       "fa": "مالِ منه!",
+       "tr": "māl-e mane!",
+       "en": "It’s mine!",
+       "audio": "audio/tts/e6bb15d064b3.mp3"
+      },
+      {
+       "fa": "مالِ تو نیست!",
+       "tr": "māl-e to nist!",
+       "en": "It’s not yours!",
+       "audio": "audio/tts/7a72410b8150.mp3"
+      },
+      {
+       "fa": "مالِ باباست!",
+       "tr": "māl-e bābāst!",
+       "en": "It’s Dad’s!",
+       "audio": "audio/tts/4d45b3a0e3cf.mp3"
+      },
+      {
+       "fa": "مالِ سگه‌ست!",
+       "tr": "māl-e sagast!",
+       "en": "It’s the dog’s!",
+       "audio": "audio/tts/81f790b4e227.mp3"
+      }
+     ]
+    },
+    {
+     "type": "massvoice",
+     "title": "Optional: Mass’s voice",
+     "minutes": 0,
+     "instruction": "If Mass is willing, ask her to record these on her phone at her normal speed. The endings are where her voice and the app’s will differ most.",
+     "items": [
+      {
+       "fa": "این کیه؟",
+       "tr": "in kie?",
+       "en": "Who’s this?",
+       "audio": "audio/tts/ba150b8a6190.mp3"
+      },
+      {
+       "fa": "یادش بخیر!",
+       "tr": "yādesh bekheyr!",
+       "en": "Those were the days!",
+       "audio": "audio/tts/efd3b1d3ecb8.mp3"
+      },
+      {
+       "fa": "مالِ منه!",
+       "tr": "māl-e mane!",
+       "en": "It’s mine!",
+       "audio": "audio/tts/e6bb15d064b3.mp3"
+      },
+      {
+       "fa": "باید داشته باشیم.",
+       "tr": "bāyad dāshte bāshim.",
+       "en": "We must have some.",
+       "audio": "audio/tts/0512bd94f3b8.mp3"
+      },
+      {
+       "fa": "شبیهِ باباشه.",
+       "tr": "shabih-e bābāshe.",
+       "en": "He looks like his dad.",
+       "audio": "audio/tts/f73c9f90ea62.mp3"
+      },
+      {
+       "fa": "قربونش برم!",
+       "tr": "ghorbunesh beram!",
+       "en": "I could eat her up!",
+       "audio": "audio/tts/6af2c6fa7e1c.mp3"
+      },
+      {
+       "fa": "نمی‌شناسمش.",
+       "tr": "nemishnāsamesh.",
+       "en": "I don’t know him.",
+       "audio": "audio/tts/b70dba825af7.mp3"
+      },
+      {
+       "fa": "مامانم و خاله‌م",
+       "tr": "māmānam-o khālam",
+       "en": "my mom and my aunt",
+       "audio": "audio/tts/fa8ffe9eaa65.mp3"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "weekendCards": [
+  {
+   "day": "Saturday",
+   "topic": "One photo each",
+   "openers": [
+    {
+     "fa": "این عکسِ کیه؟",
+     "tr": "in aks-e kie?",
+     "en": "Whose picture is this?",
+     "audio": "audio/tts/5c433345ea5b.mp3"
+    },
+    {
+     "fa": "چند سالت بود؟",
+     "tr": "chand sālet bud?",
+     "en": "How old were you?",
+     "audio": "audio/tts/550dd058171b.mp3"
+    },
+    {
+     "fa": "بعدش چی شد؟",
+     "tr": "ba’desh chi shod?",
+     "en": "What happened next?",
+     "audio": "audio/tts/f255dd7b621c.mp3"
+    }
+   ],
+   "practice": [
+    {
+     "fa": "یادش بخیر",
+     "tr": "yādesh bekheyr"
+    },
+    {
+     "fa": "مامانم",
+     "tr": "māmānam"
+    },
+    {
+     "fa": "خونه‌مون",
+     "tr": "khunamun"
+    },
+    {
+     "fa": "داشتیم",
+     "tr": "dāshtim"
+    },
+    {
+     "fa": "شبیهِ",
+     "tr": "shabih-e"
+    }
+   ],
+   "massNote": "Each of you picks one old photo and tells its whole story in Farsi. You go first, at your real speed. Sam goes second, with no notes. Don’t rescue him too quickly."
+  },
+  {
+   "day": "Sunday",
+   "topic": "Gossip walk 5: whose is whose?",
+   "openers": [
+    {
+     "fa": "اون بچه مالِ کیه؟",
+     "tr": "un bachche māl-e kie?",
+     "en": "Whose kid is that?",
+     "audio": "audio/tts/524cde0f34d0.mp3"
+    },
+    {
+     "fa": "فکر کنم خواهرشه.",
+     "tr": "fekr konam khāhareshe.",
+     "en": "I think that’s her sister.",
+     "audio": "audio/tts/bd06e4b741f8.mp3"
+    },
+    {
+     "fa": "می‌شناسیش؟",
+     "tr": "mishnāsish?",
+     "en": "Do you know him?",
+     "audio": "audio/tts/701c5a6a402d.mp3"
+    }
+   ],
+   "practice": [
+    {
+     "fa": "شوهرش کو؟",
+     "tr": "shoharesh ku?"
+    },
+    {
+     "fa": "شبیهِ باباشه",
+     "tr": "shabih-e bābāshe"
+    },
+    {
+     "fa": "نخند!",
+     "tr": "nakhand!"
+    },
+    {
+     "fa": "شاید",
+     "tr": "shāyad"
+    }
+   ],
+   "massNote": "Sit somewhere families go: a café, a diner, a playground. Work out who belongs to whom at the next table, in whispers. Sam has to use a different ending every time."
+  }
+ ],
+ "labels": [
+  {
+   "fa": "خانواده‌ی ما",
+   "tr": "khānevāde-ye mā",
+   "en": "our family (by the photos)",
+   "audio": "audio/tts/fbfbf8a133f6.mp3"
+  },
+  {
+   "fa": "عکسِ عروسیمون",
+   "tr": "aks-e arusimun",
+   "en": "our wedding picture",
+   "audio": "audio/tts/5454d39eb517.mp3"
+  },
+  {
+   "fa": "یادش بخیر",
+   "tr": "yādesh bekheyr",
+   "en": "those were the days (old photos)",
+   "audio": "audio/tts/b4efc436ac53.mp3"
+  },
+  {
+   "fa": "آلبوم",
+   "tr": "ālbom",
+   "en": "album (bookshelf)",
+   "audio": "audio/tts/a03d191358b6.mp3"
+  },
+  {
+   "fa": "مالِ منه!",
+   "tr": "māl-e mane!",
+   "en": "it’s mine! (your snack)",
+   "audio": "audio/tts/e6bb15d064b3.mp3"
+  },
+  {
+   "fa": "مالِ مامانه!",
+   "tr": "māl-e māmāne!",
+   "en": "it’s Mom’s! (her snack)",
+   "audio": "audio/tts/a417b99a6064.mp3"
+  },
+  {
+   "fa": "مالِ همه",
+   "tr": "māl-e hame",
+   "en": "everyone’s (shared shelf)",
+   "audio": "audio/tts/0015770175fd.mp3"
+  },
+  {
+   "fa": "مالِ کیه؟",
+   "tr": "māl-e kie?",
+   "en": "whose is it? (lost-sock basket)",
+   "audio": "audio/tts/5d93af080aff.mp3"
+  },
+  {
+   "fa": "انار",
+   "tr": "anār",
+   "en": "pomegranate (fruit bowl)",
+   "audio": "audio/tts/c96a46ac8091.mp3"
+  },
+  {
+   "fa": "هندونه",
+   "tr": "hendune",
+   "en": "watermelon (refrigerator)",
+   "audio": "audio/tts/900d12779449.mp3"
+  },
+  {
+   "fa": "آجیل",
+   "tr": "ājil",
+   "en": "mixed nuts (the jar)",
+   "audio": "audio/tts/64257ac01c24.mp3"
+  },
+  {
+   "fa": "خونه‌مون",
+   "tr": "khunamun",
+   "en": "our house (front door)",
+   "audio": "audio/tts/bdfbe65423d6.mp3"
+  },
+  {
+   "fa": "اتاقِ دخترا",
+   "tr": "otāgh-e dokhtarā",
+   "en": "the girls’ room (their door)",
+   "audio": "audio/tts/a9919f31bcf1.mp3"
+  },
+  {
+   "fa": "چشمات قشنگه!",
+   "tr": "cheshmāt ghashange!",
+   "en": "your eyes are pretty! (mirror)",
+   "audio": "audio/tts/44e7cfad6f9b.mp3"
+  },
+  {
+   "fa": "بخند!",
+   "tr": "bekhand!",
+   "en": "smile! (mirror)",
+   "audio": "audio/tts/3659e0f6aae2.mp3"
+  }
+ ]
+}

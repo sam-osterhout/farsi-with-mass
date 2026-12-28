@@ -420,6 +420,10 @@
             const extra = v.variants.length > 1 ? '<span class="gl-sub">' + v.variants.map((x) => esc(x.label.tr)).join(' · ') + '</span>' : '<span class="gl-sub">stems ' + esc(v.stems.past) + ' / ' + esc(v.stems.present) + '</span>';
             return '<div class="gl-verb">' + chip(v.inf) + extra + '</div>';
           }).join('')));
+        } else if (s.type === 'possess') {
+          const list = phrases(s.nouns.map((x) => x.short[0]));
+          counts.phrases += list.length;
+          S.phrases.push(group(at, D + s.title, list.map(chip).join('')));
         } else if (['shadow', 'gossip', 'teach'].includes(s.type)) {
           const list = phrases((s.lines || s.phrases || s.items || []).concat(s.proverb ? [s.proverb] : []));
           if (list.length) { counts.phrases += list.length; S.phrases.push(group(at, D + s.title, list.map(chip).join(''))); }
@@ -446,6 +450,7 @@
     warmup: 'Warm-up', listen: 'Listen', words: 'Words', verbs: 'Verb lab', ear: 'Ear gym', rule: 'Ear gym', earmix: 'Ear gym',
     script: 'Reading & writing', shadow: 'Speak', check: 'Quiz', notebook: 'Paper', talk: 'Kitchen', teach: 'The girls', story: 'Story',
     gossip: 'Gossip kit', verse: 'Verse', roots: 'Word stories', verbgym: 'Verb lab', secret: 'Reading', massvoice: 'Optional',
+    possess: 'Word lab', decode: 'Reading', rhythm: 'Ear gym', speak: 'Speak',
     checkup: 'Checkup', snapshot: 'Recording', roleplay: 'Speak', alpha: 'Alphabet', verbsheet: 'Verb lab', fourways: 'Verb lab', shift: 'Verb lab', saga: 'Story', bingo: 'Gossip kit', games: 'The girls',
   };
 
@@ -478,6 +483,7 @@
       warmup: stepWarmup, listen: stepListen, story: stepListen, words: stepWords, verbs: stepVerbs, ear: stepEar, rule: stepRule, earmix: stepEarMix,
       script: stepScript, shadow: stepShadow, check: stepCheck, notebook: stepNotebook, talk: (st) => talkCard(st) + '<p class="log-link"><a href="#wordlog">' + ICONS.plus + ' Log words Mass taught you</a></p>',
       teach: stepTeach, gossip: stepGossip, verse: stepVerse, roots: stepRoots, verbgym: stepVerbGym, secret: stepSecret, massvoice: stepMassVoice,
+      possess: stepPossess, decode: stepDecode, rhythm: stepRhythm, speak: stepSpeak,
       checkup: stepCheckup, snapshot: stepSnapshot, roleplay: stepRoleplay, alpha: stepAlpha, verbsheet: stepVerbSheet,
       fourways: stepFourWays, shift: stepShift, saga: stepSaga, bingo: stepBingo, games: stepGames,
     };
@@ -549,11 +555,12 @@
   }
   function verbCard(vid, key) {
     const v = state.verbs.verbs[vid], ui = VUI[key + vid] || (VUI[key + vid] = { v: 0, neg: false });
-    const variant = v.variants[ui.v];
+    const tabs = taughtVariants(vid, parseFloat(key) || Infinity); // a lesson's key starts with its chapter; the verb sheet shows everything
+    const variant = tabs[ui.v];
     let h = '<div class="verb-head">' + fa(v.inf, { size: 'lg', written: true }) + '<div class="verb-stems"><div><span>past stem</span><b>' + esc(v.stems.past) + '</b></div><div><span>present stem</span><b>' + esc(v.stems.present) + '</b></div></div></div>';
     h += '<p class="verb-story">' + esc(v.story) + '</p>';
-    if (v.variants.length > 1) {
-      h += '<div class="verb-tabs">' + v.variants.map((x, i) => '<button class="verb-tab' + (i === ui.v ? ' active' : '') + '" data-act="variant" data-key="' + key + '" data-verb="' + vid + '" data-i="' + i + '"><span lang="fa" dir="rtl">' + esc(x.label.fa) + '</span> ' + esc(x.label.tr) + ' <small>' + esc(x.label.en) + '</small></button>').join('') + '</div>';
+    if (tabs.length > 1) {
+      h += '<div class="verb-tabs">' + tabs.map((x, i) => '<button class="verb-tab' + (i === ui.v ? ' active' : '') + '" data-act="variant" data-key="' + key + '" data-verb="' + vid + '" data-i="' + i + '"><span lang="fa" dir="rtl">' + esc(x.label.fa) + '</span> ' + esc(x.label.tr) + ' <small>' + esc(x.label.en) + '</small></button>').join('') + '</div>';
     }
     h += '<div class="verb-switch"><button class="seg' + (!ui.neg ? ' active' : '') + '" data-act="neg" data-key="' + key + '" data-verb="' + vid + '" data-neg="0">Positive</button><button class="seg' + (ui.neg ? ' active' : '') + '" data-act="neg" data-key="' + key + '" data-verb="' + vid + '" data-neg="1">Negative</button></div>';
     const P = state.verbs.persons;
@@ -565,7 +572,6 @@
       h += '<tr><th class="conj-person"><span lang="fa" dir="rtl">' + esc(p.fa) + '</span><span class="cp-tr">' + esc(p.tr) + '</span><span class="cp-en">' + esc(p.en) + '</span></th>' + conjCell(pres[i]) + conjCell(past[i]) + (subj ? conjCell(subj[i]) : '') + '</tr>';
     });
     h += '</tbody></table>';
-    if (state.chapters[4] && v.noSubj) h += '<p class="imp-none">' + esc(v.noSubj) + '</p>';
     const imp = variant.imperative;
     if (!imp || !imp.length) return h + '<div class="imp-head">Commands</div><p class="imp-none">' + esc(v.noImp || 'No command form.') + '</p>';
     h += '<div class="imp-head">Commands</div><table class="conj conj-imp"><tbody>';
@@ -872,6 +878,7 @@
       rec.start();
       btn.classList.add('recording');
       btn.innerHTML = ICONS.stop + ' Stop';
+      return true;
     } catch (e) { toast('Microphone not available'); }
   }
   function toggleRec(key, btn) {
@@ -885,6 +892,117 @@
     });
   }
 
+  // Unscripted: a prompt, a countdown, and your own voice back. Recordings stay in memory only.
+  const TAKES = {};
+  let talking = null; // the countdown that's running: { key, timer, btn, idle }
+  const clock = (n) => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0');
+  const takeBtns = (key) => (TAKES[key] || []).map((k, i) => '<button class="btn btn-ghost btn-sm" data-act="mine" data-key="' + k + '">' + ICONS.play + ' Take ' + (i + 1) + '</button>').join('');
+  function stepSpeak(s, ctx) {
+    const canRec = !!(navigator.mediaDevices && window.MediaRecorder);
+    let h = instr(s) + '<div class="talkbox"><div class="talk-prompt">' + esc(s.prompt) + '</div>';
+    h += '<ul class="talk-ideas">' + s.ideas.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>';
+    h += '<div class="conv-label">Ways to start</div><div class="chip-row">' + s.starters.map((x) => faChip(x, true)).join('') + '</div>';
+    h += '<div class="talk-go"><button class="rec-btn" data-act="speak" data-key="' + ctx.key + '" data-sec="' + s.seconds + '">' + (canRec ? ICONS.mic + ' Record' : ICONS.play + ' Start the clock') + '</button>';
+    h += '<span class="talk-clock" id="clock_' + ctx.key + '">' + clock(s.seconds) + '</span><span class="rec-mine" id="takes_' + ctx.key + '">' + takeBtns(ctx.key) + '</span>';
+    h += '<div class="talk-bar"><div id="bar_' + ctx.key + '"></div></div></div>';
+    h += '<details class="talk-sample"><summary>One way to say it (after you’ve tried)</summary><div class="shadow-list">' + s.sample.map((l) => '<div class="shadow-line">' + fa(l) + slowBtn(l.audio) + '</div>').join('') + '</div></details></div>';
+    h += '<div class="conv-label">How did it go?</div><ul class="tasks">' + s.check.map((t, j) => {
+      const k = 'sp_' + ctx.key + '_' + j;
+      return '<li><label><input type="checkbox" data-act="task" data-k="' + k + '"' + (state.progress[k] ? ' checked' : '') + '><span>' + esc(t) + '</span></label></li>';
+    }).join('') + '</ul>';
+    return h;
+  }
+  function stopClock() {
+    if (!talking) return;
+    clearInterval(talking.timer);
+    if (talking.idle) { talking.btn.classList.remove('recording'); talking.btn.innerHTML = talking.idle; }
+    talking = null;
+  }
+  async function speak(key, btn) {
+    if (recorder && recorder.state === 'recording') { recorder.stop(); return; }
+    if (talking) { const same = talking.key === key; stopClock(); if (same) return; }
+    const total = +btn.dataset.sec, idle = btn.innerHTML;
+    const recording = navigator.mediaDevices && window.MediaRecorder && await record(btn, (blob) => {
+      stopClock();
+      const list = TAKES[key] || (TAKES[key] = []), k = key + '_take' + (list.length + 1);
+      RECS[k] = URL.createObjectURL(blob);
+      list.push(k);
+      const box = byId('takes_' + key);
+      if (box) box.innerHTML = takeBtns(key);
+    });
+    if (!recording) { play(null); btn.classList.add('recording'); btn.innerHTML = ICONS.stop + ' Stop'; } // no microphone: the clock still runs
+    const t0 = Date.now();
+    talking = { key, btn, idle: recording ? '' : idle, timer: setInterval(() => {
+      const box = byId('clock_' + key);
+      if (!box) { stopClock(); return; } // left the page
+      const left = Math.max(0, total - Math.floor((Date.now() - t0) / 1000));
+      box.textContent = left ? clock(left) : 'Time! Finish your sentence.';
+      byId('bar_' + key).style.width = Math.min(100, (Date.now() - t0) / total / 10) + '%';
+    }, 200) };
+  }
+
+  // ─── Whose? (possession) ────────────────────
+  const OWNER_EN = ['my', 'your', 'his / her', 'our', 'your (polite or plural)', 'their'];
+  function stepPossess(s, ctx) {
+    let h = '<div class="verb-intro">' + s.intro + '</div>';
+    h += '<div class="verb-legend"><span class="tp-e">what changes</span><label class="mini-toggle"><input type="checkbox" data-act="setting" data-key="showWritten"' + (state.settings.showWritten ? ' checked' : '') + '> written forms</label></div>';
+    h += '<div class="verb-card" id="noun_' + ctx.key + '">' + nounCard(s, ctx.key) + '</div>';
+    return h + '<h3 class="sub-h">Quick drill</h3>' + quizGroup(s.quiz, ctx);
+  }
+  function nounCard(s, key) {
+    const at = VUI['noun' + key] || 0, x = s.nouns[at];
+    let h = '<div class="verb-tabs">' + s.nouns.map((n, i) => '<button class="verb-tab' + (i === at ? ' active' : '') + '" data-act="noun" data-key="' + key + '" data-i="' + i + '"><span lang="fa" dir="rtl">' + esc(n.label.fa) + '</span> ' + esc(n.label.tr) + ' <small>' + esc(n.label.en) + '</small></button>').join('') + '</div>';
+    h += '<p class="verb-story">' + esc(x.note) + '</p><table class="conj conj-own"><thead><tr><th></th><th>With an ending<small>what people say</small></th><th>With the ezafe<small>to point: MY mom, not yours</small></th></tr></thead><tbody>';
+    state.verbs.persons.forEach((p, i) => {
+      h += '<tr><th class="conj-person"><span lang="fa" dir="rtl">' + esc(p.fa) + '</span><span class="cp-tr">' + esc(p.tr) + '</span><span class="cp-en">' + OWNER_EN[i] + '</span></th>' + conjCell(x.short[i]) + conjCell(x.long[i]) + '</tr>';
+    });
+    return h + '</tbody></table>';
+  }
+
+  // ─── Decoding: words with no vowels showing ─
+  function stepDecode(s, ctx) {
+    let h = '<p class="step-instruction">' + esc(s.intro) + '</p><div class="secret-grid decode-grid">';
+    h += s.cards.map((c) => '<div class="secret" data-act="secret"><div class="secret-fa" lang="fa" dir="rtl">' + esc(c.fa) + '</div><div class="decode-see">' + esc(c.see) + '</div><div class="secret-reveal">' + c.items.map((it) => fa(it, { size: 'sm', keepTr: true })).join('') + (c.note ? '<p class="decode-note">' + esc(c.note) + '</p>' : '') + '</div><div class="secret-hint">say it, then tap</div></div>').join('') + '</div>';
+    h += '<h3 class="sub-h">Read it</h3>' + quizGroup(s.questions, ctx);
+    return h + '<div class="aside">' + esc(s.aside) + '</div>';
+  }
+
+  // ─── Rhythm: a line of verse as long and short beats ─
+  const beats = (feet) => '<div class="beats">' + feet.map((f) => '<span class="foot">' + f.map(([t, long]) => '<span class="beat' + (long ? ' long' : '') + '">' + esc(t) + '</span>').join('') + '</span>').join('') + '</div>';
+  function stepRhythm(s, ctx) {
+    let h = '<p class="step-instruction">' + esc(s.intro) + '</p>';
+    h += '<div class="rhythm-line"><div class="conv-label">The pattern</div>' + beats(s.pattern) + '<button class="btn btn-secondary btn-sm" data-act="beat">Tap it out</button></div>';
+    h += s.lines.map((l) => '<div class="rhythm-line"><div class="rhythm-verse">' + fa(l) + slowBtn(l.audio) + '</div>' + beats(l.feet) + '<button class="btn btn-ghost btn-sm" data-act="beat">Just the beat</button></div>').join('');
+    return h + '<p class="aside">' + esc(s.note) + '</p>' + quizGroup(s.quiz, ctx);
+  }
+  let beatCtx = null, beatRun = 0;
+  // Drums out one row of blocks: a low, long note for long syllables and a high tick for short ones.
+  function playBeat(btn) {
+    const blocks = $$('.beat', btn.closest('.rhythm-line')), run = ++beatRun, unit = 0.24;
+    play(null);
+    beatCtx = beatCtx || new (window.AudioContext || window.webkitAudioContext)();
+    beatCtx.resume();
+    $$('.beat.on').forEach((b) => b.classList.remove('on'));
+    let t = 0.1;
+    blocks.forEach((b) => {
+      const long = b.classList.contains('long'), len = (long ? 2 : 1) * unit;
+      setTimeout(() => {
+        if (run !== beatRun || !b.isConnected) return;
+        const o = beatCtx.createOscillator(), g = beatCtx.createGain(), now = beatCtx.currentTime;
+        o.frequency.value = long ? 220 : 440;
+        g.gain.setValueAtTime(0.25, now);
+        g.gain.exponentialRampToValueAtTime(0.001, now + len * 0.9);
+        o.connect(g);
+        g.connect(beatCtx.destination);
+        o.start(now);
+        o.stop(now + len);
+        b.classList.add('on');
+        setTimeout(() => b.classList.remove('on'), len * 900);
+      }, t * 1000);
+      t += len;
+    });
+  }
+
   // ─── Quiz / check ──────────────────────────
   function stepCheck(s, ctx) { return quizGroup(s.questions, ctx); }
   function stepVerbGym(s, ctx) {
@@ -892,7 +1010,7 @@
       const qs = [];
       const vids = (s.verbs || verbsTaught(ctx.ch)).filter((id) => state.verbs.verbs[id]);
       for (let k = 0; k < (s.count || 12); k++) {
-        const vid = pickVerb(vids), v = state.verbs.verbs[vid], variant = pick(v.variants);
+        const vid = pickVerb(vids), variant = pick(taughtVariants(vid, ctx.ch));
         const subj = ctx.ch >= 4 && variant.subjunctive && variant.subjunctive.length ? ['subjunctive', 'subjunctive', 'neg_subjunctive'] : [];
         const tense = pick(['present', 'past', 'neg_present', 'neg_past'].concat(variant.imperative.length ? ['imperative'] : [], subj));
         qs.push({ type: 'conj', verb: vid, variant: variant.id, tense, person: Math.floor(Math.random() * (tense === 'imperative' ? 4 : 6)) });
@@ -900,6 +1018,12 @@
       GEN[ctx.key] = qs;
     }
     return instr(s) + quizGroup(GEN[ctx.key], ctx);
+  }
+
+  // A verb's tabs as of chapter n: some compounds, and dāshtan's subjunctive, come later than the verb itself.
+  function taughtVariants(vid, n) {
+    const v = state.verbs.verbs[vid], list = v.variants.filter((x) => !x.from || x.from <= n);
+    return v.subjFrom > n ? list.map((x) => Object.assign({}, x, { subjunctive: [], neg_subjunctive: [] })) : list;
   }
 
   // Verbs from every verb lab up to and including chapter n, in the order they were taught.
@@ -962,8 +1086,9 @@
     let words = [];
     if (script) words = (script.readIt || []).map((q) => q.item).concat(...letters.map((l) => l.examples));
     else {
-      const sec = d.steps.find((s) => s.type === 'secret');
-      words = sec ? sec.items : [];
+      const sec = d.steps.find((s) => s.type === 'secret'), dec = d.steps.find((s) => s.type === 'decode'), verse = d.steps.find((s) => s.type === 'verse');
+      if (dec) words = dec.cards.map((c) => (c.items.length > 1 ? { fa: c.fa, tr: c.note } : { fa: c.fa, tr: c.items[0].tr, en: c.items[0].en })).concat(dec.questions.map((q) => q.item));
+      else words = sec ? sec.items : verse && !ch.letters.length ? verse.lines : [];
     }
     words = words.filter((w, i, a) => a.findIndex((x) => x.fa === w.fa) === i);
     const verbStep = d.steps.find((s) => s.type === 'verbs');
@@ -972,9 +1097,9 @@
     if (!letters.length) {
       const all = [];
       ch.days.forEach((dd) => dd.steps.forEach((s) => { if (s.type === 'script') all.push(...s.letters); }));
-      h += '<h2>Write every letter from memory, in every shape</h2><p class="sheet-note">Then check against the key at the bottom of the page.</p>';
+      if (all.length) h += '<h2>Write every letter from memory, in every shape</h2><p class="sheet-note">Then check against the key at the bottom of the page.</p>';
       all.forEach(() => { h += '<div class="trace-row blank"></div>'; });
-      h += '<p class="sheet-key" dir="rtl" lang="fa">' + all.map((l) => l.ch).join('  ') + '</p>';
+      if (all.length) h += '<p class="sheet-key" dir="rtl" lang="fa">' + all.map((l) => l.ch).join('  ') + '</p>';
     }
     letters.forEach((l) => {
       h += '<div class="sheet-letter"><div class="sl-model"><span class="sl-big" lang="fa">' + l.ch + '</span><span>' + esc(l.name) + '<br><small>' + esc(l.sound.split(',')[0]) + '</small></span></div>';
@@ -985,6 +1110,12 @@
     });
     if (words.length) {
       h += '<h2>Words</h2><div class="sheet-words">' + words.map((w) => '<div class="sw"><div class="trace-word" lang="fa" dir="rtl">' + esc(w.fa) + '</div><div class="sw-tr">' + esc(w.tr) + (w.en ? ' · ' + esc(w.en) : '') + '</div><div class="sw-line"></div><div class="sw-line"></div></div>').join('') + '</div>';
+    }
+    const own = d.steps.find((s) => s.type === 'possess');
+    if (own) {
+      h += '<h2>From memory: whose? In phonetics</h2><table class="sheet-verb"><tr><th></th>' + own.nouns.map((x) => '<th>' + esc(x.label.tr) + ' <small>' + esc(x.label.en) + '</small></th>').join('') + '</tr>';
+      OWNER_EN.forEach((o) => { h += '<tr><td>' + o + '</td>' + '<td></td>'.repeat(own.nouns.length) + '</tr>'; });
+      h += '</table><p class="sheet-key">Key: ' + own.nouns.map((x) => x.short.map((f) => esc(f.tr)).join(', ')).join(' / ') + '</p>';
     }
     if (verbStep) {
       const v = state.verbs.verbs[verbStep.verbs[0]], variant = v.variants[0];
@@ -1244,7 +1375,7 @@
       const T = { present: 'Make it now', past: 'Make it yesterday', subjunctive: 'Make it fit after mikhām or bāyad', imperative: 'Make it an order' };
       const form = (x, t, p) => (t === 'imperative' ? (x.imperative && (p === 1 ? x.imperative[0] : p === 4 ? x.imperative[1] : null)) : x[t] && x[t][p]);
       for (let k = 0; qs.length < (s.count || 12) && k < 300; k++) {
-        const vid = pickVerb(vids), v = state.verbs.verbs[vid], x = pick(v.variants);
+        const vid = pickVerb(vids), v = state.verbs.verbs[vid], x = pick(taughtVariants(vid, ctx.ch));
         const to = pick(['present', 'past', 'past', 'subjunctive', 'subjunctive', 'imperative']), p = to === 'imperative' ? pick([1, 4]) : Math.floor(Math.random() * 6);
         const from = pick(['present', 'past', 'subjunctive'].filter((t) => t !== to));
         const a = form(x, from, p), b = form(x, to, p);
@@ -1274,7 +1405,7 @@
     });
     const tenses = shuffle(['present', 'past', 'subjunctive', 'imperative', 'neg_present', 'neg_past']), vids = shuffle(verbsTaught(n));
     while (out.verbs.length < per && vids.length) {
-      const vid = vids.shift(), x = pick(state.verbs.verbs[vid].variants), t = tenses[out.verbs.length % tenses.length];
+      const vid = vids.shift(), x = pick(taughtVariants(vid, n)), t = tenses[out.verbs.length % tenses.length];
       if (!x[t] || !x[t].length) continue;
       out.verbs.push(conjQuestion({ verb: vid, variant: x.id, tense: t, person: Math.floor(Math.random() * (t === 'imperative' ? 2 : 6)) }));
     }
@@ -1475,11 +1606,24 @@
     h += '<h2 class="section-h">From Mass (' + log.length + ')</h2><div class="wordlog-list">' + log.map((w) => '<div class="wordlog-item"><div class="wordlog-item-persian" lang="fa" dir="rtl">' + esc(w.persian_spoken || '') + '</div><div class="wordlog-item-details"><b>' + esc(w.tr) + '</b> · ' + esc(w.english) + (w.note ? '<div class="text-xs text-muted">' + esc(w.note) + '</div>' : '') + '</div><div class="wordlog-item-date">' + new Date(w.added).toLocaleDateString() + '</div><button class="wordlog-delete" data-act="delword" data-id="' + w.id + '">' + ICONS.trash + '</button></div>').join('') + '</div>';
     return h + '</div>';
   }
+  // Words from Mass are numbered from here up, so a new chapter's word ids can never land on one of them.
+  const LOG_IDS = 100000;
+  function renumberLog() {
+    const low = state.wordLog.filter((w) => w.id <= LOG_IDS);
+    if (!low.length) return;
+    low.forEach((w) => {
+      const id = Math.max(LOG_IDS, ...state.wordLog.map((x) => x.id)) + 1;
+      if (state.srs[w.id]) { state.srs[id] = state.srs[w.id]; delete state.srs[w.id]; }
+      w.id = id;
+    });
+    save('srs', state.srs);
+    save('wordLog', state.wordLog);
+  }
   function addWord() {
     const v = (id) => ($('#' + id).value || '').trim();
     const tr = v('wl_tr'), en = v('wl_en');
     if (!tr || !en) { toast('Add how it sounds and what it means'); return; }
-    const maxId = Math.max(0, ...state.words.map((w) => w.id), ...state.wordLog.map((w) => w.id));
+    const maxId = Math.max(LOG_IDS, ...state.wordLog.map((w) => w.id));
     const w = { id: maxId + 1, english: en, tr, spoken_pronunciation: tr, persian_spoken: v('wl_fa'), persian_written: v('wl_fa'), note: v('wl_note'), source: 'mass', added: Date.now() };
     state.wordLog.push(w);
     state.words.push(w);
@@ -1507,11 +1651,14 @@
       case 'build': checkBuild(key); break;
       case 'redo': redo(key); break;
       case 'reveal': el.classList.toggle('revealed'); break;
-      case 'secret': el.classList.add('open'); { const item = $('.secret-reveal [data-audio]', el); if (item) play(item.dataset.audio); } break;
+      case 'secret': el.classList.add('open'); { const item = au || $('.secret-reveal [data-audio]', el); if (item) play(item.dataset.audio); } break;
       case 'done': markDone(state.ch, state.day, +el.dataset.step); if (getDay(state.ch, state.day).steps[+el.dataset.step].type === 'script') render(); break;
       case 'task': state.progress[el.dataset.k] = el.checked; save('progress', state.progress); break;
       case 'variant': VUI[key + el.dataset.verb].v = +el.dataset.i; byId('verb_' + key + '_' + el.dataset.verb).innerHTML = verbCard(el.dataset.verb, key); break;
       case 'neg': VUI[key + el.dataset.verb].neg = el.dataset.neg === '1'; byId('verb_' + key + '_' + el.dataset.verb).innerHTML = verbCard(el.dataset.verb, key); break;
+      case 'noun': VUI['noun' + key] = +el.dataset.i; byId('noun_' + key).innerHTML = nounCard(getDay(state.ch, state.day).steps[+key.split('_')[2]], key); break;
+      case 'beat': playBeat(el); break;
+      case 'speak': speak(key, el); break;
       case 'setting': state.settings[el.dataset.key] = el.checked; save('settings', state.settings); render(); break;
       case 'fal': drawFal(); break;
       case 'letterquiz': letterQuiz(); break;
@@ -1553,6 +1700,7 @@
     state.misses = load('misses', {});
     state.checkups = load('checkups', {});
     state.bingo = load('bingo', null);
+    renumberLog();
     const [words, verbs, course] = await Promise.all([getJSON('data/words.json'), getJSON('data/verbs.json'), getJSON('data/course.json')]);
     state.words = words; state.verbs = verbs; state.course = course;
     try { state.yalda = await getJSON('data/yalda.json'); } catch (e) { /* the Yalda page is optional */ }

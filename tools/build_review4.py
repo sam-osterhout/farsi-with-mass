@@ -136,9 +136,9 @@ def alphabet():
 def verb_groups():
     groups = [
         {'name': 'Cut and go', 'note': 'The regular ones. Take -an off the infinitive and you have the past stem. Take off the -id, -est, or -d that’s left and you have the present stem.',
-         'verbs': ['kharidan', 'khabidan', 'fahmidan', 'pushidan', 'khordan', 'mundan', 'rundan', 'dunestan', 'tunestan']},
-        {'name': 'One sound swaps', 'note': 'The past stem gives the present away once you know the trade: -sht becomes -r (dāsht, dār; gozāsht, zār; bargasht, bargard), -kht becomes -z (pokht, paz), and -st drops away (khāst, khā). Neshast trades -ast for -in: neshin, or just shin when spoken.',
-         'verbs': ['dashtan', 'gozashtan', 'bargashtan', 'pokhtan', 'khastan', 'neshastan']},
+         'verbs': ['kharidan', 'khabidan', 'fahmidan', 'pushidan', 'khordan', 'mundan', 'rundan', 'dunestan', 'tunestan', 'khandidan']},
+        {'name': 'One sound swaps', 'note': 'The past stem gives the present away once you know the trade: -sht becomes -r (dāsht, dār; gozāsht, zār; bargasht, bargard), -kht becomes -z or -s (pokht, paz; shenākht, shnās), and -st drops away (khāst, khā). Neshast trades -ast for -in: neshin, or just shin when spoken.',
+         'verbs': ['dashtan', 'gozashtan', 'bargashtan', 'pokhtan', 'khastan', 'neshastan', 'shenakhtan']},
         {'name': 'Worn down to almost nothing', 'note': 'The busiest verbs. Centuries of fast talk have left the spoken present stem a consonant or two: r, sh, g, d.',
          'verbs': ['raftan', 'shodan', 'goftan', 'dadan', 'avordan', 'shenidan']},
         {'name': 'Two strangers', 'note': 'Past and present don’t look related. Learn both stems together, as a pair, like go and went.',

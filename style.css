@@ -1879,7 +1879,10 @@ table.vsheet { width: 100%; border-collapse: separate; border-spacing: 4px; marg
 .vs-print .vrules { font-size: 0.72rem; margin: 0; gap: 3px 8px; align-content: start; }
 .vs-print .ends th, .vs-print .ends td { padding: 0 5px; border-bottom: 1px solid #ddd; white-space: nowrap; }
 .vs-print .vsheet { margin-top: 10px; }
-.vs-print .vsheet td, .vs-print .vsheet > tbody > tr > th { padding: 1px 6px; border-bottom: 1px solid #ddd; }
+.vs-print .vsheet td, .vs-print .vsheet > tbody > tr > th { padding: 0 5px; border-bottom: 1px solid #ddd; }
+.vs-print .vsheet td, .vs-print .vsheet > thead th { white-space: nowrap; }
+.vs-print .vsheet > thead th { padding: 0 5px; }
+.vs-print .vsheet .none { font-size: inherit; padding: 0 5px; }
 .vs-print .vsheet .vp-g th { padding-top: 5px; font-weight: 700; border-bottom: 1.5px solid #555; }
 .vs-print .vs-stem { color: #222; }
 .bp { break-inside: avoid; }
@@ -1890,3 +1893,39 @@ table.vsheet { width: 100%; border-collapse: separate; border-spacing: 4px; marg
 .bp-grid > div { border: 0.5px solid #999; height: 94px; padding: 6px; text-align: center; display: flex; flex-direction: column; justify-content: center; line-height: 1.25; }
 .bp-grid b { font-size: 0.88rem; }
 .bp-grid small { font-size: 0.72rem; color: #555; }
+
+/* ─── Chapter 5: whose, decoding, rhythm, free speaking ─── */
+.dialogue-line.shirin { background: var(--turquoise-pale); }
+.dialogue-line.shirin .speaker-label { color: var(--turquoise); }
+
+.decode-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.decode-see { font-family: var(--font-heading); font-size: 1.05rem; color: var(--text-secondary); margin-top: 2px; }
+.decode-note { font-size: 0.85rem; color: var(--text-secondary); margin-top: var(--space-xs); }
+.secret-reveal .fa + .fa { border-top: 1px solid var(--sand-dark); margin-top: var(--space-xs); padding-top: var(--space-xs); }
+
+.rhythm-line { background: var(--white); border-radius: var(--radius-md); padding: var(--space-md); margin-bottom: var(--space-sm); display: grid; gap: var(--space-sm); justify-items: start; }
+.rhythm-verse { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); width: 100%; }
+.beats { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.foot { display: inline-flex; gap: 3px; }
+.beat { min-width: 26px; padding: 6px 2px; text-align: center; border-radius: 5px; background: var(--turquoise-light); color: var(--blue); font-size: 0.85rem; transition: transform 0.08s; }
+.beat.long { min-width: 50px; background: var(--blue); color: #fff; }
+.beat.on { background: var(--coral); color: #fff; transform: translateY(-3px); }
+
+.talkbox { background: var(--white); border-radius: var(--radius-md); padding: var(--space-md); margin-bottom: var(--space-md); }
+.talk-prompt { font-family: var(--font-heading); font-size: 1.35rem; line-height: 1.35; color: var(--blue); }
+.talk-ideas { margin: var(--space-sm) 0 var(--space-md); padding-left: 1.2rem; color: var(--text-secondary); line-height: 1.6; }
+.talk-go { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-md); margin: var(--space-md) 0; }
+.talk-go .rec-btn { font-size: 1rem; padding: 10px 18px; }
+.talk-clock { font-weight: 600; font-variant-numeric: tabular-nums; }
+.talk-bar { flex-basis: 100%; height: 6px; border-radius: 3px; background: var(--sand-dark); overflow: hidden; }
+.talk-bar div { height: 100%; width: 0; background: var(--coral); }
+.talk-sample summary { cursor: pointer; color: var(--turquoise); font-weight: 600; font-size: 0.9rem; }
+.talk-sample .shadow-line { background: var(--sand); margin-top: var(--space-xs); }
+@media (max-width: 600px) {
+  table.conj-own tr .conj-cell:nth-child(2)::before { content: 'ending'; }
+  table.conj-own tr .conj-cell:nth-child(3)::before { content: 'ezafe'; }
+  .beat { min-width: 22px; font-size: 0.8rem; }
+  .beat.long { min-width: 42px; }
+  .foot { gap: 2px; }
+  .q-option { padding: 0.65rem 0.4rem; min-width: 0; overflow-wrap: anywhere; }
+}

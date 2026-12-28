@@ -469,7 +469,7 @@ def chapter2_verbs():
             'inf': P('داشتن', 'dāshtan', 'to have'),
             'stems': {'past': 'dāsht-', 'present': 'dār-'},
             'irregular': True,
-            'story': 'Have. The one everyday verb that refuses mi- in the present: dāram, never midāram. It also runs the “right now” tense: dāram miram, literally “I have going,” means I’m on my way (Day 4). With dust (friend) in front it’s how Persian likes and loves: dust dāram, I like it; dustet dāram, I love you, literally “I have you as a friend.”',
+            'story': 'Have. The one everyday verb that refuses mi- in the present: dāram, never midāram. It also runs the “right now” tense: dāram miram, literally “I have going,” means I’m on my way (Day 4). With dust (friend) in front it’s how Persian likes and loves: dust dāram, I like it; dustet dāram, I love you, literally “I have you as a friend.” The subjunctive, dāshte bāsham, is built from two words; that’s Chapter 5.',
             'noImp': 'No everyday command. To say “keep it,” Persian switches verbs: negah dār (hold).',
             'variants': [
                 {'id': 'dashtan', 'label': P('داشتن', 'dāshtan', 'to have'), **table(DASHTAN, ('have', 'has', 'had'), neg_present_spec=DASHTAN_NEG)},
@@ -543,7 +543,10 @@ def build_verbs():
     # Chapter 4 adds the subjunctive to every table, in its own scope after everything else,
     # so no form that already exists gets a new voice or a new audio name.
     with voice_scope():
-        add_subjunctives(verbs)
+        add_subjunctives({k: v for k, v in verbs.items() if k not in LATE_SUBJ})
+    # Chapter 5: new verbs, new gereftan compounds, and the subjunctive of dāshtan
+    with voice_scope():
+        add_chapter5(verbs)
     return verbs
 
 
@@ -828,6 +831,49 @@ def chapter4_verbs():
     }
 
 
+# ── Chapter 5: know (a person), laugh, take a picture ─────
+SHENAKHTAN = regular('شناخت', 'shenākht', 'شناس', 'shnās', pres_wtr='shenās')
+del SHENAKHTAN['imp']
+KHANDIDAN = regular('خندید', 'khandid', 'خند', 'khand')
+
+
+def chapter5_verbs():
+    return {
+        'shenakhtan': {
+            'inf': P('شناختن', 'shenākhtan', 'to know (a person), to recognize'),
+            'stems': {'past': 'shenākht-', 'present': 'shnās- (written shenās-)'},
+            'irregular': True,
+            'story': 'Know a person, or a place, or a song when you hear it. English uses one verb where Persian, like French and German, uses two: midunam is knowing a fact, mishnāsam is knowing someone. In the past it usually means “recognized”: nashenākhtamesh, I didn’t recognize him. The present stem makes experts: zamin-shenās, an earth-knower, is a geologist, and ravān-shenās, a soul-knower, is a psychologist.',
+            'noImp': 'No everyday command. You can’t order someone to know a person.',
+            'variants': [
+                {'id': 'shenakhtan', 'label': P('شناختن', 'shenākhtan', 'to know (a person)'), **table(SHENAKHTAN, ('know (a person)', 'knows (a person)', 'knew (a person)'))},
+            ],
+        },
+        'khandidan': {
+            'inf': P('خندیدن', 'khandidan', 'to laugh'),
+            'stems': {'past': 'khandid-', 'present': 'khand-'},
+            'irregular': False,
+            'story': 'Laugh. Regular from end to end. The noun is khande, a laugh, and labkhand (lab, lip + khand) is a smile: a laugh that stops at the lips. Bekhand! is what you say when you’re holding the camera, and nakhand! is what you whisper when you’re gossiping.',
+            'variants': [
+                {'id': 'khandidan', 'label': P('خندیدن', 'khandidan', 'to laugh'), **table(KHANDIDAN, ('laugh', 'laughs', 'laughed'))},
+            ],
+        },
+    }
+
+
+def add_chapter5(verbs):
+    new = chapter5_verbs()
+    # Two more compounds for a verb from Chapter 3. `from` keeps them out of earlier drills.
+    more = [
+        {'id': 'aks_gereftan', 'from': 5, 'label': P('عکس گرفتن', 'aks gereftan', 'to take a picture'), **table(GEREFTAN, ('take a picture', 'takes a picture', 'took a picture'), prefix=('عکس', 'aks'))},
+        {'id': 'fal_gereftan', 'from': 5, 'label': P('فال گرفتن', 'fāl gereftan', 'to draw a fāl'), **table(GEREFTAN, ('draw a fāl', 'draws a fāl', 'drew a fāl'), prefix=('فال', 'fāl'))},
+    ]
+    add_subjunctives({'dashtan': verbs['dashtan'], **new, 'gereftan': {'variants': more}})
+    verbs['dashtan']['subjFrom'] = 5  # the app doesn't drill it before Chapter 5
+    verbs['gereftan']['variants'] += more
+    verbs.update(new)
+
+
 # ── Chapter 4: the subjunctive, for every verb ────────────
 # Present subjunctive = be- (bo-, bi-) + present stem + the present endings, no mi-.
 # Most verbs get it by swapping mi- for be-; a few need their own rows.
@@ -889,6 +935,21 @@ BUDAN_NEG_SUBJ = '''
 نباشین | {na}bāsh[in] | نباشید | {na}bāsh[id]
 نباشن | {na}bāsh[an] | نباشند | {na}bāsh[and]'''
 
+DASHTAN_SUBJ = '''
+داشته باشم | dāshte bāsh[am] | داشته باشم | dāshte bāsh[am]
+داشته باشی | dāshte bāsh[i] | داشته باشی | dāshte bāsh[i]
+داشته باشه | dāshte bāsh[e] | داشته باشد | dāshte bāsh[ad]
+داشته باشیم | dāshte bāsh[im] | داشته باشیم | dāshte bāsh[im]
+داشته باشین | dāshte bāsh[in] | داشته باشید | dāshte bāsh[id]
+داشته باشن | dāshte bāsh[an] | داشته باشند | dāshte bāsh[and]'''
+DASHTAN_NEG_SUBJ = '''
+نداشته باشم | {na}dāshte bāsh[am] | نداشته باشم | {na}dāshte bāsh[am]
+نداشته باشی | {na}dāshte bāsh[i] | نداشته باشی | {na}dāshte bāsh[i]
+نداشته باشه | {na}dāshte bāsh[e] | نداشته باشد | {na}dāshte bāsh[ad]
+نداشته باشیم | {na}dāshte bāsh[im] | نداشته باشیم | {na}dāshte bāsh[im]
+نداشته باشین | {na}dāshte bāsh[in] | نداشته باشید | {na}dāshte bāsh[id]
+نداشته باشن | {na}dāshte bāsh[an] | نداشته باشند | {na}dāshte bāsh[and]'''
+
 
 def _from_present(present, pre):
     """Swap the mi- of a present spec for a subjunctive prefix ('be', 'bo') or for nothing (pre=None),
@@ -914,6 +975,7 @@ SUBJ_SPECS = {
     'avordan': (AVORDAN_SUBJ, AVORDAN_NEG_SUBJ),
     'bargashtan': (BARGASHTAN_SUBJ, BARGASHTAN_NEG_SUBJ),
     'budan': (BUDAN_SUBJ, BUDAN_NEG_SUBJ),
+    'dashtan': (DASHTAN_SUBJ, DASHTAN_NEG_SUBJ),
 }
 SUBJ_FROM_PRESENT = {
     'raftan': (RAFTAN, 'be'), 'shodan': (SHODAN, 'be'), 'neshastan': (NESHASTAN, 'be'), 'kardan': (KARDAN, 'bo'),
@@ -921,11 +983,11 @@ SUBJ_FROM_PRESENT = {
     'tunestan': (TUNESTAN, 'be'), 'goftan': (GOFTAN, 'be'), 'dadan': (DADAN, 'be'), 'kharidan': (KHARIDAN, 'be'),
     'pokhtan': (POKHTAN, 'be'), 'khabidan': (KHABIDAN, 'be'), 'gereftan': (GEREFTAN, 'be'), 'shenidan': (SHENIDAN, 'be'),
     'fahmidan': (FAHMIDAN, 'be'), 'rundan': (RUNDAN, 'be'), 'mundan': (MUNDAN, 'be'), 'gozashtan': (GOZASHTAN, 'be'),
-    'pushidan': (PUSHIDAN, 'be'),
+    'pushidan': (PUSHIDAN, 'be'), 'shenakhtan': (SHENAKHTAN, 'be'), 'khandidan': (KHANDIDAN, 'be'),
 }
 # In compounds of kardan and shodan, the subjunctive drops be-: sabr konam, bidār sham.
 BARE_IN_COMPOUNDS = {'kardan', 'shodan'}
-NO_SUBJ = {'dashtan': 'The subjunctive of dāshtan is dāshte bāsham, and it’s rare. You won’t need it yet.'}
+LATE_SUBJ = {'dashtan'}  # taught in Chapter 5, so built after the rest
 EN_BASE = {'tunestan': 'be able to'}
 
 
@@ -944,11 +1006,6 @@ def _prefix_of(variant):
 
 def add_subjunctives(verbs):
     for vid, v in verbs.items():
-        if vid in NO_SUBJ:
-            v['noSubj'] = NO_SUBJ[vid]
-            for var in v['variants']:
-                var['subjunctive'], var['neg_subjunctive'] = [], []
-            continue
         for var in v['variants']:
             prefix = _prefix_of(var)
             if vid == 'budan':  # the adjective is written into budan's rows: خسته بودم

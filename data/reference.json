@@ -887,19 +887,21 @@
      "mundan",
      "rundan",
      "dunestan",
-     "tunestan"
+     "tunestan",
+     "khandidan"
     ]
    },
    {
     "name": "One sound swaps",
-    "note": "The past stem gives the present away once you know the trade: -sht becomes -r (dāsht, dār; gozāsht, zār; bargasht, bargard), -kht becomes -z (pokht, paz), and -st drops away (khāst, khā). Neshast trades -ast for -in: neshin, or just shin when spoken.",
+    "note": "The past stem gives the present away once you know the trade: -sht becomes -r (dāsht, dār; gozāsht, zār; bargasht, bargard), -kht becomes -z or -s (pokht, paz; shenākht, shnās), and -st drops away (khāst, khā). Neshast trades -ast for -in: neshin, or just shin when spoken.",
     "verbs": [
      "dashtan",
      "gozashtan",
      "bargashtan",
      "pokhtan",
      "khastan",
-     "neshastan"
+     "neshastan",
+     "shenakhtan"
     ]
    },
    {
@@ -963,6 +965,10 @@
     "tunest-",
     "tun-"
    ],
+   "khandidan": [
+    "khandid-",
+    "khand-"
+   ],
    "dashtan": [
     "dāsht-",
     "dār-"
@@ -986,6 +992,10 @@
    "neshastan": [
     "neshast-",
     "shin-"
+   ],
+   "shenakhtan": [
+    "shenākht-",
+    "shnās-"
    ],
    "raftan": [
     "raft-",
